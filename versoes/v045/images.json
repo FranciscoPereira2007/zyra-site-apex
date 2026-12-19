@@ -1,0 +1,38 @@
+[
+  {
+    "file": "poster-rececao.png",
+    "ratio": "5:7",
+    "ref": "https://premotio.com/pictures/1.webp",
+    "prompt": "Fotografia editorial vertical em estilo de cartaz de moda minimalista suíço. Fundo liso cinzento muito claro, quase branco (#ecebe8), luz difusa de estúdio vinda da esquerda, sombras suaves. À direita do enquadramento, uma rececionista portuguesa de cerca de 30 anos, cabelo escuro apanhado num coque baixo, de perfil a três quartos a olhar por cima do ombro para a câmara, expressão serena e séria, veste um sobretudo preto largo e comprido de lã, cortado pela margem inferior da imagem. Atrás dela, na metade inferior esquerda, um grande retângulo chapado de cor verde menta (#5ee6b0) a funcionar como bloco gráfico, a tocar a margem esquerda. Na mão direita, encostado ao peito, um iPhone preto com o ecrã apagado. Muito espaço negativo no terço superior esquerdo. Paleta: cinzento claro, preto profundo, verde menta. Grão fino de película, nitidez alta, look de campanha de moda escandinava. Sem texto, sem letras, sem logótipos."
+  },
+  {
+    "file": "poster-telefone.png",
+    "ratio": "5:7",
+    "ref": "https://premotio.com/pictures/3.webp",
+    "prompt": "Fotografia editorial vertical, cartaz de moda minimalista. Parede de betão aparente bege acinzentado com textura e pequenos furos de cofragem, luz natural de fim de tarde dura e lateral vinda da direita a projetar a sombra da pessoa na parede à esquerda. Um homem de cerca de 35 anos, pele escura, cabeça rapada, olhar calmo e direto para a câmara, de pé ligeiramente rodado, veste um sobretudo preto oversize até aos joelhos com gola alta, mãos nos bolsos; do bolso do sobretudo espreita um iPhone com um pequeno brilho verde menta no ecrã. Enquadramento do meio da coxa para cima, ocupa o centro e o lado direito, muito espaço de parede vazia no topo. Paleta: bege betão, preto, um único toque de menta. Grão fino, contraste suave, look de lookbook outono inverno. Sem texto, sem letras, sem logótipos."
+  },
+  {
+    "file": "poster-luz.png",
+    "ratio": "5:7",
+    "ref": "https://premotio.com/pictures/5.webp",
+    "prompt": "Fotografia vertical cinematográfica, quase toda preta. Uma receção de clínica vazia de noite, totalmente às escuras, chão de betão polido. Em baixo ao centro, pousado no balcão escuro, um smartphone de ecrã para cima de onde sai um feixe de luz laser verde menta (#5ee6b0) muito fino e brilhante, aberto em leque com dezenas de linhas finas, a subir em diagonal para o canto superior esquerdo do enquadramento, com um pouco de névoa no ar que torna os raios visíveis. Brilho suave menta no chão à volta do telemóvel, o resto em negro profundo com vinheta forte. Ambiente de instalação de arte luminosa ou concerto eletrónico. Paleta: preto, verde menta, reflexos esverdeados. Grão de película, longa exposição. Sem texto, sem letras, sem logótipos."
+  },
+  {
+    "file": "poster-vidro.png",
+    "ratio": "5:7",
+    "ref": "https://premotio.com/pictures/9.webp",
+    "prompt": "Composição vertical de cartaz editorial. Fundo cinzento muito claro quase branco. Do lado esquerdo e por trás, uma enorme forma gráfica geométrica chapada em verde menta escuro (#2fbf8a), recortada pelas margens superior e esquerda, como uma letra abstrata gigante sem ser legível. À frente, à direita, um retângulo vertical de vidro fosco translúcido com moldura fina cinzenta, e atrás do vidro uma figura humana desfocada: uma mulher com bata clínica verde menta, de pé, a levantar a mão direita aberta em saudação junto ao vidro, rosto irreconhecível pela desfocagem. Luz suave e difusa, atmosfera calma. Paleta: branco gelo, cinzento, verde menta em dois tons. Grão fino. Sem texto, sem letras, sem logótipos."
+  },
+  {
+    "file": "fundo-painel.png",
+    "ratio": "1:1",
+    "ref": "https://premotio.com/customization/purple.webp",
+    "prompt": "Fundo abstrato quadrado, gradiente liso e suave, sem objetos: no canto superior direito verde menta luminoso (#6af0bd), a descer em diagonal para verde petróleo profundo (#0f3d33) e quase preto (#07120f) no canto inferior esquerdo. Muito ligeira vinheta, superfície aveludada tipo papel fotográfico mate, um leve grão uniforme. Sem formas, sem texto, sem logótipos, só cor e luz."
+  },
+  {
+    "file": "noite.png",
+    "ratio": "16:9",
+    "ref": "https://premotio.com/pictures/5.webp",
+    "prompt": "Fotografia horizontal panorâmica cinematográfica, enquadramento largo à altura dos olhos, de uma receção de clínica moderna em Portugal às 22h, fechada e às escuras. Balcão de receção baixo em madeira escura e pedra no terço inferior, cadeiras vazias, uma planta, a porta de vidro ao fundo com a rua escura e a luz alaranjada fraca de um candeeiro lá fora. A única luz forte é o ecrã de um iPhone pousado no balcão, à esquerda do centro, que projeta um feixe de linhas finas de luz verde menta (#5ee6b0) em leque para o teto através de uma névoa leve, iluminando o espaço com reflexos esverdeados no tampo. Metade direita e topo em negro profundo, muito espaço negativo para título. Paleta: preto, verde menta, um toque âmbar ao fundo. Grão fino de película, contraste alto. Sem texto, sem letras, sem logótipos."
+  }
+]

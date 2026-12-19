@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-objeto.png",
+    "ratio": "16:9",
+    "ref": "https://ethnocare.ca/cdn/shop/t/2/assets/overlay7.compressed.glb (render 3D WebGL do produto no hero, com mapa de ambiente px/nx/py/ny/pz/nz.jpg)",
+    "prompt": "Render 3D de produto em estúdio, fundo preto absoluto e liso, sem chão visível. Ao centro, ligeiramente inclinado na diagonal (cerca de 25 graus, topo para a direita), flutua um único objeto: um smartphone moderno sem marca envolto numa manga de tecido técnico elástico e respirável, malha fina em verde petróleo escuro (#176363 com reflexos #1a8e8e), textura de tricô muito fina visível nas zonas iluminadas. Na parte de trás da manga corre uma fila vertical de pequenas células de ar insufladas, lisas e ligeiramente brilhantes, como bolhas de TPU translúcido, e uma válvula circular de metal cromado polido com um pino prateado ao centro, igual a uma válvula de pressão médica. O ecrã do telemóvel, parcialmente visível pela abertura da manga, emite um brilho menta suave (#8eeaea) e uma onda de voz fina muito discreta. Iluminação de estúdio com reflexos de ambiente: luz de contorno fria em cima à esquerda, luz de recorte suave por trás que desenha a silhueta, sombras profundas, contraste alto, sem reflexos duros. Estilo de render de produto premium de tecnologia médica, nitidez máxima, profundidade de campo subtil, objeto ocupa cerca de 45 por cento da largura, espaço negativo preto à volta para tipografia gigante. Sem texto, sem logótipos."
+  },
+  {
+    "file": "sequencia.png",
+    "ratio": "16:9",
+    "ref": "https://ethnocare.ca/cdn/shop/files/Transtibial_prosthetic_device.jpg",
+    "prompt": "Fotografia a preto e branco, grão fino, contraste alto e tons profundos, plano muito próximo e recortado. Fundo cinzento médio liso e desfocado, como estúdio. Duas mãos de uma rececionista de clínica com mangas pretas justas seguram com cuidado um smartphone escuro pousado de lado, numa pose igual à de um técnico que ajusta uma peça: uma mão por baixo a apoiar, a outra por cima a encaixar. À esquerda entra a manga de uma bata branca de outra pessoa, desfocada. O telemóvel tem uma pequena roda prateada de botão em destaque e o ecrã está apagado, só com um ponto de luz menta muito subtil (única cor da imagem). Enquadramento diagonal da esquerda em baixo para a direita em cima, objeto ao centro, muito tecido negro a ocupar a imagem, luz lateral suave que modela os dedos e as dobras da roupa. Estética de campanha de tecnologia médica, sóbria e elegante. Sem texto, sem logótipos."
+  },
+  {
+    "file": "prova-fundo.png",
+    "ratio": "16:10",
+    "ref": "https://ethnocare.ca/cdn/shop/files/allisson-quote.jpg",
+    "prompt": "Fotografia a preto e branco, paisagem ampla e muito luminosa, quase sobreexposta. Uma mulher de cerca de 35 anos, profissional de saúde numa folga, está sentada ao centro ligeiramente à direita, sobre um murete baixo de pedra clara do paredão da Parede (Cascais), virada para a câmara, a sorrir e a acenar com a mão esquerda levantada junto à cara. Veste um casaco acolchoado preto comprido e aberto, gorro de malha claro, óculos de sol redondos, cabelo comprido ondulado sobre os ombros, pernas cruzadas com botas pretas, e segura um smartphone na mão direita pousada no joelho. Em primeiro plano, areia clara e lisa da praia ocupa toda a metade inferior, com marcas suaves. Ao fundo, o mar calmo e, de cada lado, falésias e colinas escuras da costa a enquadrarem a figura em V, como montanhas, céu branco leitoso. Contraste forte entre escuros das colinas e brancos da areia e do céu, grão de película fino, luz de inverno difusa. Sem texto, sem logótipos."
+  },
+  {
+    "file": "passo-1.png",
+    "ratio": "1:1",
+    "ref": "https://ethnocare.ca/cdn/shop/files/step-01_073f1a59-83fb-4d43-9b38-55736461e75d.jpg",
+    "prompt": "Fotografia quadrada a preto e branco, plano muito próximo, fundo cinzento médio desfocado. Duas pessoas de pé frente a frente, só se veem o tronco e as mãos: à esquerda o braço de alguém com camisa branca de punho dobrado, à direita uma pessoa de camisola preta. A pessoa de branco segura um tablet escuro inclinado para a outra, a mostrar-lhe um ecrã com uma grelha de agenda muito ténue, e a pessoa de preto aponta com o indicador para o ecrã. Composição diagonal, objeto ao centro, roupa escura a dominar, luz lateral suave que modela as mãos, grão fino, contraste alto, estética sóbria de tecnologia médica. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "passo-2.png",
+    "ratio": "1:1",
+    "ref": "https://ethnocare.ca/cdn/shop/files/Adjustable_transtibial_socket_limb_volume_variation_step-02.jpg",
+    "prompt": "Fotografia quadrada a preto e branco, plano muito próximo, fundo cinzento médio desfocado. Uma mão mais velha, com veias e pele marcada, saída de uma manga de camisa branca à esquerda, apoia por baixo um telefone fixo de receção preto de linhas suaves, enquanto a outra mão por cima, de quem veste camisola escura, carrega com o polegar num botão circular prateado em relevo do aparelho, igual a uma válvula de pressão. Um cabo fino sai do telefone para a direita. Muito tecido preto a ocupar a imagem, composição horizontal ao centro, luz lateral suave da direita, grão fino, contraste alto, estética sóbria e elegante. Sem texto, sem logótipos."
+  },
+  {
+    "file": "passo-3.png",
+    "ratio": "1:1",
+    "ref": "https://ethnocare.ca/cdn/shop/files/Prosthetic_adjustable_socket_air_volume_management_step_4.jpg",
+    "prompt": "Fotografia quadrada a preto e branco, plano muito próximo, fundo cinzento médio desfocado. Em primeiro plano um smartphone de pé dentro de uma base de carregamento escura e brilhante com rebordo curvo, como uma peça moldada em carbono, pousada no balcão de uma receção. Uma mão à direita, de quem veste camisola escura, encaixa o telemóvel na base puxando-o pela parte de cima, com os dedos bem visíveis. No telemóvel destaca-se uma pequena roda prateada com um ponto central, e o ecrã tem só um ponto de luz menta muito subtil, única cor da imagem. Atrás, desfocada, a perna e o braço de alguém de roupa escura. Luz lateral suave da esquerda, reflexos finos no rebordo brilhante, grão fino, contraste alto. Sem texto, sem logótipos."
+  }
+]

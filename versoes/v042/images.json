@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://www.concourse.ai/home/header-desktop-poster.webp",
+    "prompt": "Fotografia cinematográfica, plano largo horizontal tirado da altura dos olhos, de duas pessoas sentadas frente a frente numa sala de reuniões no último andar de uma clínica privada em Lisboa, ao pôr do sol. À esquerda, uma mulher de cerca de 40 anos, dona da clínica, cabelo castanho comprido, blazer cinzento escuro e calças escuras, sentada numa poltrona de pele preta, inclinada para a frente a gesticular com a mão direita aberta, de perfil. À direita, um homem de cerca de 40 anos, cabelo castanho ondulado, fato azul escuro sem gravata, sentado noutra poltrona de pele preta, mãos juntas, a ouvir com atenção, de perfil. Entre eles uma mesa baixa de madeira clara com duas chávenas de café pretas, um portátil aberto e um smartphone pousado com o ecrã aceso num leve brilho verde menta. Atrás, janelas de vidro do chão ao teto em canto, com caixilharia escura, a mostrar os telhados de Lisboa, a ponte 25 de Abril ao longe e o rio, com o sol baixo exatamente entre as duas pessoas, contraluz dourado, raios suaves e reflexos quentes no vidro. Céu com nuvens leves em tons de pêssego e azul claro. Interior em sombra quente, tapete azul petróleo, cortina escura de linho no lado direito. Paleta: dourado, âmbar, azul-acinzentado, pretos profundos. Luz natural, grão de película fino, profundidade de campo média, estilo editorial de revista de negócios, fotorrealista. Sem texto, sem logótipos."
+  },
+  {
+    "file": "card-voz.png",
+    "ratio": "4:5",
+    "ref": "https://www.concourse.ai/home/math-card-bg.webp",
+    "prompt": "Fotografia vertical, de perto e em ligeira perspetiva diagonal, de uma parede revestida com ladrilhos quadrados de granito cinzento claro salpicado (grão preto e branco fino), com juntas finas escuras formando uma grelha regular que foge para a direita. Faixas de luz solar dura entram na diagonal a partir do canto superior direito, em quatro ou cinco riscas paralelas largas, alternando com sombras profundas, como luz que passa por uma persiana ou entre pilares. A parte superior esquerda está em sombra quase negra. Muito ligeiro reflexo verde menta num dos feixes de luz, quase impercetível, como se viesse do ecrã de um telemóvel na receção de uma clínica. Paleta monocromática: cinzentos, brancos quentes, pretos. Textura nítida da pedra, contraste alto, minimalista, arquitetónico, estilo fotografia editorial. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "card-whatsapp.png",
+    "ratio": "4:5",
+    "ref": "https://www.concourse.ai/home/platform-card-bg.webp",
+    "prompt": "Fotografia vertical minimalista, tirada de baixo para cima, de um edifício de escritórios e clínicas moderno em Lisboa, revestido a vidro escuro em grelha fina de janelas, que ocupa o lado esquerdo do enquadramento como um bloco geométrico com a aresta superior a cortar o céu na diagonal. O resto da imagem, cerca de dois terços à direita, é céu limpo azul profundo ao início da noite, num gradiente de azul petróleo escuro em cima para azul acinzentado mais claro em baixo à direita. Numa das janelas do edifício brilha uma luz verde menta muito subtil, como uma receção acesa. Ambiente frio, calmo, quase monocromático em azuis, grão de película fino, estilo fotografia de arquitetura editorial. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "passos.png",
+    "ratio": "4:3",
+    "ref": "https://www.concourse.ai/home/workflow-flux-variance-lottie-bg.webp",
+    "prompt": "Fotografia horizontal larga, céu azul profundo ao fim do dia em gradiente de azul marinho quase preto no canto superior esquerdo para azul acinzentado claro no canto inferior direito. Em baixo à direita surge o canto superior de um edifício de clínica envidraçado, com pisos horizontais em faixas de vidro escuro e laje cinzenta, visto de baixo em perspetiva diagonal, a ocupar só o canto inferior direito. O resto é céu limpo, sem nuvens, com muito espaço negativo para cartões de interface por cima. Um brilho menta muito subtil reflete numa das janelas. Paleta fria de azuis e cinzentos, grão de película fino, minimalista, editorial. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "card-ligacoes.png",
+    "ratio": "4:5",
+    "ref": "https://www.concourse.ai/home/connectors-card-bg.webp",
+    "prompt": "Fotografia vertical de baixo para cima de um edifício de betão aparente cinzento com janelas fundas de vidro azul escuro, cujo canto afiado entra pela direita e sobe em diagonal até ao topo, ocupando o terço direito da imagem. O resto é céu azul claro muito limpo, quase branco no centro e azul ciano mais saturado na borda esquerda, com ligeiro desfoque e grão de película analógica, pequenos pontos de pó. Uma janela reflete um tom verde menta discreto. Luz de dia suave e fria, sensação de clínica moderna em Portugal. Paleta: azul ciano, branco azulado, cinzento betão. Estilo fotografia de arquitetura editorial em película. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "cta.png",
+    "ratio": "16:9",
+    "ref": "https://www.concourse.ai/home/showcase-feature-background-card-3.webp",
+    "prompt": "Fotografia horizontal frontal, plana, de uma parede de receção de clínica revestida com grandes ladrilhos quadrados de pedra cinzenta clara de grão fino, separados por juntas pretas finas numa grelha perfeita. Sombras suaves e difusas de folhas e caixilharia caem na diagonal do canto superior direito para o inferior esquerdo, alternando faixas de luz quente e sombra cinzenta. Leve vinheta escura nos cantos. Um reflexo menta muito subtil numa das faixas de luz. Paleta: cinzentos neutros, branco quente, quase monocromática. Textura detalhada, calma, minimalista, editorial, com espaço vazio à esquerda para texto. Sem pessoas, sem texto, sem logótipos."
+  }
+]

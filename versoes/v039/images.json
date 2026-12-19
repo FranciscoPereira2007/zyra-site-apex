@@ -1,0 +1,32 @@
+[
+  {
+    "file": "painel-hero.png",
+    "ratio": "16:10",
+    "ref": "https://framerusercontent.com/images/J2iMVuRKFPcUM3C16FnrU.png",
+    "prompt": "Captura de ecrã plana e frontal de um painel de software em modo escuro, enquadramento horizontal largo 16:10, sem perspetiva, sem moldura de browser. Fundo quase preto azulado (#08070e) com um grande contentor de cantos arredondados de 24px e contorno cinza muito subtil (#202026). Coluna lateral esquerda estreita, cerca de 16% da largura, fundo #08070e, com um pequeno símbolo prateado no topo e uma lista vertical de cinco itens de menu com ícones de linha finos brancos (agenda, chamadas, conversas, pacientes, faturação), o primeiro item dentro de uma pílula cinza escura #1c1c22 como selecionado; no fundo da coluna três itens (perfil, definições, ajuda) e um pequeno cartão com contorno fino. Área principal: em cima à esquerda um título branco fino, à direita um sino de linha e uma caixa de pesquisa escura. Primeira fila: um cartão largo (#111116, contorno #1f1f26) com um número grande branco em letra monoespaçada e uma pequena percentagem verde menta (#00ffb2) ao lado, quatro separadores pequenos no canto (o último numa pílula branca), e um gráfico de linha verde menta brilhante e fino em ziguezague a subir da esquerda para a direita, com área por baixo em gradiente verde muito escuro a desvanecer para preto e linhas de grelha verticais tracejadas muito ténues; ao lado, um cartão estreito com dois campos escuros empilhados com números monoespaçados e pequenas pílulas à direita, um botão circular de troca entre eles e um botão largo escuro em baixo. Segunda fila: um cartão largo com uma tabela de três linhas, cada linha dentro de uma pílula escura com contorno, com pequeno ícone circular, nomes e valores em monoespaçado e o último valor em verde menta (duas linhas) e vermelho suave (uma linha); ao lado um cartão com um anel circular fino branco partido em três arcos e uma legenda de três pontos em baixo. Terceira fila parcialmente cortada pelo fundo da imagem: três cartões com títulos brancos. Contexto: agenda e chamadas de uma clínica em Portugal, mas todo o texto deve ser ilegível ou ausente, substituído por barras e números genéricos. Luz uniforme de ecrã, cores dessaturadas, apenas o verde menta como cor de destaque. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "painel-agenda.png",
+    "ratio": "16:10",
+    "ref": "https://framerusercontent.com/images/J2iMVuRKFPcUM3C16FnrU.png",
+    "prompt": "Mesmo estilo exato do painel escuro de referência (fundo #08070e, cartões #111116 com contorno #1f1f26, cantos 20px, tipografia fina branca, destaque único verde menta #00ffb2), vista frontal plana 16:10. Em vez do gráfico principal, uma agenda semanal de clínica: cinco colunas de dias com cabeçalhos pequenos cinzentos e blocos de marcação arredondados empilhados em horários, a maioria cinza escuro #1c1c22 com uma barra fina à esquerda, três blocos em verde menta translúcido (#00ffb2 a 18% com contorno menta) como marcações novas feitas fora de horas. À direita, um cartão estreito com a ficha de um paciente: círculo de avatar abstrato cinza, linhas de barras como texto e um pequeno odontograma em linhas finas. Em baixo, uma fila de três cartões com mini gráfico de linha menta, uma lista de lembretes com pontos menta e uma fatura com linhas de barras. Luz de ecrã uniforme, dessaturado, sem texto legível, sem logótipos."
+  },
+  {
+    "file": "painel-voz.png",
+    "ratio": "16:10",
+    "ref": "https://framerusercontent.com/images/J2iMVuRKFPcUM3C16FnrU.png",
+    "prompt": "Mesmo estilo exato do painel escuro de referência (fundo #08070e, cartões #111116 com contorno #1f1f26, cantos 20px, destaque único verde menta #00ffb2), vista frontal plana 16:10. Cartão principal grande com uma forma de onda de voz horizontal feita de barras verticais finas verde menta brilhantes, de alturas variadas, com um leve brilho por baixo, e uma linha de tempo fina com um marcador circular branco. Por baixo, uma transcrição de chamada em bolhas alternadas: bolhas cinza escuro à esquerda e bolhas com contorno menta à direita, texto substituído por barras claras. À direita, um cartão com um anel circular fino branco em três arcos e uma pequena lista de estados com pontos (atendida, marcada, lembrete). Em baixo, tabela de três linhas em pílulas escuras com contorno, valores monoespaçados genéricos e um em verde menta. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "painel-whatsapp.png",
+    "ratio": "16:10",
+    "ref": "https://framerusercontent.com/images/J2iMVuRKFPcUM3C16FnrU.png",
+    "prompt": "Mesmo estilo exato do painel escuro de referência (fundo #08070e, cartões #111116 com contorno #1f1f26, cantos 20px, destaque único verde menta #00ffb2), vista frontal plana 16:10. À esquerda uma coluna de lista de conversas: oito linhas com círculo de avatar cinza abstrato, duas barras como nome e mensagem e um pequeno ponto menta nas não lidas, a segunda linha selecionada numa pílula #1c1c22. Ao centro uma conversa aberta com bolhas de chat: cinzentas à esquerda, verde menta escuro (#0d8d64 a 60%) à direita, com pequenos vistos duplos menta, e um cartão de vagas com dois botões em pílula com contorno menta. À direita um painel estreito com um mini calendário em grelha onde um dia está marcado num círculo menta. Luz de ecrã uniforme, sem texto legível, sem logótipos."
+  },
+  {
+    "file": "brilho-menta.png",
+    "ratio": "16:9",
+    "ref": "https://cryptix.framer.website/",
+    "prompt": "Fundo abstrato quase preto (#08070e) com um único brilho elíptico largo e suave verde menta (#00ffb2) centrado na metade inferior, como luz que nasce por trás de um ecrã: núcleo quase branco menta muito pequeno, a desvanecer para menta saturado, depois para verde escuro #0d8d64 e para preto nas margens, com um ligeiro grão fino de película. Uma linha horizontal muito fina e brilhante atravessa o centro do brilho, a desvanecer para os lados, como o horizonte de um planeta. Composição horizontal larga, muito espaço negro em cima. Sem objetos, sem texto, sem logótipos."
+  }
+]

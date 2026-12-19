@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "1:1",
+    "ref": "https://joindawn.com/images/image-bottom-2.avif",
+    "prompt": "Fotografia quadrada, retrato em grande plano editorial com luz de sol quente de fim de tarde. Uma rececionista portuguesa de cerca de 35 anos, cabelo castanho curto e solto, sorriso aberto e natural, olhos semicerrados pela luz, vestida com um blazer bege claro de linho sobre camisola cor de areia. Está ligeiramente virada para a direita, com um telemóvel encostado ao ouvido, a falar com calma. Enquadramento do peito para cima, rosto no terço superior, ombros a ocupar a metade inferior. Fundo totalmente desfocado de uma receção de clínica com tons âmbar, mel e laranja, com reflexos de sol (lens flare suave) a entrar pelo canto superior esquerdo e halo dourado à volta do cabelo. Paleta quente: âmbar #ff9c31, mel #ffc571, castanho #5b3205, pele dourada. Grão fino de película, profundidade de campo muito curta, aspeto de campanha de marca de bem estar premium. A metade inferior da imagem um pouco mais escura para receber texto por cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "amanhecer.png",
+    "ratio": "16:9",
+    "ref": "https://joindawn.com/images/gradient.avif",
+    "prompt": "Imagem panorâmica 1440x800 de um gradiente abstrato de nascer do sol, sem objetos. De cima para baixo: castanho escuro quase preto (#321c04) no topo, a passar por castanho avermelhado (#7b4318), laranja vivo (#e5832f), âmbar dourado (#ffc571) e por fim creme rosado muito claro (#fbf3eb) na base, que funde com um fundo creme. Ao centro, ligeiramente abaixo do meio, um brilho circular difuso e largo, como um sol a nascer atrás de névoa, com um leve núcleo amarelo (#ffcd36). Textura suave de grão fino e pequenas variações de luz, como fotografia desfocada de um céu ao amanhecer. Uma linha muito fina e quase invisível de uma onda de voz dourada a atravessar o horizonte, discreta. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "voz.png",
+    "ratio": "4:5",
+    "ref": "https://joindawn.com/images/Ellipse-105.avif",
+    "prompt": "Fotografia vertical 4:5. Silhueta de uma mulher de cabelo encaracolado volumoso, de perfil, à contraluz contra um fundo laranja incandescente e liso, como um sol enorme atrás dela. Ela segura um telemóvel junto ao ouvido e sorri ligeiramente. Os caracóis estão iluminados nas pontas com um halo dourado e brilhante. O rosto e o corpo ficam quase em sombra, castanho escuro (#321c04), contra o laranja (#ff9c31) e o amarelo (#ffcd36) do fundo, com um degradê radial mais claro atrás da cabeça. Enquadramento dos ombros para cima, figura no centro inferior, muito espaço de cor em cima. Estética calorosa, íntima e serena, grão fino de película. Sem texto, sem logótipos."
+  },
+  {
+    "file": "tab-1.png",
+    "ratio": "1:1",
+    "ref": "https://joindawn.com/images/Ellipse-105_1.avif",
+    "prompt": "Fotografia quadrada. Uma pessoa de cabelo encaracolado, sorridente, à contraluz de um sol quente que cria um halo brilhante dourado à volta da cabeça. Está em casa à noite, sentada num sofá, a escrever uma mensagem no telemóvel, com o ecrã a iluminar suavemente o rosto. Fundo desfocado em laranja e âmbar (#ff9c31, #ffc571), com um candeeiro quente atrás a criar o efeito de halo. Enquadramento do peito para cima, rosto ao centro, ligeiramente de três quartos. Luz quente, grão fino, aspeto editorial de bem estar. Sem texto legível no ecrã, sem logótipos."
+  },
+  {
+    "file": "rececao.png",
+    "ratio": "21:9",
+    "ref": "https://joindawn.com/images/Ellipse-105-1.avif",
+    "prompt": "Fotografia panorâmica 21:9 de uma receção de clínica portuguesa ao fim do dia, vazia, com as luzes principais apagadas. Balcão de madeira clara à direita, cadeiras de espera ao fundo, janela grande à esquerda por onde entra a última luz do pôr do sol em laranja e dourado, criando faixas de luz quente no chão. Sobre o balcão, um telemóvel aceso com o ecrã a brilhar suavemente, e um pequeno vaso com uma planta. A metade esquerda da imagem é mais escura, em castanho profundo (#321c04), para receber texto. Paleta: castanho, âmbar, laranja (#ff9c31), creme. Profundidade de campo média, grão fino, ambiente calmo e acolhedor. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta.png",
+    "ratio": "16:9",
+    "ref": "https://joindawn.com/videos/dawn-cards_smaller_poster.0000000.jpg",
+    "prompt": "Imagem panorâmica 16:9, fundo abstrato para uma secção final. Fundo castanho escuro (#321c04) no topo a passar para laranja (#ff9c31) e amarelo dourado (#ffcd36) na base, como um sol a nascer no fundo do enquadramento. A flutuar ao centro, em leque, vários cartões de vidro fosco translúcido de cantos arredondados, ligeiramente inclinados, com reflexos quentes, a sugerir bolhas de conversa e uma pequena agenda com blocos de horas, sem texto legível. Um grande arco circular fino e pontilhado em laranja atravessa a imagem por trás dos cartões. Luz quente vinda de baixo, brilho suave, render 3D limpo e premium. Sem texto, sem logótipos."
+  }
+]

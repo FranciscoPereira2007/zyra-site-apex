@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-papelaria.png",
+    "ratio": "4:3",
+    "ref": "https://framerusercontent.com/images/mGZ06DlIjcf7uNaisp6AVUEAOSk.jpeg",
+    "prompt": "Fotografia de estúdio de um mockup de papelaria de marca, enquadramento frontal ao nível da mesa, fundo liso bege acinzentado claro (#e9e7df) com chão do mesmo tom e luz suave difusa vinda da esquerda, sombras curtas e macias. Ao centro, uma pasta rígida verde-oliva (#7f9a3a) em pé, à frente uma folha branca A4 encostada com uma pequena área verde-lima (#b1fc03) no canto, um saco de pano branco atado com cordão, um cartão de marcação de consulta branco vertical e uma caixa estreita branca em pé com faixa verde. À esquerda, um pequeno bonsai sobre uma pedra coberta de musgo e um carimbo de madeira preto. Na mesa, um par de clipes e um cartão pequeno com um ícone simples de onda de voz em verde-lima. Contexto: kit de receção de uma clínica portuguesa. Estilo render 3D fotorrealista, materiais mate, paleta verde, branco e bege. Sem texto, sem logótipos, sem letras."
+  },
+  {
+    "file": "hero-saco.png",
+    "ratio": "4:3",
+    "ref": "https://framerusercontent.com/images/2BgbOQEdySW8ZWZClGFW1cn4OI.webp",
+    "prompt": "Render 3D fotorrealista visto de cima em diagonal: um saco de pano branco (tote bag) deitado na diagonal sobre uma superfície lilás muito clara (#f1e6f2) com degraus suaves, alças verde-lima (#b1fc03) a sair para o canto superior direito. No centro do saco, um grande símbolo gráfico verde-lima em forma de flor de seis pétalas arredondadas, cujas pétalas lembram ondas de voz. No canto superior esquerdo, uma pequena escultura branca de arame em forma de esfera aberta. Luz suave de estúdio vinda de cima à esquerda, sombras longas e macias, tecido com rugas naturais. Contexto: brinde de uma clínica em Portugal. Sem texto, sem logótipos, sem letras."
+  },
+  {
+    "file": "hero-telemoveis.png",
+    "ratio": "4:3",
+    "ref": "https://framerusercontent.com/images/RvA6Z2mOoWuEmfn9eCDMxdf3Fuk.jpeg",
+    "prompt": "Fotografia cenográfica vista de cima em diagonal: dois iPhones modernos pousados sobre um degrau de betão cinzento escuro e uma chapa de metal perfurado cinzento com furos redondos regulares, luz dura do lado esquerdo a criar uma diagonal de sombra forte. O telemóvel de cima tem o ecrã branco com uma conversa de WhatsApp minimalista com bolhas cinzentas e pretas; o telemóvel de baixo tem o ecrã totalmente verde-lima (#b1fc03) com uma grande onda de voz preta e um botão redondo de chamada. Paleta: cinzento, preto, branco e verde-lima. Estilo mockup de estúdio premium, nítido, contraste alto. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "hero-tecido.png",
+    "ratio": "4:3",
+    "ref": "https://framerusercontent.com/images/l4VViogilMybL5RRdKYxXdepBbo.jpeg",
+    "prompt": "Render 3D de um tecido fino verde-lima (#b1fc03) amarrotado e com ondulações suaves, deitado em diagonal sobre um fundo liso do mesmo verde-lima, visto de cima ligeiramente inclinado. Impresso no tecido, em preto fino, uma grelha de agenda semanal com colunas e linhas, alguns blocos pretos arredondados de marcações e duas pequenas etiquetas redondas pretas, mais um pequeno círculo laranja-salmão (#ffaa93). Uma faixa branca estreita no topo do tecido. Luz suave de cima, sombras macias nas dobras. Estilo mockup gráfico de estúdio, monocromático verde-lima. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "servico-telemovel.png",
+    "ratio": "16:9",
+    "ref": "https://framerusercontent.com/images/ggKIfUbIv0PgaSTdP4ZvfGRo.webp",
+    "prompt": "Fotografia de estúdio escura e dramática: um iPhone em pé, ligeiramente inclinado, pousado no topo de uma rocha vulcânica preta e rugosa ao centro, fundo preto com um gradiente cinzento suave atrás do telemóvel, luz de recorte fria vinda de cima. O ecrã mostra um lembrete de consulta minimalista em fundo escuro, com um círculo fino e uma linha cruzada em cinzento claro e um pequeno brilho verde-lima (#b1fc03) no topo. Composição centrada, muito espaço negativo à volta, estilo mockup premium. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "marca-3d.png",
+    "ratio": "1:1",
+    "ref": "https://framerusercontent.com/images/H6d0Q9g6GgCh2yEMVYpKymAl80.png",
+    "prompt": "Ícone 3D centrado num círculo preto perfeito (#141414) com um aro cinzento escuro fino, sobre fundo branco. Dentro do círculo, uma forma geométrica dobrada em verde-lima (#b1fc03): duas placas paralelogramas que se dobram em ziguezague, como uma fita de papel dobrada em forma de Z abstrato, a placa de cima mais clara e a de baixo com um gradiente para verde mais escuro e um grão fino de textura. Luz suave de cima, aspeto premium de render 3D. Sem letras, sem texto, sem logótipos."
+  }
+]

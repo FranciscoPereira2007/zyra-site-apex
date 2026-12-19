@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hero-ui.png",
+    "ratio": "16:10",
+    "ref": "https://riddleui.com/img/riddle-ui-browser-preview.png",
+    "prompt": "Captura de ecrã de software em modo muito escuro (fundo #03060d a #0d1017), vista frontal e plana, em alta resolução, como uma folha de componentes de um sistema de design de dashboard: uma grelha densa de painéis com cantos arredondados de 8 px e linhas finas cinzento escuro (#1b1e25). À esquerda uma barra lateral de navegação com ícones finos e itens como agenda, chamadas, WhatsApp, fichas; no centro uma tabela de marcações de uma clínica com etiquetas pequenas verdes e laranja, um calendário mensal com dias selecionados a azul céu (#069cdf), gráficos de barras escuros com uma linha azul brilhante, um gráfico de área verde menta, cartões de notificação, lista de pacientes com pequenos avatares redondos, um painel de chamada com forma de onda de voz menta (#2dd3be) e cartões de métricas com números grandes brancos. Tipografia sans serif fina e nítida, mas o texto deve ser ilegível ou abstrato. Iluminação de ecrã uniforme, sem reflexos, sem perspetiva, enquadramento a ocupar todo o quadro. Sem logótipos, sem texto legível, sem marcas."
+  },
+  {
+    "file": "cta-composicao.png",
+    "ratio": "5:3",
+    "ref": "https://riddleui.com/img/og-image.png",
+    "prompt": "Composição horizontal em fundo azul marinho muito escuro (#03060d a #071a2b) com finas linhas verticais subtis em padrão de riscas e um brilho azul suave no canto superior esquerdo. Metade esquerda quase vazia, escura, para colocar texto por cima. Metade direita cheia de componentes de interface flutuantes em modo escuro, alinhados numa grelha solta: botões azul céu (#069cdf) com contorno, pequenas etiquetas coloridas em laranja, verde e vermelho, um campo de pesquisa com contorno azul a brilhar, uma lista de pacientes com avatares redondos, um menu suspenso, um seletor deslizante a 40 por cento, um cartão de métricas com número grande e etiqueta verde, e, em destaque, uma bolha de conversa WhatsApp menta (#2dd3be) e um cartão de chamada com onda de voz menta, tudo como num kit de UI de uma receção de clínica em Portugal. Iluminação de ecrã nítida, sombras suaves, estilo render 2D limpo e premium. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "precos-3d.png",
+    "ratio": "16:9",
+    "ref": "https://riddleui.com/ (secção Choose Your Plan, brilho teal radial)",
+    "prompt": "Render 3D abstrato em fundo preto azulado (#03060d), vista frontal ligeiramente de cima: no centro superior um grande anel de vidro escuro e translúcido, espesso, a flutuar, com reflexos teal e menta (#14b7a6, #2dd3be) nas arestas, e dentro do anel uma onda de voz tridimensional formada por barras verticais arredondadas de alturas diferentes, em vidro menta a emitir luz suave. Por baixo, um brilho radial teal largo que se espalha a partir do topo e desaparece para preto nas laterais e na parte de baixo, como um holofote suave, e uma grelha fina de linhas quase invisíveis em perspetiva no chão. Iluminação cinematográfica de estúdio, profundidade de campo suave, materiais de vidro e metal escovado escuro, muito espaço negativo escuro na metade inferior para pôr cartões de preços por cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "padrao-cartao.png",
+    "ratio": "1:1",
+    "ref": "https://riddleui.com/ (padrão sobreposto nos cartões de funcionalidades, mix-blend overlay)",
+    "prompt": "Textura quadrada sem costuras em fundo preto puro: uma grelha técnica de linhas brancas muito finas (1 px) com quadrados de 32 px, com algumas linhas mais grossas a cada 4 quadrados, pequenos pontos de cruz nas interseções e um esbatimento radial suave em que a grelha é mais visível no topo e desaparece para preto na parte de baixo. Estilo blueprint minimalista, alto contraste branco sobre preto, sem cor, pensada para ser usada como sobreposição a 15 por cento de opacidade. Sem texto, sem logótipos."
+  }
+]

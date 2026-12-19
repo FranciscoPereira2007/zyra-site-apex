@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hero-orbes.png",
+    "ratio": "16:10",
+    "ref": "https://www.inovia.bio/ (hero em CSS: fundo #0B0B10 com esfera grande em cima à direita e esfera pequena em baixo)",
+    "prompt": "Fundo preto quase absoluto, azul carvão muito escuro (#0B0B10), liso e sem textura. No terço direito da imagem, cortada pela margem superior e pela margem direita, uma esfera enorme e perfeitamente redonda com gradiente radial suave: lilás claro (#B9A8FF) no ponto de luz em cima à esquerda da esfera, violeta elétrico (#6E43FF) a meio e rosa magenta (#FF3D7F) na borda inferior direita, acabamento mate aveludado como vidro fosco, sem reflexos duros. Mais abaixo e ligeiramente à esquerda da grande, uma segunda esfera mais pequena (cerca de 40 por cento do diâmetro da grande), cortada pela margem inferior, gradiente de rosa claro (#FF7BA8) para magenta (#FF3D7F) e violeta (#6E43FF) na borda. Pequena diferença Zyra: à volta da esfera grande passa uma órbita fina e elíptica de luz menta (#7CF2D0) muito discreta, e sobre a órbita flutua um pequeno smartphone preto minimalista visto de três quartos, com o ecrã a emitir uma onda de voz menta suave. Brilho difuso à volta das esferas, como uma aura leve. Metade esquerda da imagem completamente vazia e escura para texto. Estilo render 3D minimalista e limpo, luz suave, alta resolução. Sem texto, sem logótipos."
+  },
+  {
+    "file": "voz-diagrama.png",
+    "ratio": "16:9",
+    "ref": "https://144906767.fs1.hubspotusercontent-eu1.net/hubfs/144906767/InovaMine_blog_header%20%282%29.svg",
+    "prompt": "Ilustração vetorial plana e limpa sobre fundo lavanda muito claro (#F4F2FF). Toda a ilustração ocupa os 60 por cento da direita; os 40 por cento da esquerda ficam vazios, só fundo lavanda. Ao centro da composição, um grande círculo lilás pálido (#E3DCFF) como palco. Sobre ele, no centro, um ícone de app quadrado de cantos arredondados com gradiente de violeta (#6E43FF) para magenta (#FF3D7F) e, em branco, um símbolo de onda de voz com cinco barras verticais (em vez de um cardinal). À esquerda do ícone, em cima, um pequeno cartão branco com sombra suave e linhas cinzentas a imitar uma transcrição de chamada; em baixo à esquerda, um smartphone branco simples deitado com ondas de som. Linhas curvas finas violeta ligam o cartão e o telemóvel ao ícone central. À direita do ícone, um cartão branco maior com cabeçalho azul marinho escuro (#09152B) a imitar uma grelha de agenda semanal com pequenos blocos coloridos, um deles violeta destacado com um pequeno visto verde menta. Em cima à direita, uma pequena pílula azul marinho escura vazia. Um arco tracejado magenta fino contorna o círculo por baixo, terminando num ponto rosa. Estilo editorial tech, traço fino, sombras muito suaves, cores planas. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "rececionista-falcao.png",
+    "ratio": "16:9",
+    "ref": "https://144906767.fs1.hubspotusercontent-eu1.net/hubfs/144906767/falcon-workflows-blog-header-light-SAFE.png",
+    "prompt": "Ilustração vetorial plana, fundo lavanda muito claro (#F1EEFF). Composição na metade direita; metade esquerda vazia. Atrás da figura, um grande círculo lilás pálido (#E3DCFF) e um arco fino magenta (#E04FC8) a envolver parte do círculo pela esquerda. Uma rececionista de clínica, jovem, cabelo escuro apanhado, vista da cintura para cima, de três quartos para a direita, com farda de clínica em violeta (#7B5CF0) e calças violeta escuro (#2E1A6B), braço direito levantado bem alto com uma luva escura, como um falcoeiro. A pousar no punho dela, de asas totalmente abertas em leque, uma ave de rapina estilizada em vários tons de violeta e púrpura (#5B3FD6, #8C6BFF, #3A2390), penas desenhadas em camadas, olhos e garras amarelas. Pequena diferença Zyra: a ave segura nas garras um pequeno balão de conversa menta (#7CF2D0) com três pontos, como uma mensagem de WhatsApp a chegar. Expressão calma e confiante, olhar para a ave. Estilo flat editorial, contornos limpos, sombras subtis em violeta. Sem texto, sem logótipos."
+  },
+  {
+    "file": "crm-orbe-noite.png",
+    "ratio": "16:9",
+    "ref": "https://144906767.fs1.hubspotusercontent-eu1.net/hubfs/144906767/inovia-blog-cover-1200x630.png",
+    "prompt": "Fundo roxo muito escuro e profundo (#1C0C3A), quase preto nas margens, liso, com um vinhete suave. No canto superior direito, cortada pela margem de cima e pela da direita, uma grande esfera luminosa com gradiente de lilás claro (#B9A1FF) em cima à esquerda para violeta (#7A4DFF) e púrpura magenta na borda inferior, a emitir uma aura difusa violeta que se espalha para o centro da imagem como neblina. Pequena diferença Zyra: dentro da aura, muito subtil, uma grelha de agenda translúcida em perspetiva e um ou dois blocos de marcação em menta (#7CF2D0) a brilhar levemente, como hologramas. O resto da imagem, sobretudo a metade esquerda e o centro, fica escuro e vazio. Estilo render minimalista, suave, cinematográfico, sem grão. Sem texto, sem logótipos."
+  },
+  {
+    "file": "noite-clinica.png",
+    "ratio": "16:9",
+    "ref": "https://144906767.fs1.hubspotusercontent-eu1.net/hubfs/144906767/inovia-blog-cover-1200x630.png (mesma linguagem, versão para a secção da história)",
+    "prompt": "Receção de clínica portuguesa moderna, de noite, luzes apagadas, fotografada em grande angular a partir da entrada. Balcão de receção em madeira clara e pedra branca ao centro direita, cadeiras de sala de espera vazias, plantas, janelas grandes com a rua escura lá fora. Toda a cena banhada numa luz violeta e roxa profunda (#1C0C3A a #5B3FD6), como no fundo de uma capa editorial; no canto superior direito, um halo esférico enorme de luz lilás (#B9A1FF) difusa, como uma lua desfocada a entrar pela janela. Em cima do balcão, um único smartphone pousado com o ecrã aceso em menta suave (#7CF2D0), a única luz quente da sala, a refletir no tampo. Metade esquerda da imagem mais escura e calma para texto. Fotografia realista, profundidade de campo curta, cinematográfica, tons frios, sem pessoas. Sem texto, sem logótipos."
+  }
+]

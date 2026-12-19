@@ -1,0 +1,19 @@
+# Zyra AI. Este site é público e aberto a motores de pesquisa e agentes de IA.
+User-agent: *
+Allow: /
+Disallow: /404
+Disallow: /versoes/
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://zyra-ai.pt/sitemap.xml

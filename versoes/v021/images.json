@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-dispositivos.png",
+    "ratio": "2:1",
+    "ref": "https://www.apple.com/v/os/g/images/shared/welcome/hero_watch__bl1cb6uopm5e_large.jpg",
+    "prompt": "Fotografia de produto ao estilo de lançamento de sistema operativo, fundo preto absoluto, sem chão visível. Uma fila horizontal de cinco dispositivos alinhados lado a lado, a flutuar, vistos de frente e ligeiramente de baixo, com o do meio maior e mais à frente: à esquerda um portátil prateado aberto com uma agenda semanal escura no ecrã, depois um tablet escuro com uma ficha de paciente, ao centro um smartphone preto de vidro com um orbe de luz menta (#5EF2C2) a brilhar no ecrã, depois um auricular de chamadas preto pousado e à direita um segundo telemóvel com bolhas de conversa menta. Cada ecrã emite um brilho suave que se reflete nas arestas metálicas. Luz de estúdio de topo, recorte nítido, reflexos especulares finos no alumínio e no vidro, sombras invisíveis, contraste cinematográfico, nitidez extrema, render fotorrealista tipo Apple. Paleta: preto, grafite, prateado e um único acento menta. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "orbe-voz.png",
+    "ratio": "16:10",
+    "ref": "https://www.apple.com/v/os/g/images/watchos/highlights/siri__mfeve50fboii_large.jpg",
+    "prompt": "Grande plano de produto, quase macro, de um smartphone de titânio natural visto ligeiramente de lado sobre fundo preto profundo, o ecrã preto ocupa a maior parte do enquadramento. No ecrã, números enormes da hora 22:14 em vidro líquido translúcido, espessos e arredondados, a refratar a luz, e por cima deles um orbe esférico luminoso de energia em tons menta, turquesa e um toque de lilás, com filamentos de luz em espiral e brilho difuso como uma nebulosa, a representar a voz da Zyra a atender. O brilho do orbe ilumina levemente a moldura metálica e os botões laterais. Fundo totalmente preto com um halo verde escuro muito subtil à volta do aparelho. Iluminação de estúdio dramática, profundidade de campo curta, fotorrealista, estética Apple. Sem texto além dos números, sem logótipos."
+  },
+  {
+    "file": "ceu-lisboa.png",
+    "ratio": "21:9",
+    "ref": "https://www.apple.com/v/os/g/images/shared/siri/world_knowledge__bnle92h1mguu_large.jpg",
+    "prompt": "Fotografia panorâmica de um céu noturno estrelado profundo, azul petróleo escuro a quase preto, com milhares de estrelas finas e uma faixa ténue da Via Láctea a atravessar diagonalmente, ocupando 80 por cento da imagem. Na faixa inferior, a silhueta escura de uma rua tranquila de Lisboa com fachadas de azulejo e candeeiros antigos apagados, e uma única montra de clínica ao fundo iluminada com um brilho menta suave (#5EF2C2) a sair pela porta de vidro. Longa exposição, tons frios e azulados, grão fino, céu limpo, atmosfera calma e silenciosa, centro da imagem livre para sobrepor uma pergunta. Fotorrealista, cinematográfico. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "rececao-tablet.png",
+    "ratio": "4:3",
+    "ref": "https://www.apple.com/v/os/g/images/watchos/highlights/dynamic_app__fhmwv9gbfn2a_large.jpg",
+    "prompt": "Fotografia de produto em fundo claro cinza muito suave (#F5F5F7) com leve tom verde água em baixo, composição centrada e minimalista: um tablet de alumínio dourado claro pousado na vertical num suporte num balcão de receção de clínica em madeira clara e pedra branca, o ecrã mostra uma grelha de cartões arredondados escuros e menta, como uma fatura e ícones de apps, sem texto legível. Ao lado, um pequeno vaso com uma planta verde e um terminal de pagamento branco, desfocados. Luz natural lateral suave de janela, sombras macias, reflexos limpos no vidro, estética Apple de página de produto, fotorrealista, nítido. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "paciente-lembrete.png",
+    "ratio": "4:3",
+    "ref": "https://www.apple.com/v/os/g/images/watchos/health/milestone__esg9g57v5qi6_large.jpg",
+    "prompt": "Fotografia lifestyle ao estilo Apple: um homem português de cerca de 40 anos, cabelo curto escuro, camisola cinzenta, em movimento numa rua de Lisboa ao fim da tarde, enquadrado da cintura para cima e ligeiramente de lado, com a mão erguida a olhar para o telemóvel onde se vê uma notificação menta de lembrete de consulta, sem texto legível. Fundo desfocado com tons quentes de pedra calçada e luz dourada, profundidade de campo muito curta, movimento natural, expressão tranquila. Cores naturais, pele realista, grão fino de filme, fotorrealista. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "rececionista-telemovel.png",
+    "ratio": "21:9",
+    "ref": "https://www.apple.com/v/os/g/images/watchos/improvements/performance__dzd4tapk2suq_large.jpg",
+    "prompt": "Fotografia lifestyle panorâmica e luminosa: uma rececionista portuguesa de cerca de 30 anos, cabelo castanho apanhado, bata clínica branca, de pé atrás de um balcão de receção claro numa clínica moderna em Portugal, a olhar para baixo para o telemóvel que segura com as duas mãos, com um sorriso leve, enquadrada à direita do centro. Fundo com paredes brancas, madeira clara, plantas verdes e luz natural difusa de janelas grandes, ligeiramente desfocado. Paleta clara de branco, bege e verde suave com um pequeno reflexo menta no ecrã do telemóvel. Profundidade de campo curta, luz suave de manhã, fotorrealista, estética Apple. Sem texto legível, sem logótipos."
+  }
+]

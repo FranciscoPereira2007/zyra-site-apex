@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hero-prisma.png",
+    "ratio": "16:9",
+    "ref": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/fallback-dark-glow-desktop.25ylksegigbc-.webp",
+    "prompt": "Fundo totalmente preto puro. Ligeiramente à direita do centro, um triângulo equilátero sólido, preto mate, plano e de arestas perfeitamente nítidas, com cerca de um quarto da largura da imagem, apontado para cima. Atrás dele, uma luz de contraluz muito forte que cria um halo brilhante a contornar as arestas: o brilho é quase branco junto ao vértice superior e às arestas laterais e passa para verde menta suave (#5FF2C4) à medida que se afasta, desvanecendo num grande gradiente radial cinzento esverdeado escuro que ocupa o centro da imagem. A aresta de baixo tem só um reflexo fino. Dentro do triângulo, quase invisível, uma onda de voz de nove barras verticais em menta muito ténue, como se a luz passasse por uma fenda. Grão fino de película em toda a imagem, estilo render minimalista de produto tecnológico, sem texto, sem logótipos, muito espaço negativo à esquerda para o título."
+  },
+  {
+    "file": "historia-noite.png",
+    "ratio": "4:5",
+    "ref": "",
+    "prompt": "Receção de uma clínica de quiropraxia portuguesa às 22h, fechada e às escuras, fotografada de frente ao nível do balcão. Balcão de madeira clara e pedra, cadeira vazia, um iPhone pousado no balcão com o ecrã aceso a mostrar uma conversa de WhatsApp (bolhas desfocadas, ilegíveis) que é a única fonte de luz forte, a projetar um brilho verde menta frio no tampo. Ao fundo, janela com a rua de Lisboa à noite desfocada em bokeh âmbar. Tons muito escuros, preto e grafite, contraste alto, terço de cima quase negro para caber texto por cima. Fotografia editorial, lente 35 mm, sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "",
+    "prompt": "Render 3D abstrato sobre fundo preto: três prismas triangulares de vidro fosco escuro dispostos em fila no terço inferior, de alturas crescentes da esquerda para a direita, como degraus, com a do meio ligeiramente mais iluminada. Uma luz menta (#5FF2C4) vinda de cima e de trás desenha arestas finas e brilhantes nos prismas e cria um halo suave no topo central da imagem. Chão negro reflexivo com reflexos ténues. Linhas de grelha muito finas e cinzentas a desaparecer em perspetiva. Estilo minimalista de infraestrutura tecnológica, muito escuro, metade superior quase vazia para números grandes por cima, sem texto, sem logótipos."
+  },
+  {
+    "file": "cta-brilho.png",
+    "ratio": "16:9",
+    "ref": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/fallback-dark-glow-mobile.3b4fyu5pe7opg.webp",
+    "prompt": "Fundo preto puro. Na base da imagem, centrado, o vértice de um grande triângulo preto mate a emergir de baixo, cortado pela margem inferior, com um contraluz intenso que contorna as arestas em branco quente a passar para verde menta (#5FF2C4) e se espalha num halo radial suave para cima, como um nascer do sol atrás de uma montanha geométrica. Pequenas partículas de luz menta a flutuar perto do vértice, como uma onda de som a sair dele. Grão fino de película. Metade superior escura e limpa para um título branco grande. Sem texto, sem logótipos."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "mao-telemovel-escuro.png",
+    "ratio": "2:3",
+    "ref": "https://cdn.prod.website-files.com/63aee5793ca698452efe7f60/63b5761b8fb633b42f3ad6c4_Iphone%20In%20Hand.webp",
+    "prompt": "Fotografia de estúdio de produto, recortada sobre fundo preto puro (#000000) sem qualquer textura: uma mão direita de pele clara, natural e bem cuidada, entra pelo canto inferior direito do enquadramento e segura na vertical um iPhone 14 Pro preto espacial, visto exatamente de frente, sem inclinação. O polegar repousa na lateral esquerda do telemóvel, os dedos indicador e médio envolvem a lateral direita por trás, o pulso sai pela margem inferior. O telemóvel ocupa cerca de 55 por cento da largura, encostado à esquerda do centro, e o topo do telemóvel fica a 4 por cento da margem superior; a mão e o telemóvel são cortados pela margem inferior. Ecrã em modo escuro com uma conversa de WhatsApp genérica: fundo quase preto, bolhas cinzentas escuras do paciente à direita e bolhas com gradiente suave pêssego, lavanda e verde menta da receção à esquerda, linhas de texto ilegíveis e desfocadas, ilha dinâmica preta no topo. Luz suave e difusa vinda da esquerda, reflexo fino e prateado na moldura do telemóvel, sombras macias nos dedos, sem brilho no fundo. Estilo fotorrealista de mockup premium de app, nitidez alta, cores neutras. Sem texto legível, sem logótipos, sem marcas."
+  },
+  {
+    "file": "mao-telemovel-claro.png",
+    "ratio": "2:3",
+    "ref": "https://cdn.prod.website-files.com/63aee5793ca698452efe7f60/63b57689b7dd5c5baa9e0780_Light%20Mode.webp",
+    "prompt": "A mesma composição exata da imagem anterior, mas recortada sobre fundo branco puro (#FFFFFF): uma mão direita de pele clara entra pelo canto inferior direito e segura na vertical um iPhone 14 Pro prateado claro, visto de frente, polegar na lateral esquerda, indicador e médio a envolver a lateral direita, pulso a sair pela margem inferior. O telemóvel ocupa cerca de 55 por cento da largura, ligeiramente à esquerda do centro, topo a 4 por cento da margem superior, cortado em baixo. Ecrã em modo claro com uma conversa de WhatsApp genérica de marcação de consulta numa clínica: fundo cinzento muito claro (#F5F5F8), bolhas brancas do paciente à direita com sombra leve e bolhas com gradiente pêssego, lavanda e verde menta da receção à esquerda, texto ilegível, ilha dinâmica preta. Luz natural suave de estúdio, sombra muito leve sob os dedos, tons limpos e frescos. Fotorrealista, mockup premium. Sem texto legível, sem logótipos, sem marcas."
+  },
+  {
+    "file": "eclipse.png",
+    "ratio": "2:1",
+    "ref": "https://cdn.prod.website-files.com/63aee5793ca698452efe7f60/63b592296afec69b5ceb8e6d_Card%20Image%2003.webp",
+    "prompt": "Render abstrato 3D, enquadramento horizontal largo: dois grandes discos negros perfeitos, como dois planetas em eclipse, lado a lado e quase a tocar-se no centro da imagem, cada um maior que a altura do quadro e cortado em cima e em baixo. Cada disco é delineado por um aro de luz fino e nítido: o da esquerda com um aro prateado branco, o da direita com um aro azul lavanda. Por trás dos discos, uma aura de luz difusa e suave: do lado esquerdo um brilho ciano gelo e verde menta que se dissolve até ao canto superior esquerdo quase branco, do lado direito um brilho azul índigo e lavanda que passa a rosa pêssego claro no canto inferior direito. O centro e o interior dos discos são preto absoluto. Ao longo do aro direito, uma linha muito subtil de onda de voz em verde menta, quase impercetível. Luz cinematográfica, gradientes muito suaves sem bandas, grão fino, estilo de wallpaper de lançamento de produto tecnológico. Sem texto, sem logótipos."
+  },
+  {
+    "file": "pacientes.png",
+    "ratio": "12:5",
+    "ref": "https://cdn.prod.website-files.com/63aee5793ca698452efe7f60/63b5953329eff83236894a16_Group%20tracking.webp",
+    "prompt": "Fila horizontal de quatro retratos circulares sobrepostos da esquerda para a direita, cada círculo com uma borda branca grossa e a sobrepor ligeiramente o anterior, sobre fundo cinzento muito claro (#F5F5F8). Retratos de pacientes de clínicas em Portugal, do peito para cima, a olhar para a câmara ou ligeiramente de lado: 1) homem de 35 anos de cabelo castanho encaracolado, blazer azul e camisa aos quadrados, fundo amarelo mostarda liso; 2) homem de 45 anos careca de óculos e barba ruiva, casaco escuro, fundo verde azulado petróleo; 3) mulher de 30 anos loira, sorriso aberto, camisola preta com gola laranja, fundo bege creme; 4) homem de 40 anos de pele negra com óculos de sol espelhados e casaco rosa choque, fundo azul celeste, este último círculo cortado pela margem direita. Iluminação de estúdio suave e frontal, cores saturadas e alegres, fotografia editorial realista, nitidez alta. Sem texto, sem logótipos."
+  }
+]

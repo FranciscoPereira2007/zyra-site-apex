@@ -1,0 +1,38 @@
+[
+  {
+    "file": "fig-voz.png",
+    "ratio": "1:1",
+    "ref": "https://linear.app/ (ilustração Fig 0.1, Purpose-built)",
+    "prompt": "Ilustração técnica minimalista em fundo quase preto (#0b0c0d), estilo desenho de patente ou blueprint feito de linhas finas cinzento claro e pontilhado, exatamente como as figuras numeradas de um site de software premium: um objeto 3D isométrico construído só com contornos finos (1 px), aqui uma onda de voz tridimensional formada por barras verticais de alturas diferentes dispostas em perspetiva isométrica sobre uma grelha de pontos, com linhas de cota e pequenas guias tracejadas como num desenho técnico. Um único detalhe em menta suave (#6ee7c5) a brilhar levemente no centro da onda. Muito espaço negativo à volta, objeto centrado ocupando 55% da área, luz plana, sem sombras realistas, monocromático cinzento sobre preto com acento menta mínimo. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "fig-whatsapp.png",
+    "ratio": "1:1",
+    "ref": "https://linear.app/ (ilustração Fig 0.2, Powered by agents)",
+    "prompt": "Ilustração técnica minimalista em fundo quase preto (#0b0c0d), linhas finas cinzento claro em estilo blueprint isométrico, igual às figuras numeradas de um site de software de topo: três bolhas de conversa 3D empilhadas em camadas flutuantes, vistas em perspetiva isométrica, cada uma desenhada só com contorno fino e com um padrão de pontos ténue nas faces, ligadas por linhas tracejadas finas a um pequeno telemóvel em wireframe por baixo. A bolha de cima tem um contorno menta suave (#6ee7c5) com brilho subtil. Objeto centrado, 55% da área, muito espaço negativo, sem sombras realistas, monocromático com acento menta mínimo. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "fig-crm.png",
+    "ratio": "1:1",
+    "ref": "https://linear.app/ (ilustração Fig 0.3, Designed for speed)",
+    "prompt": "Ilustração técnica minimalista em fundo quase preto (#0b0c0d), linhas finas cinzento claro em estilo desenho de patente isométrico, como as figuras numeradas de um site de software premium: quatro placas finas retangulares empilhadas e ligeiramente afastadas em perspetiva isométrica, como camadas de uma agenda (a de cima com uma grelha de calendário semanal desenhada a linhas finas), com linhas de movimento horizontais finas a sugerir velocidade e pequenas marcas de cota. Um único bloco da grelha preenchido a menta suave (#6ee7c5) com brilho ténue. Objeto centrado, 55% da área, muito espaço negativo, luz plana, sem sombras realistas. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "rececao-noite.png",
+    "ratio": "16:9",
+    "ref": "https://linear.app/ (fundo escuro com brilho suave atrás dos painéis do produto)",
+    "prompt": "Fotografia cinematográfica de uma receção de clínica moderna em Portugal à noite, totalmente apagada, vista de lado com o balcão de madeira clara e pedra à direita do enquadramento. Em cima do balcão, um telemóvel deitado com o ecrã aceso a emitir uma luz menta suave (#6ee7c5) que ilumina ligeiramente a superfície. Fundo muito escuro quase preto, com reflexos frios e subtis, janela ao fundo com luz azulada ténue da rua. Lado esquerdo da imagem quase todo preto e vazio para texto por cima. Profundidade de campo curta, grão fino, estética minimalista e premium, paleta preto, grafite e menta. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://linear.app/ (gradientes de luz difusa por trás de secções escuras)",
+    "prompt": "Render 3D abstrato em fundo preto profundo: uma forma fluida de vidro fosco translúcido, como uma fita larga ondulada que lembra uma onda de voz, a flutuar no centro superior do enquadramento, iluminada por trás com luz menta (#6ee7c5) e um toque ténue de azul lavanda nas arestas. Reflexos suaves, refração subtil, brilho volumétrico difuso que se dissolve no preto à volta. Metade inferior da imagem quase preta e limpa para texto e cartões por cima. Estética minimalista de software premium, alto contraste, grão muito fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta-horizonte.png",
+    "ratio": "16:9",
+    "ref": "https://linear.app/ (secção final Built for the future com brilho no horizonte)",
+    "prompt": "Imagem abstrata e cinematográfica em fundo preto: uma linha de horizonte curva, como o bordo de um planeta visto de muito perto, no terço inferior do enquadramento, com um brilho atmosférico menta suave (#6ee7c5) a subir do horizonte e a desvanecer para o preto em cima. Pequenos pontos de luz muito ténues como estrelas distantes. Metade superior escura e vazia para um título grande por cima. Paleta preto, grafite e menta, luz suave e volumétrica, estética premium e minimalista. Sem texto, sem logótipos."
+  }
+]

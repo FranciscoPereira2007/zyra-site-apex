@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://www.orakl-oncology.com/files/298191e1/1_1st_video_orakl_hero_cut_start_final_loop_hr.mp4",
+    "prompt": "Render 3D cinematográfico em fundo preto absoluto (#000000), composição 16:9 com o objeto centrado e muito espaço negro à volta. No centro, uma placa de Petri de vidro redonda vista de cima ligeiramente em ângulo, a ocupar cerca de 45% da altura do enquadramento, com rebordo de vidro grosso e polido que apanha um brilho de luz fina no arco superior esquerdo, reflexos subtis iridescentes violeta e verde menta (#7fe0c3) no contorno. Dentro da placa, milhares de pequenas partículas brancas e cinzento prata, de tamanhos variados, como células em suspensão, mais densas no centro, que se organizam de forma quase impercetível numa onda de voz horizontal suave (ondas sonoras desenhadas por partículas), com algumas partículas a brilhar em menta. Iluminação de estúdio de cima, contraste muito alto, sombras profundas, sensação científica, premium e silenciosa, profundidade de campo curta, grão fino. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "motor.png",
+    "ratio": "16:9",
+    "ref": "https://www.orakl-oncology.com/files/c4b695ab/3_avatar_orakl_cellanalysis_05_final_hr.mp4",
+    "prompt": "Render 3D científico em fundo quase preto (#0d0d0d), composição 16:9. Uma grelha de análise vista de perto: dezenas de pequenos poços circulares de vidro alinhados em perspetiva, cada um com um aglomerado de partículas translúcidas branco prata, como organoides, e alguns poços destacados com um anel fino de luz verde menta (#7fe0c3) e linhas de medição finíssimas brancas, como uma interface de análise holográfica. No primeiro plano à direita, um poço maior desfocado; ao fundo os poços perdem-se em bokeh. As partículas de um dos poços formam uma pequena onda de voz. Luz fria lateral, reflexos especulares no vidro, estética de laboratório de ponta, calma e precisa. Sem texto legível, sem números, sem logótipos."
+  },
+  {
+    "file": "clinica-cima.png",
+    "ratio": "3:2",
+    "ref": "https://www.orakl-oncology.com/assets/q75-w1800-h1200/70cf6ff2/hospital.png.webp",
+    "prompt": "Fotografia editorial tirada de cima, em plano picado de cerca de 60 graus, do átrio de uma clínica moderna em Portugal. Chão de mosaico bege claro grande, uma escada com corrimão metálico no canto superior esquerdo, candeeiros cilíndricos brancos suspensos a entrar no enquadramento por cima, uma parede de madeira escura e um banco estofado amarelo mostarda no canto superior direito. Ao centro, um grupo de seis profissionais de saúde em círculo a conversar descontraídos: três de bata branca e três de farda azul escura, um deles segura um telemóvel com um brilho subtil verde menta no ecrã. Luz quente de interior a misturar com luz natural, sombras suaves no chão, tons quentes bege, castanho e branco, grão de filme leve, sensação documental e humana. Sem texto, sem logótipos."
+  },
+  {
+    "file": "automacao.png",
+    "ratio": "16:9",
+    "ref": "https://www.orakl-oncology.com/assets/q75-w2500-h1395/606e4b02/rose.png.webp",
+    "prompt": "Fotografia de produto hiper-realista dentro de um ambiente técnico branco e cinzento claro, composição 16:9, ponto de vista ligeiramente abaixo e de frente. No centro, um equipamento automático de aço escovado e vidro com uma fila de doze pontas finas transparentes suspensas que descem verticalmente, cada uma com uma gota de líquido verde menta (#7fe0c3) translúcido, sobre uma placa retangular de vidro com dezenas de pequenos poços preenchidos do mesmo menta suave, como uma agenda em grelha. Ao fundo desfocado, uma receção de clínica clara com monitores apagados, armários brancos e luz fria de teto em tiras. Reflexos limpos no vidro, profundidade de campo curta, paleta branco, cinzento prata e menta, estética precisa e premium. Sem texto, sem logótipos."
+  },
+  {
+    "file": "equipa-clinica.png",
+    "ratio": "3:2",
+    "ref": "https://www.orakl-oncology.com/assets/q75-w2500-h1668/7621bf8d/orakl_oncology_39.jpg.webp",
+    "prompt": "Fotografia de grupo descontraída numa clínica portuguesa luminosa, composição 3:2. Cerca de catorze profissionais de clínica (rececionistas, fisioterapeutas, quiropráticos, dentistas) entre os 25 e os 55 anos, de roupa casual elegante com camisolas de malha em tons verde, laranja, cor-de-rosa, castanho e azul escuro, alguns sentados e a rir num sofá bege claro, outros de pé atrás com os braços nos ombros uns dos outros, dois agachados à frente. Grandes janelas brancas ao fundo com luz natural difusa e cortinas brancas. Um tapete azul no chão. Atmosfera alegre, espontânea, verdadeira, tons naturais, nitidez editorial. Sem texto, sem logótipos."
+  },
+  {
+    "file": "leiria-noite.png",
+    "ratio": "16:9",
+    "ref": "https://www.orakl-oncology.com/assets/q75-w1920-h1080/0d95692e/kendall_square.jpg.webp",
+    "prompt": "Fotografia de arquitetura ao crepúsculo, hora azul, composição 16:9 de baixo para cima numa rua de Leiria, Portugal. Ao centro, um edifício moderno de escritórios com fachada de vidro e lâminas verticais acobreadas, janelas iluminadas em amarelo quente; à esquerda, um prédio escuro com varandas e luzes quentes e um edifício antigo de pedra e tijolo no rés-do-chão com montras iluminadas; à direita, outro prédio envidraçado a refletir o céu. Céu violeta azulado limpo com uma lua pequena no topo. Ao fundo, discreto, o contorno do castelo de Leiria iluminado no morro. Linhas verticais direitas, contraste suave, cores violeta, azul, cobre e amarelo. Sem texto, sem logótipos, sem pessoas em destaque."
+  }
+]

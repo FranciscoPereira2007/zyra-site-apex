@@ -1,0 +1,32 @@
+[
+  {
+    "file": "foguetao.png",
+    "ratio": "16:9",
+    "ref": "http://uploads.webflow.com/5a605e59972ec700011edfed/5a60ae79ea61a60001a8d16a_MCO%20Rocket.png",
+    "prompt": "Render 3D fotorrealista de um foguetão espacial branco, comprido e esguio, do tipo lançador pesado europeu, visto de lado e ligeiramente de baixo, em diagonal: a ponta arredondada no canto superior direito e a base no canto inferior esquerdo, a subir num ângulo de cerca de 30 graus. Corpo central branco mate com faixas cinzentas claras finas e juntas de painéis subtis, dois propulsores laterais brancos mais curtos presos à parte de baixo, e uma faixa fina verde menta (#5eead4) a meio do corpo. No lugar do emblema, um pequeno quadrado azul marinho com um ícone branco simples de onda de voz, sem letras. Dos três bocais sai um jato de fogo curto, branco no centro, laranja e rosa pálido nas pontas, a desfazer-se num rasto de fumo branco suave e desfocado para a esquerda. Luz de estúdio suave vinda de cima à direita, reflexos brilhantes no nariz, sombras azuladas no lado de baixo. Fundo totalmente liso em gradiente azul marinho a 45 graus, de #0b2645 no canto inferior esquerdo para #114f7e no canto superior direito, sem estrelas, sem planetas. O foguetão ocupa cerca de 85 por cento da largura, com bastante espaço livre à volta. Estilo ilustração promocional limpa, nítida, alta resolução. Sem texto, sem logótipos, sem bandeiras."
+  },
+  {
+    "file": "avatar-voz.png",
+    "ratio": "1:1",
+    "ref": "http://uploads.webflow.com/5a605e59972ec700011edfed/5a67051dec692f00012160b9_Screen%20Shot%202018-01-23%20at%2010.48.46.png",
+    "prompt": "Fotografia quadrada de retrato, enquadramento do peito para cima, sujeito centrado e a olhar para a câmara com um sorriso largo e aberto, ombros a ocupar a parte de baixo da imagem. Uma rececionista portuguesa de clínica, por volta dos 35 anos, cabelo castanho apanhado, com um auricular de chamada leve com microfone junto à boca, casaco de malha cinzento escuro com textura espinhada por cima de uma camisola verde menta. Fundo de estúdio liso, branco acinzentado, com uma sombra suave atrás. Luz de estúdio frontal difusa, tons quentes na pele, aspeto de foto de perfil simpática e um pouco descontraída, cores saturadas mas naturais. Sem texto, sem logótipos."
+  },
+  {
+    "file": "avatar-whatsapp.png",
+    "ratio": "1:1",
+    "ref": "http://uploads.webflow.com/5a605e59972ec700011edfed/5a6718d1da0e5a0001897620_Screen%20Shot%202018-01-23%20at%2012.13.02.png",
+    "prompt": "Fotografia quadrada de retrato, do peito para cima, sujeito centrado e virado para a câmara, sorriso divertido. Um homem português de 40 anos, barba curta, camisola cor de laranja queimado por baixo de um blazer de lã castanho, a segurar um telemóvel perto do queixo com o ecrã virado para ele, o ecrã a emitir um brilho verde menta suave. Fundo de estúdio liso, branco quente, luz frontal difusa com uma ligeira sombra atrás do ombro. Aspeto de foto de perfil simpática, cores quentes e vivas. Sem texto legível no ecrã, sem logótipos."
+  },
+  {
+    "file": "avatar-crm.png",
+    "ratio": "1:1",
+    "ref": "http://uploads.webflow.com/5a605e59972ec700011edfed/5a6723f74b1e660001c100d7_Screen%20Shot%202018-01-23%20at%2013.00.26.png",
+    "prompt": "Fotografia quadrada de retrato, do peito para cima, sujeito centrado e a olhar para a câmara com um sorriso confiante. Uma fisioterapeuta portuguesa de 30 anos, cabelo escuro solto, bata branca de clínica com gola verde menta, a segurar um tablet encostado ao peito com o ecrã ligeiramente visível a mostrar blocos de cor de uma agenda semanal, sem texto legível. Fundo de estúdio liso cinzento muito claro, luz frontal difusa e uma sombra suave atrás. Aspeto de foto de perfil limpa e simpática, cores naturais. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rececao-noite-faixa.png",
+    "ratio": "21:9",
+    "ref": "",
+    "prompt": "Fotografia panorâmica larga de uma receção de clínica em Portugal à noite, já fechada: balcão de madeira clara à esquerda, cadeira vazia, candeeiro apagado, janelas grandes com a cidade em tons azul marinho lá fora. A única luz vem de um telemóvel pousado no balcão, com o ecrã aceso a brilhar em verde menta e a iluminar a madeira. Paleta dominada por azul marinho profundo (#0b2645 a #114f7e) com o ponto de luz menta, grão fino de câmara, profundidade de campo curta com o telemóvel em foco. Espaço livre e escuro no centro e à direita para texto por cima. Sem pessoas, sem texto, sem logótipos."
+  }
+]

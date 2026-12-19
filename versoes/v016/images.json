@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-portatil.png",
+    "ratio": "16:10",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f58b7f1daae23430e2b42cd_productscreen%402x.png",
+    "prompt": "Captura de ecrã de uma aplicação web em modo escuro, vista de frente e a encher todo o enquadramento, como o ecrã de um portátil. Fundo da interface quase preto (#16181d) com painéis cinzento grafite (#222529) de cantos arredondados e contornos finos cinzento azulado. À esquerda, uma barra lateral estreita com ícones de linha brancos e um ícone ativo num círculo com gradiente rosa coral para azul lavanda (#f85d7f para #6b81fa). Ao centro, uma grelha grande de agenda semanal de clínica com cinco colunas de dias e blocos de marcação de cantos arredondados em verde menta (#13cc78), lavanda e coral suave, dispostos como num calendário real. À direita, um painel vertical de chamada em curso: avatar redondo desfocado de uma paciente, uma onda de voz horizontal em gradiente rosa para azul para verde água (#a0fbcd) e linhas cinzentas que sugerem uma transcrição. Brilho suave nos painéis, sem reflexos fortes, nitidez de ecrã Retina, estilo de mockup de produto SaaS premium. Paleta: preto, grafite, menta, lavanda, coral. Sem texto legível, sem números, sem logótipos."
+  },
+  {
+    "file": "ecra-produto.png",
+    "ratio": "4:3",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f58c2ed7133105227113ec3_productscreen-02%402x.png",
+    "prompt": "Ecrã de produto em modo escuro, enquadramento 4:3 de frente, como uma janela de aplicação a ocupar toda a imagem com cantos arredondados. Fundo quase preto (#141519). No topo, uma barra fina com três pontos de janela. Na zona principal, uma chamada telefónica em curso numa clínica: à esquerda, um cartão grande de vídeo com uma rececionista portuguesa de 30 anos, cabelo castanho apanhado, auricular discreto, sorriso tranquilo, fotografada numa receção de clínica clara e desfocada ao fundo; à direita, dois cartões mais pequenos empilhados, um com uma paciente a falar ao telemóvel em casa à noite com luz quente de candeeiro e outro com uma onda de voz em gradiente rosa coral, azul lavanda e verde água (#f85d7f, #6b81fa, #a0fbcd) sobre grafite. Em baixo, uma barra de controlos redondos cinzentos e um botão central verde menta (#13cc78). Contornos de cartões cinzento azulado (#2b333d), cantos de 18 px, luz suave. Estilo de captura de app de reuniões premium. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "retrato-1.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f5a14584d89ee9fb66e2031_User%201.jpg",
+    "prompt": "Retrato fotográfico quadrado, enquadramento de cabeça e ombros, centrado, de um quiroprático português de 38 anos, cabelo escuro curto, barba bem aparada, sorriso confiante a olhar para a câmara, bata clínica branca aberta sobre polo azul marinho. Fundo liso e desfocado em cinzento quente claro, luz natural suave vinda de uma janela à esquerda, ligeira sombra à direita. Estilo de foto de avatar de testemunho em site SaaS, nítido, pele natural, cores neutras. Será recortado em círculo pequeno, por isso o rosto ocupa o centro com espaço à volta. Sem texto, sem logótipos."
+  },
+  {
+    "file": "retrato-2.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f5a1459c5c20058a50bdb68_User%206.jpg",
+    "prompt": "Retrato fotográfico quadrado, enquadramento de cabeça e ombros, centrado, de uma rececionista de clínica portuguesa de 28 anos, cabelo castanho claro pelos ombros, sorriso aberto a olhar para a câmara, camisola de malha creme, a segurar um telemóvel junto ao peito com um leve reflexo verde menta no ecrã. Fundo liso desfocado em bege suave, luz de estúdio difusa e quente. Estilo de foto de avatar de testemunho em site SaaS, nítido e natural. Será recortado em círculo pequeno, rosto ao centro. Sem texto, sem logótipos."
+  },
+  {
+    "file": "retrato-3.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f5a1458db5687a8d23e27c1_User%203.jpg",
+    "prompt": "Retrato fotográfico quadrado, enquadramento de cabeça e ombros, centrado, de um homem português de 55 anos, cabelo grisalho curto, óculos de armação fina, sorriso tranquilo a olhar para a câmara, camisa azul clara, telemóvel na mão encostado ao ouvido como se tivesse acabado de marcar uma consulta. Fundo liso desfocado em cinzento azulado, luz suave e uniforme. Estilo de foto de avatar de testemunho em site SaaS, nítido, cores naturais. Será recortado em círculo pequeno, rosto ao centro. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta-aurora.png",
+    "ratio": "21:9",
+    "ref": "https://cdn.prod.website-files.com/5f574f48665e0ed6e8f81c80/5f589d998aea1228225a9c25_product-icons-set.svg",
+    "prompt": "Fundo panorâmico 21:9 quase preto (#0f0f11) com uma aurora suave a nascer da parte de baixo: um brilho difuso em gradiente rosa coral (#f85d7f) à esquerda, azul lavanda (#6b81fa) ao centro e verde água menta (#a0fbcd) à direita, como luz por detrás de um horizonte. Espalhados à volta, a flutuar a diferentes alturas e profundidades, seis ícones 3D de aplicação em forma de quadrado de cantos muito arredondados, com acabamento brilhante e sombras suaves por baixo, nas cores turquesa (#00D0CC), vermelho coral (#FF5456), laranja (#FF9C54), lilás (#B086FF), verde (#00D577) e azul lavanda; cada um com um símbolo branco simples em linha: telefone, balão de mensagem, calendário, onda de voz, documento e sino. Os ícones ficam junto às margens esquerda e direita, o centro fica vazio e escuro para texto por cima. Estilo render 3D limpo, profundidade de campo ligeira, minimalista e premium. Sem texto, sem logótipos."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "banner-colagem.png",
+    "ratio": "4:3",
+    "ref": "https://wedoflow.cdn.modulify.website/images/New-Banner.png",
+    "prompt": "Colagem editorial em fundo quase preto (#050807), igual a um banner de loja de templates premium: oito a dez ecrãs de software rectangulares, com cantos arredondados, dispostos numa grelha diagonal inclinada cerca de 20 graus e em ligeira perspetiva 3D, como cartões a flutuar em camadas, uns mais perto e outros mais longe, a sair pela borda direita e inferior da imagem. Os ecrãs mostram interfaces escuras de um CRM para clínicas: agenda semanal com blocos de consulta coloridos em menta e cinzento, lista de conversas de WhatsApp com bolhas, uma ficha de paciente com odontograma simplificado, um ecrã de chamada com onda de voz. Luz suave vinda do canto superior direito, brilho menta (#5ef2c2) difuso atrás dos cartões, sombras longas e macias, reflexos subtis tipo vidro nas margens. Paleta: preto, grafite, cinzento claro e menta. Nitidez alta, aspeto de render de produto. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "card-transcricao.png",
+    "ratio": "4:5",
+    "ref": "https://wedoflow.cdn.modulify.website/images/cms/84195d77d6_69eb7915d5f541024aa05b46_thumbnail.webp",
+    "prompt": "Miniatura vertical ao estilo dos cartões de pré-visualização de templates: fundo escuro liso grafite (#0d1512) com um gradiente menta muito suave no topo, e ao centro um iPhone moderno em vista frontal ligeiramente inclinado, a ocupar 70% da altura, com o ecrã a mostrar uma chamada em curso no topo (avatar redondo, botão vermelho) e por baixo linhas de texto transcrito em blocos alternados cinzento e menta, como legendas de uma conversa. Por trás do telemóvel, uma onda de voz 3D fina em menta brilhante a atravessar a imagem na horizontal. Luz de estúdio suave, reflexo discreto no vidro, sombra macia por baixo. Composição centrada, muito espaço negativo, aspeto premium e limpo. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "card-lembrete.png",
+    "ratio": "4:5",
+    "ref": "https://wedoflow.cdn.modulify.website/images/cms/4696882855_69f205254b6e04bed991c12e_thumbnail.jpg",
+    "prompt": "Miniatura vertical tipo cartão de template: fotografia de uma mão de mulher a segurar um smartphone em primeiro plano, numa sala de estar portuguesa à noite com luz quente de candeeiro desfocada ao fundo. No ecrã, uma notificação de mensagem destacada em menta (#5ef2c2) no topo, com um pequeno ícone de calendário, a sugerir o lembrete de consulta da véspera. Enquadramento vertical, o telemóvel no terço central, profundidade de campo curta, bokeh quente e verde menta ao fundo, tons escuros e ricos, grão fotográfico fino, estética editorial. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "card-fatura.png",
+    "ratio": "4:5",
+    "ref": "https://wedoflow.cdn.modulify.website/images/cms/c89872dca4_69d51fa0d25a43cbd4650d12_thumbnail.webp",
+    "prompt": "Miniatura vertical tipo cartão de template: balcão de receção de uma clínica moderna em Portugal, em madeira clara e pedra escura, visto de cima a 45 graus. Em cima do balcão, um tablet escuro a mostrar uma fatura simples com tabela e um selo verde menta, ao lado uma pequena impressora de recibos com um talão a sair, um terminal de pagamento e uma planta pequena. Luz lateral suave de janela, sombras macias, paleta escura com acentos menta (#5ef2c2) e madeira quente. Estilo fotografia de produto editorial, nítido, sem pessoas. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "",
+    "prompt": "Render 3D abstrato para fundo de secção de preços, em fundo preto profundo (#050505): três formas de vidro fosco translúcido, arredondadas como pílulas grandes, a flutuar em diagonal da esquerda para a direita, com iluminação interna menta (#5ef2c2) e reflexos cinzento prata, e uma onda de voz fina em menta a atravessá-las como um fio de luz. Partículas de luz muito pequenas ao fundo, nevoeiro suave, profundidade de campo leve. Centro da imagem mais escuro para o texto ficar legível por cima, brilho concentrado nas laterais. Estilo render Octane de alta qualidade, premium, minimalista. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta-rececao.png",
+    "ratio": "21:9",
+    "ref": "",
+    "prompt": "Fotografia panorâmica de uma receção de clínica moderna em Portugal à noite, vazia e calma: balcão de madeira clara à direita da imagem, um smartphone pousado em cima com o ecrã aceso em menta suave (#5ef2c2), candeeiros pendentes quentes, parede de pedra escura e uma planta grande. Metade esquerda da imagem bem escura e limpa (parede em sombra) para o texto ficar legível. Luz cinematográfica, contraste suave, tons escuros com acentos menta e madeira quente, profundidade de campo média. Sem pessoas, sem texto, sem logótipos."
+  }
+]

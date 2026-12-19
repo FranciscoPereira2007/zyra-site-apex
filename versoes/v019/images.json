@@ -1,0 +1,38 @@
+[
+ {
+  "file": "fluxo.png",
+  "ratio": "16:9",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/06/GK_Code-flow-graphic-1024x576.png",
+  "prompt": "Infografia 3D em fundo transparente ou preto profundo (#08070d), composição horizontal 16:9. À esquerda, uma coluna vertical de oito etiquetas retangulares cinzento escuro semitransparentes com cantos ligeiramente arredondados e contorno violeta fino (#a855f7), cada uma com um pequeno ícone de linha violeta à esquerda e uma barra clara curta no lugar do texto: ícone de telefone, balão de WhatsApp, envelope de SMS, envelope de email, calendário, ficha clínica, relógio de 22h, sino de lembrete. De cada etiqueta sai uma linha de circuito violeta com nós redondos brilhantes, que se curva e converge para o centro, com um nevoeiro violeta e lilás difuso e luminoso a envolver as linhas do lado esquerdo. Ao centro, um grande losango de cantos muito arredondados, cinzento grafite translúcido com contorno azul elétrico fino a brilhar, e dentro um círculo branco com uma onda de voz estilizada branca e grossa (sem letras). Do lado direito saem linhas em menta e ciano (#00FFE0) com nós brilhantes e um feixe de luz ciano suave, a ligar a três caixas cinzento escuro com contorno menta: em cima uma caixa pequena com ícone de foguetão menta, ao meio uma caixa alta com quatro ícones de visto em círculo menta seguidos de barras claras, em baixo uma caixa pequena com ícone de calendário com visto. Estilo de interface de produto SaaS premium, luz neon suave, profundidade subtil, nitidez alta. Sem texto legível, sem logótipos."
+ },
+ {
+  "file": "orbita.png",
+  "ratio": "7:6",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/10/gitkraken_keif_ai-robot-models.png",
+  "prompt": "Ilustração 3D original, simpática e premium: um pequeno assistente em forma de orbe de vidro verde-menta com dois olhos de luz e um auricular, a segurar um telemóvel com uma bolha de conversa, flutuar sobre fundo escuro violeta e azul com brilhos, estilo render de mascote tech moderna, sem texto, sem logótipos, sem semelhança com mascotes existentes."
+ },
+ {
+  "file": "card-voz.png",
+  "ratio": "7:6",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/06/GKD_column3-1.png",
+  "prompt": "Cartão de produto em fundo cinzento escuro quase preto (#1f1f1f). Na metade de cima, um ecrã de software escuro em perspetiva 3D, inclinado e rodado cerca de 15 graus, a sair pelo canto superior direito e cortado pela margem direita, com sombra suave. O ecrã mostra um CRM de clínica em modo escuro: barra lateral esquerda cinzenta com uma lista de itens com pequenos ícones e números à direita, e na área principal a transcrição de uma chamada telefónica em balões alternados, uma forma de onda de voz horizontal em violeta e menta no topo, e linhas finas coloridas (ciano, magenta, azul) como uma linha temporal com nós redondos. Cores de destaque ciano #00FFE0, magenta #EC7FFF e azul #196FFF sobre cinzento grafite. Luz uniforme de ecrã, nitidez alta, estilo screenshot de produto SaaS premium. Espaço vazio escuro em baixo e no canto superior esquerdo. Sem texto legível, sem logótipos."
+ },
+ {
+  "file": "card-whatsapp.png",
+  "ratio": "7:6",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/06/GL_column3-1.png",
+  "prompt": "Cartão de produto em fundo cinzento escuro quase preto (#1f1f1f). Na metade de cima, um ecrã de software escuro em perspetiva 3D, inclinado e rodado cerca de 15 graus, a sair pelo canto superior direito e cortado pela margem direita, com sombra suave. O ecrã mostra uma caixa de conversas de WhatsApp num CRM de clínica em modo escuro: coluna esquerda com lista de conversas com avatares circulares e pontos verdes de não lido, e à direita uma conversa aberta com balões cinzentos do paciente e balões verde menta da assistente, um cartão de confirmação de consulta com ícone de calendário e visto. Cores de destaque verde menta #00FFE0, verde WhatsApp suave e violeta #a855f7 sobre grafite. Nitidez alta, estilo screenshot de produto SaaS premium. Espaço vazio escuro em baixo e no canto superior esquerdo. Sem texto legível, sem logótipos."
+ },
+ {
+  "file": "card-crm.png",
+  "ratio": "7:6",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/06/GKI_column3-1.png",
+  "prompt": "Cartão de produto em fundo cinzento escuro quase preto (#1f1f1f). Na metade de cima, um ecrã de software escuro em perspetiva 3D, inclinado e rodado cerca de 15 graus, a sair pelo canto superior direito e cortado pela margem direita, com sombra suave. O ecrã mostra a agenda semanal de uma clínica em modo escuro: grelha de sete colunas com horas à esquerda, blocos de consulta retangulares arredondados em violeta, azul, ciano e magenta, uma linha vermelha fina da hora atual, e uma pequena barra lateral com mini calendário mensal e ícones de lembrete SMS, email e fatura. Cores de destaque violeta #7900C9, azul #196FFF, ciano #00FFE0 sobre grafite. Nitidez alta, estilo screenshot de produto SaaS premium. Espaço vazio escuro em baixo e no canto superior esquerdo. Sem texto legível, sem logótipos."
+ },
+ {
+  "file": "mascote-final.png",
+  "ratio": "4:3",
+  "ref": "https://www.gitkraken.com/wp-content/uploads/2026/06/Keif-Illustration-1024x791.png",
+  "prompt": "Ilustração 3D original, simpática e premium: um pequeno assistente em forma de orbe de vidro verde-menta com dois olhos de luz e um auricular, a segurar um telemóvel com uma bolha de conversa, flutuar sobre fundo escuro violeta e azul com brilhos, estilo render de mascote tech moderna, sem texto, sem logótipos, sem semelhança com mascotes existentes."
+ }
+]

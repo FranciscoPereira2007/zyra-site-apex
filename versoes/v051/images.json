@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hero-agente.png",
+    "ratio": "16:9",
+    "ref": "https://postiz.com/videos/hero-mobile-agentic-poster.jpg",
+    "prompt": "Render digital limpo, estilo imagem de produto SaaS, formato 16:9. Fundo inteiro em gradiente radial muito saturado: no centro superior um brilho azul elétrico claro (#6b8dff) que se funde em violeta (#5a4be6) e depois em roxo profundo (#3f10a8) nos cantos, luz suave e difusa, sem ruído. No terço inferior e central, a ocupar cerca de 90% da largura e a começar a 22% da altura, uma janela de aplicação escura (#1c1c1c) com cantos muito arredondados, cortada pela margem inferior da imagem, com uma moldura grossa lilás translúcida de 8 px a brilhar à volta (#8c78ff com 55% de opacidade). Dentro da janela, à esquerda, uma barra lateral um pouco mais escura com um pequeno ícone redondo prateado no topo e quatro linhas desfocadas cinzentas a imitar um menu; à direita, um painel escuro vazio com uma forma de onda de voz fina em rosa (#FC69FF) e uma barra de escrita arredondada em baixo, tudo a sugerir um painel de receção de clínica com uma chamada a decorrer. Sombra profunda por baixo da janela. Sem texto legível, sem letras, sem logótipos."
+  },
+  {
+    "file": "noite-rececao.png",
+    "ratio": "16:9",
+    "ref": "https://i.ytimg.com/vi/BdsCVvEYgHU/maxresdefault.jpg",
+    "prompt": "Fotografia cinematográfica 16:9, como miniatura de vídeo de produto. Receção de uma clínica moderna em Portugal à noite, vazia, luzes principais apagadas. Balcão de madeira clara e pedra branca no terço direito da imagem, com um smartphone pousado de ecrã para cima a emitir um brilho violeta e rosa (#B611B0, #FC69FF) que ilumina suavemente o balcão. Ao fundo, parede com um relógio redondo minimalista e uma janela com a cidade desfocada em bokeh azul escuro. Iluminação de ambiente em roxo profundo (#2a1660) e azul noite, com uma faixa de luz neon violeta muito ténue no teto. O lado esquerdo da imagem é mais escuro e limpo, quase preto (#0b0a12), para deixar espaço a texto. Profundidade de campo curta, grão fino, contraste alto. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "passo-demo.png",
+    "ratio": "16:10",
+    "ref": "https://postiz.com/images/features/scheduling.webp",
+    "prompt": "Imagem 16:10 ao estilo dos cartões de funcionalidades de um site SaaS escuro: sobre um fundo em gradiente ameixa (#4A0047 para #B611B0), um portátil prateado visto a três quartos numa secretária de receção de clínica, ecrã escuro a mostrar uma videochamada com uma grelha de agenda semanal desfocada e blocos de consultas em azul (#3186FF) e violeta (#5608d5), como num calendário. Ao lado, um caderno, uma caneta e um pequeno vaso com planta verde. Luz suave lateral, reflexos rosa no metal do portátil. Composição com o portátil a ocupar 70% do quadro, cortado ligeiramente à direita e em baixo, cantos arredondados. Sem texto legível, sem logótipos, sem pessoas visíveis."
+  },
+  {
+    "file": "passo-numero.png",
+    "ratio": "16:10",
+    "ref": "https://postiz.com/images/features/ai-agents.webp",
+    "prompt": "Imagem 16:10 sobre fundo em gradiente azul profundo (#164cd9 para #002584), estilo cartão de funcionalidade SaaS escuro. Em primeiro plano, uma mão a segurar um smartphone moderno na vertical, ligeiramente inclinado, ecrã escuro com uma lista de definições em cartões cinzento escuro (#222) com cantos arredondados e um interruptor rosa (#FC69FF) ligado, a sugerir o reencaminhamento de chamadas. Ícone de telefone e uma seta curva luminosa a sair do telemóvel para a direita. Luz de estúdio suave, reflexo azul no vidro, fundo limpo com leve vinheta. Sem texto legível, sem números, sem logótipos."
+  },
+  {
+    "file": "cta-brilho.png",
+    "ratio": "21:9",
+    "ref": "https://postiz.com",
+    "prompt": "Fundo abstrato panorâmico 21:9 para a secção final de um site escuro: preto quase puro (#0E0E0E) em cima, a abrir em baixo ao centro num brilho radial roxo e violeta (#5a1fd0, #2f007b) com um toque azul elétrico no núcleo, como um nascer de luz atrás do horizonte. Por cima do brilho, uma onda de voz fina e contínua em rosa neon (#FC69FF) a atravessar a imagem de lado a lado, com pequenas partículas luminosas. Muito limpo, muito espaço negativo no centro para um título. Sem texto, sem logótipos."
+  }
+]

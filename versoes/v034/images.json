@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "6:5",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/694c2a6cc1c6ec03114cfd1f_15037ce724ea662de5056d9180adf6e5_hero-photo.jpg",
+    "prompt": "Fotografia editorial realista, enquadramento horizontal 6:5, luz quente de fim de tarde dentro de uma sala acolhedora. Em primeiro plano à esquerda, desfocado, o encosto de um cadeirão bege claro que ocupa a faixa esquerda do quadro (efeito de câmara por cima do ombro). Ao centro um sofá de pele creme com almofadas grandes. Sentado à esquerda no sofá, um homem de cerca de 35 anos, careca, barba castanha cerrada, camisa de ganga cinzenta escura, mãos abertas a gesticular enquanto explica algo. Sentada à direita, uma mulher de cerca de 30 anos, cabelo escuro preso, camisola de gola alta verde azeitona, mãos entrelaçadas no colo, a olhar para ele. Contexto Zyra: estão na sala de espera de uma clínica em Portugal e ela segura discretamente um telemóvel com o ecrã a brilhar em verde menta suave. Atrás à esquerda uma estante branca com pastas de arquivo azuis e pretas e um vaso pequeno com planta verde; atrás à direita cortinados cinzentos pesados até ao chão. Em baixo, ao centro, uma mesa baixa com uma taça de pétalas vermelhas. Paleta: creme, cinzento quente, verde azeitona, castanho, pequeno toque menta. Profundidade de campo média, grão fino, aspeto de fotografia de banco premium. Sem texto, sem logótipos."
+  },
+  {
+    "file": "agente.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/694c3904a57f6a4184aee4a3_about-therapist.webp",
+    "prompt": "Retrato fotográfico quadrado 1:1, enquadramento a meio corpo, centrado. Uma rececionista de clínica portuguesa de cerca de 55 anos, cabelo grisalho curto apanhado para trás, óculos de massa pretos retangulares, brincos pequenos dourados, sorriso caloroso de boca ligeiramente aberta, queixo pousado sobre as mãos entrelaçadas, cotovelos apoiados numa secretária de madeira escura envernizada com reflexos avermelhados. Veste camisa branca de algodão larga com mangas dobradas e botões dourados. Fundo: painéis verticais de madeira castanha escura com riscas suaves, ligeiramente desfocado. Em baixo à direita, a tampa cinzenta de um portátil aberto, cortada pelo enquadramento; em baixo à esquerda, folhas de papel brancas. Contexto Zyra: no canto da secretária um auricular sem fios e um telemóvel com reflexo menta discreto. Luz de estúdio suave vinda da frente, tons quentes castanhos e brancos, contraste médio, nitidez alta no rosto. Sem texto, sem logótipos."
+  },
+  {
+    "file": "voz.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/694c4218dafae97fa530c7ca_b5d2e1a0ed15b4585b82c3f37af11f20_service1.webp",
+    "prompt": "Fotografia quadrada 1:1 pensada para ser recortada em círculo, sujeito centrado. Dois adultos de cerca de 30 anos sentados lado a lado num sofá cinzento claro de tecido, numa sala de espera de clínica em Portugal com parede branca lisa atrás e uma almofada cinzenta clara. À esquerda uma mulher de cabelo castanho comprido ondulado, camisola de malha em dois tons (terracota em cima, creme em baixo, divisão diagonal), a olhar em frente com ar atento. À direita um homem de cabelo escuro curto e barba aparada, camisola de malha cinzenta, a segurar um telemóvel junto ao ouvido numa chamada, mãos de ambos pousadas sobre o colo de calças de ganga. No canto inferior esquerdo, a ponta de uma planta verde. Luz natural difusa de janela, branca e suave, tons neutros cinza, creme e terracota. Sem texto, sem logótipos."
+  },
+  {
+    "file": "whatsapp.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/694c4218b97799d627f104db_d3e07b00e6be6e0c6023123ed7d207f1_service2.webp",
+    "prompt": "Fotografia quadrada 1:1 pensada para ser recortada em círculo, sujeito centrado, mesmo estilo da imagem voz.png. Uma mulher portuguesa de cerca de 40 anos sentada num sofá de tecido cinzento claro, contra uma parede branca lisa, camisola de malha bege, cabelo castanho apanhado, a sorrir ligeiramente enquanto escreve uma mensagem num telemóvel segurado com as duas mãos; o ecrã emite um brilho verde menta suave no rosto. Ao lado dela, uma almofada cinzenta e uma mala de tecido. Luz natural de janela, difusa e branca, paleta neutra cinzento, creme e bege com um único toque menta. Fotografia de banco premium, nítida, grão fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "metricas.png",
+    "ratio": "2:1",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/69510c22edfae48bfb6af9b8_metrics.webp",
+    "prompt": "Fotografia horizontal larga 2:1, vista picada de cima a cerca de 45 graus para uma sala de espera de clínica acolhedora. Um sofá comprido de veludo verde garrafa escuro na diagonal do centro para a direita, sobre chão de soalho de madeira clara em tons de mel. Sentado no braço esquerdo do sofá, um jovem de camisola de alças branca e calças pretas, descalço, a falar ao telemóvel; deitada no sofá, uma jovem loira de top branco, apoiada no cotovelo, a olhar para o ecrã de outro telemóvel com brilho menta. Em baixo à direita uma planta espada de São Jorge em primeiro plano, desfocada. À esquerda, vasos com plantas tropicais verdes altas junto a uma parede bege. Em cima à direita, uma mesa de centro de madeira de nogueira de estilo anos 60 e um cadeirão de veludo cor de tijolo. Luz quente de tarde, tons verde, mel e terracota, sombras suaves. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta.png",
+    "ratio": "21:9",
+    "ref": "https://cdn.prod.website-files.com/693e902c6dc4ee571d181ccc/69512c78277733cc29f396be_cta-background.webp",
+    "prompt": "Fotografia a preto e branco, panorâmica 21:9, alto contraste, luz dura de janela a entrar em feixes recortados (padrão de luz e sombra de estores e folhas) sobre uma cama de lençóis brancos amarrotados. Uma jovem de cabelo curto claro, de top de alças claro, deitada de barriga para baixo no lado direito do quadro, apoiada no cotovelo, a mão na cabeça, olhos semicerrados, a olhar para um telemóvel pousado na cama à frente dela (o ecrã acende, mas fica cinzento claro por ser preto e branco). À esquerda do quadro, um espelho alto de moldura escura que reflete a cama. Em primeiro plano, em baixo, um livro aberto. Metade esquerda mais escura, para permitir sobrepor texto branco. Grão de filme visível, ambiente calmo e noturno. Sem texto, sem logótipos."
+  }
+]

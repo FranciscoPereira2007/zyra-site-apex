@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hero-isometrico.png",
+    "ratio": "16:9",
+    "ref": "https://embed-ssl.wistia.com/deliveries/e36ba6d809f9a763aeb8c144b76d5017b9524dd9.jpg",
+    "prompt": "Render 3D isométrico, estilo ilustração técnica limpa e premium, fundo liso azul-marinho muito escuro em gradiente suave (#252e41 no topo a #0d0f14 em baixo), sem horizonte. Do lado direito da imagem, a ocupar cerca de 45% da largura e a sair pelo canto inferior direito, uma grande laje retangular em ângulo isométrico, cor cinza-azulado mate (#3a4558) com aresta frontal visível e iluminação suave de cima à esquerda. Em cima da laje, uma miniatura de clínica moderna portuguesa: um pequeno edifício de vidro e betão claro com balcão de receção, cadeiras de sala de espera, vasos com plantas, maquetes de pacientes em silhueta cinza-prateada, um telemóvel gigante deitado com o ecrã a brilhar suavemente, pequenos cubos empilhados como pastas de fichas clínicas e um calendário 3D com quadrados. No topo direito da laje, onde no original há um navio e gruas, coloca uma antena de comunicações elegante com dois braços e pequenos blocos azuis pendurados, como mensagens a chegar. Uma linha fina verde-menta luminosa (#1dc28b) sai do canto superior direito e liga-se ao telemóvel, como um percurso de chamada. Do lado esquerdo, a meia altura, uma pequena onda sinusoidal fina cinza-azulada, como linha de voz. Paleta monocromática de azuis acinzentados e prata, metal acetinado, sombras macias, profundidade de campo nula, muito espaço negativo à esquerda para texto. Sem texto, sem logótipos."
+  },
+  {
+    "file": "botao-chamada.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/612c8ba675843d7428e67ee9/61a66a3bf30337c46ebf5c14_scroll-1-desk-tive-animation.json",
+    "prompt": "Render 3D de produto, fundo quase preto azulado (#0c0f14) com um halo radial muito suave azul (#4285f5) atrás do objeto. Ao centro, em ângulo de três quartos ligeiramente de cima, um pequeno dispositivo retangular arredondado, tipo telemóvel compacto ou terminal de receção, em plástico mate cinza-grafite com aresta prateada, a ocupar 55% da imagem. No centro da face frontal, um único botão circular grande e ligeiramente côncavo, a ser premido por um dedo indicador realista vindo do canto superior direito; o botão acende com um anel de luz verde-menta (#1dc28b) e dele saem três arcos concêntricos finos de luz, como ondas de voz. Pequeno LED azul no topo do dispositivo. Luz de estúdio suave de cima, reflexos discretos, sombra de contacto curta. Estilo tecnológico limpo, minimalista, cores frias. Sem texto, sem logótipos."
+  },
+  {
+    "file": "mapa-portugal.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/612c8ba675843d7428e67ee9/61a66ebfe85fc85441e4394e_scroll-2-desk-tive-animation.json",
+    "prompt": "Ilustração 3D isométrica escura de um mapa digital, fundo azul-marinho quase preto (#0c0f14) a desvanecer nas margens. Ao centro, a faixa costeira de Portugal continental vista em perspetiva isométrica suave, terra em cinza-azulado mate (#273041) com relevo muito subtil, mar escuro com uma grelha fina de linhas azul-acinzentadas. Pinos de localização redondos brilhantes em azul (#4285f5) sobre Lisboa, Parede e Leiria, com pequenos anéis de pulsação. Linhas curvas finas verde-menta luminosas (#1dc28b) a ligar os pinos, como rotas de chamadas e mensagens, com pequenos pontos de luz a percorrer as linhas. Ao lado de cada pino flutua um pequeno cartão translúcido vazio (sem texto) com cantos arredondados, estilo interface de vidro escuro. Iluminação suave, estética de painel de monitorização premium, muito limpo. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "rua-clinica.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/6130ae94229926952c36a9c5/6ae8b7b88ed0821455771b45_uk-hgv-motorway-cover%20(1).jpg",
+    "prompt": "Fotografia editorial realista, luz natural de fim de manhã de primavera, céu azul com nuvens finas e alongadas no terço superior. Em vez de um camião numa autoestrada, uma rua portuguesa de bairro em Lisboa vista de lado em ligeira diagonal: à esquerda e ao centro, a fachada térrea de uma clínica de quiropraxia moderna, montra de vidro grande com caixilhos verde-escuros, interior claro com balcão de receção de madeira e uma rececionista de costas a falar ao telemóvel, toldo branco. Uma paciente de casaco bege passa no passeio de calçada portuguesa a olhar para o telemóvel, com ligeiro desfoque de movimento como no original. Árvores com folhas novas verde-claras e ramos ainda despidos ao fundo, guarda metálica baixa e passeio em primeiro plano em diagonal no canto inferior. Cores naturais, verde e azul dominantes, nitidez alta. Sem texto legível, sem logótipos, sem matrículas."
+  }
+]

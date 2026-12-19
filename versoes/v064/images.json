@@ -1,0 +1,38 @@
+[
+  {
+    "file": "seda-hero.png",
+    "ratio": "16:9",
+    "ref": "https://framerusercontent.com/images/CQsZ1v3Cg7a8s5gQ8zH4usL7HU.png",
+    "prompt": "Fundo abstrato fotorrealista quase todo preto puro. Do canto inferior esquerdo sobe uma única onda larga de tecido de seda ou cetim preto, a curvar suavemente para a direita e a desaparecer no lado direito a meio do quadro, como uma duna de tecido. A crista da onda apanha uma luz rasante prateada muito fina e brilhante, com um reflexo suave e leitoso por baixo, e um subtil tom verde menta (#3ee6a8) misturado no brilho da aresta, como se a luz viesse de um ecrã de telemóvel fora de campo. O resto do tecido cai em sombra profunda com dobras quase invisíveis. Grão fino de fotografia, muito contraste, minimalismo de estúdio, dois terços de cima totalmente pretos para caber texto. Sem objetos, sem texto, sem logótipos."
+  },
+  {
+    "file": "rececao-movimento.png",
+    "ratio": "1:1",
+    "ref": "https://framerusercontent.com/images/dQPoEn0aItuMAYSsewyzx5QWzM.jpg",
+    "prompt": "Fotografia editorial com arrastamento de movimento (motion blur horizontal forte), no estilo das imagens de campanha de estúdio criativo: uma rececionista jovem de clínica em Portugal, de perfil, cabelo castanho apanhado, camisola azul clara, a falar ao telemóvel encostado à orelha, com o corpo e o fundo esborratados pela velocidade e só o rosto e a mão razoavelmente nítidos. Fundo de céu azul intenso com nuvens brancas desfocadas e uma faixa de relva verde saturada na parte de baixo, como se a fotografia tivesse sido tirada ao ar livre. Cores muito saturadas: azul cobalto, verde vivo, branco. Luz do dia forte, grão de película, enquadramento quadrado. Sem texto, sem logótipos."
+  },
+  {
+    "file": "telemovel-relva.png",
+    "ratio": "16:10",
+    "ref": "https://framerusercontent.com/images/DWrkpsEG9AceDP0WEcPJSIwIKwU.jpg",
+    "prompt": "Paisagem fotográfica de campo de relva alta verde muito saturada, curvada pelo vento, com arrastamento de movimento forte na horizontal, sob um céu azul profundo com nuvens brancas esborratadas, igual às imagens de herói de um estúdio de design. No centro, pousado de pé no meio da relva, um smartphone preto moderno com o ecrã aceso em verde menta suave (#3ee6a8), sem interface legível, a única coisa nítida no quadro. Luz natural de fim de tarde, cores intensas, grão de película, sensação de velocidade e vento. Composição horizontal com o telemóvel ligeiramente à esquerda do centro e muito céu em cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "paciente-bone.png",
+    "ratio": "1:1",
+    "ref": "https://framerusercontent.com/images/dQPoEn0aItuMAYSsewyzx5QWzM.jpg",
+    "prompt": "Retrato de perfil de uma mulher de cerca de 30 anos com boné azul escuro e casaco preto, a olhar para a direita, a segurar um telemóvel junto ao peito com o ecrã a brilhar em menta, com arrastamento de movimento horizontal forte no fundo e nas pontas do cabelo. Fundo de céu azul cobalto com nuvens esborratadas e relva verde viva desfocada em baixo. Fotografia editorial de campanha, cores muito saturadas, luz do dia dura, grão de película, enquadramento quadrado com a cara no terço central. Sem texto, sem logótipos."
+  },
+  {
+    "file": "render-precos.png",
+    "ratio": "16:9",
+    "ref": "https://framerusercontent.com/images/CQsZ1v3Cg7a8s5gQ8zH4usL7HU.png",
+    "prompt": "Render 3D abstrato em fundo preto absoluto: uma fita larga e grossa de vidro fumado e metal cromado escuro, a desenhar uma curva em S suave que atravessa o quadro da esquerda para a direita a meio da altura, como uma onda de voz congelada. A aresta superior da fita brilha com um reflexo prateado fino e um halo verde menta (#3ee6a8) difuso por trás, como luz de néon refletida. Superfícies lisas com reflexos de estúdio, cáusticas subtis em menta no chão invisível, muita profundidade e sombra. Estilo Octane ou Cinema 4D, minimalista e premium, centro do quadro mais escuro para caber cartões de preços por cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "brilho-cta.png",
+    "ratio": "16:9",
+    "ref": "https://framerusercontent.com/images/aKUIMjNuPk8A4te7JSSJ3Jek.jpg",
+    "prompt": "Render 3D em fundo preto: no centro, uma caixa de texto de vidro escuro retangular com cantos muito arredondados, vista de frente e ligeiramente inclinada, a flutuar no vazio, com uma borda de luz néon verde menta (#3ee6a8) intensa a contornar todo o rebordo e um brilho difuso menta a espalhar-se à volta e a refletir-se num chão preto brilhante por baixo. Dentro do vidro, reflexos subtis e uma linha fina de onda de voz em menta muito ténue, sem letras. Atrás, um leve halo azul petróleo. Muito escuro, muito contraste, estilo interface futurista premium, objeto a ocupar 45% da largura. Sem texto, sem logótipos."
+  }
+]

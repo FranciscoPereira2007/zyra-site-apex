@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/6a4b10f92c073faf65e8f45a/6aa8bc949eb5eb83116ce414_Roundhouse_LandingImage.avif",
+    "prompt": "Fotografia de arquitetura e estilo de vida, plano largo horizontal tirado à altura dos olhos, de um alpendre coberto à entrada de uma clínica moderna numa rua calma de Portugal ao fim da tarde. Parede do fundo revestida a ripas verticais de madeira clara de carvalho, teto em madeira com uma ventoinha de pás pretas, chão de betão polido cinzento claro. À esquerda, uma fachada de vidro com caixilharia preta e uma porta aberta, com um vaso de flores brancas e verdes junto à porta. Um homem de camisola bege clara e calças castanhas, de costas, a entrar pela porta enquanto segura o telemóvel. Duas cadeiras de exterior em madeira pintada de preto e uma pequena mesa de madeira natural no alpendre. À direita, ao fundo, luz do dia suave e prédios brancos de habitação com árvores verdes. Luz natural difusa, tons quentes de madeira, bege, preto e verde, contraste baixo, aspeto editorial, lente 35 mm, profundidade de campo média, cores naturais ligeiramente dessaturadas. Sem texto, sem letreiros legíveis, sem logótipos."
+  },
+  {
+    "file": "fachada.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/6a4b10f92c073faf65e8f45a/6acab1f0edfa9090087cdaee_Roundhouse_0003_Gabe%20Border-WaterCooler%20(16%20of%2022).jpg",
+    "prompt": "Fotografia de arquitetura frontal, plano largo horizontal, de um edifício de clínica de três pisos numa avenida de Leiria ao entardecer. Fachada totalmente revestida a ripas verticais de madeira castanha escura envelhecida, janelas quadradas pequenas com caixilho branco distribuídas em grelha regular, rés do chão em vidro com interior iluminado quente e uma receção visível ao fundo. Duas árvores de folha verde à frente do edifício, candeeiros de rua pretos clássicos, passeio de calçada portuguesa e relva baixa. Céu de fim de tarde azul pálido com nuvens suaves cor de rosa e pêssego. Uma pessoa de bicicleta desfocada em movimento a passar em primeiro plano. Luz dourada suave, perspetiva corrigida, linhas verticais direitas, estilo de fotografia de arquitetura editorial, cores naturais quentes. Sem texto, sem letreiros, sem logótipos."
+  },
+  {
+    "file": "sala-espera.png",
+    "ratio": "4:5",
+    "ref": "https://cdn.prod.website-files.com/6a4b10f92c073faf65e8f45a/6ace76c7f5bf355df1e13255_Roundhouse_0005_HearthLobby2.jpg",
+    "prompt": "Fotografia de interiores vertical de uma sala de espera ampla de uma clínica de quiropraxia em Portugal. Pé direito alto com teto e paredes revestidos a painéis de madeira clara de bétula, candeeiros lineares suspensos de luz quente em ângulos diferentes, chão de soalho de carvalho natural. Ao centro, um banco corrido em madeira clara com almofadas em linho cru e uma lareira decorativa em pedra cinzenta. À direita, uma estante embutida com livros e plantas e um balcão de receção baixo em madeira com um telemóvel pousado. Grandes janelas à esquerda com luz do dia suave e uma planta verde grande em vaso escuro em primeiro plano. Apliques redondos de luz laranja suave nas paredes cinzento azulado. Sem pessoas ou com uma pessoa ao longe, ambiente calmo e acolhedor, fotografia editorial de arquitetura, lente 24 mm, cores quentes e naturais. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rececao-dia.png",
+    "ratio": "4:5",
+    "ref": "https://cdn.prod.website-files.com/6a5c67a7e35f7d1443643f31/6a72c0e75a15034264e57c1e_Roundhouse_Home_Belong.avif",
+    "prompt": "Fotografia de interiores vertical, estilo de vida, de uma zona de receção e espera de uma clínica moderna em Lisboa durante o dia. Teto em ripas diagonais de madeira clara, paredes de betão aparente, janelas altas à esquerda com luz natural forte e suave. Mesas compridas de madeira clara com cadeiras de madeira em X, um candeeiro esférico suspenso de várias pontas, plantas verdes em vasos. Uma senhora de cabelo grisalho sentada à janela a falar ao telemóvel e uma rececionista ao fundo, ligeiramente desfocada em movimento, junto a um balcão com candeeiros brancos pendentes. Paleta de madeira natural, cinzento betão, branco e verde, luz de dia limpa, fotografia editorial, lente 28 mm, cores naturais. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rua.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/6a4b10f92c073faf65e8f45a/6acaac0e19074b8482880729_RoundhouseVerticals_0014_20.jpg",
+    "prompt": "Fotografia urbana de estilo de vida, plano largo horizontal, de uma praça pedonal moderna no centro de Leiria numa manhã de céu claro enevoado. Dois edifícios residenciais e de serviços modernos de vários pisos, um cinzento escuro e outro grafite, com janelas em grelha e varandas discretas, com uma clínica no rés do chão com montra de vidro iluminada. Chão de calçada clara com árvores jovens alinhadas, um candeeiro de rua alto em metal cinzento em primeiro plano à direita, pessoas a passear, uma pessoa de bicicleta e um carrinho de bebé ao fundo. Luz suave e difusa, tons cinzentos frios com verde das árvores, perspetiva ligeiramente de baixo, fotografia editorial de arquitetura e cidade, cores naturais. Sem texto, sem letreiros legíveis, sem logótipos."
+  },
+  {
+    "file": "clinica-anoitecer.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/6a5c67a7e35f7d1443643f31/6aa88189a4f7ccac233cbcbc_Roundhouse_Home_ElevatingBuiltEnvironment2.jpg",
+    "prompt": "Fotografia de arquitetura horizontal à hora azul, logo depois do pôr do sol, de uma clínica moderna de um piso com um segundo volume por cima, numa zona residencial perto de Leiria. Plano ligeiramente baixo, a partir do canto esquerdo. Uma grande laje em balanço com o teto revestido a ripas de madeira clara e pequenos focos embutidos de luz quente, apoiada num pilar redondo de betão claro. Por baixo, uma parede inteira de vidro do chão ao teto com caixilharia preta fina, a mostrar o interior iluminado em tons quentes: receção em madeira, mesa comprida com cadeiras, candeeiros e um telemóvel com ecrã de brilho menta pousado no balcão. Volume superior revestido a ripas horizontais cinzento azulado escuro, com uma janela iluminada. À direita, fachada em ripas verticais de madeira cinzenta clara. À esquerda, árvores despidas de inverno contra o céu azul profundo e um caminho. Em primeiro plano, em vez de neve, um canteiro de gravilha branca de calcário e relva com geada. Contraste entre o azul frio do céu e o laranja quente do interior, fotografia editorial de arquitetura, linhas verticais corrigidas, lente 24 mm. Sem texto, sem logótipos."
+  }
+]

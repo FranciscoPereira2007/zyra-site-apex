@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://www.titan.com/desktop-hero.mp4",
+    "prompt": "Fotografia cinematográfica tirada de cima, em plongée a cerca de 60 graus, do mezanino de um edifício antigo, a olhar para baixo para um open space escuro e acolhedor ao fim do dia. Paredes de tijolo à vista castanho escuro, pavimento de madeira escura, vigas e uma escada metálica preta no canto superior esquerdo. Em baixo, duas filas de secretárias pretas com monitores escuros e cadeiras de escritório pretas: aqui é a receção e o back office de uma clínica de saúde em Lisboa, com duas rececionistas de bata clara e cabelo apanhado sentadas, de costas e de lado, uma delas com um telemóvel pousado na mesa cujo ecrã emite um brilho verde menta suave. Candeeiros de mesa com luz âmbar quente, pequenas manchas de luz no chão. Plantas grandes e frondosas verde escuro em vasos nos cantos inferior esquerdo e direito, a enquadrar a cena. Contraste alto, sombras profundas quase negras, tons castanho, preto e âmbar, um único ponto menta. Ar documental, grão fino de película, profundidade de campo média, espaço vazio escuro no terço inferior esquerdo para texto. Sem texto, sem logótipos, sem marcas nos ecrãs."
+  },
+  {
+    "file": "mosaico-linhas.png",
+    "ratio": "1:1",
+    "ref": "https://www.titan.com/mosiac/geometry.mp4",
+    "prompt": "Ilustração minimalista de diagrama técnico desenhado à mão com traço fino preto de 1 px sobre fundo creme amarelado liso (cor aproximada #f7f0c8), centrado com muito espaço vazio à volta. Uma forma de folha ou lente formada por dois arcos finos que se encontram em dois pontos laterais marcados com pequenos círculos, atravessada por duas linhas retas finas que se cruzam no centro num pequeno círculo duplo, e dois ou três pontos minúsculos soltos. No eixo horizontal, entre os arcos, uma onda de voz muito subtil feita de cinco ou seis traços verticais finos de alturas diferentes, a sugerir uma chamada telefónica. Estilo de esquiço de geometria, elegante, quase científico, sem sombras, sem cor além do preto e do creme. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "mosaico-conversa.png",
+    "ratio": "16:9",
+    "ref": "https://www.titan.com/mosiac/talking.mp4",
+    "prompt": "Fotografia documental em plano médio, de perfil a três quartos, de duas pessoas sentadas lado a lado num sofá de tecido azul petróleo escuro numa sala de espera de clínica em Portugal: em primeiro plano à esquerda um homem de cerca de 40 anos, cabelo curto escuro, camisa branca, mão no queixo a ouvir com atenção; atrás dele uma mulher de cerca de 35 anos de t-shirt azul marinho com um telemóvel na mão, a olhar na mesma direção. Ao fundo à direita uma janela grande com luz natural difusa, cortina de linho bege e uma planta alta de folhas verdes finas. Parede de tijolo escuro desfocada. Luz suave lateral da janela, tons quentes neutros, azul petróleo, branco e verde. Profundidade de campo curta, grão leve, ar sério e calmo. Sem texto, sem logótipos."
+  },
+  {
+    "file": "mosaico-escrita.png",
+    "ratio": "16:9",
+    "ref": "https://www.titan.com/mosiac/writing.mp4",
+    "prompt": "Fotografia de cima, em plongée de cerca de 45 graus, sobre uma secretária de madeira clara de uma receção de clínica. À esquerda o ombro e o braço de uma rececionista de casaco cinzento escuro, desfocado em primeiro plano; as mãos, com dois anéis finos dourados, escrevem com uma caneta prateada numa agenda de papel aberta com linhas de marcações. À direita um portátil prateado aberto com teclado preto, e ao lado um telemóvel pousado com ecrã aceso em verde menta suave. No canto superior uma pasta preta aberta e uma garrafa térmica branca com bolinhas pretas. Luz natural de janela, quente e suave, sombras leves, tons madeira, cinzento, prata e branco. Profundidade de campo curta, foco nas mãos e na caneta. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "destaque-anel.png",
+    "ratio": "4:5",
+    "ref": "https://www.titan.com/spiral.mp4",
+    "prompt": "Render 3D minimalista em wireframe sobre fundo totalmente branco puro: uma espiral cilíndrica larga e achatada, vista em ligeira perspetiva de cima, formada por cerca de doze anéis elípticos concêntricos empilhados verticalmente, desenhados com linhas cinzentas finíssimas de 1 px, como uma bobina ou mola. Alguns anéis ligeiramente mais escuros, outros quase transparentes, a dar profundidade. No anel do meio, um pequeno brilho verde menta muito subtil, como se uma onda de voz percorresse a espiral. Muito espaço branco à volta, composição centrada na metade inferior, estética técnica e elegante, sem sombras, sem chão. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cta-fundo.png",
+    "ratio": "9:16",
+    "ref": "https://www.titan.com/background-video2.mp4",
+    "prompt": "Macro fotografia abstrata e muito desfocada de folhas largas de uma planta tropical verde escuro a ondular com a brisa, com reflexos de luz suave verde menta e cinzento azulado nas bordas das folhas. Fundo cinzento esverdeado escuro e liso no terço superior. Tons verde garrafa, menta acinzentado e quase preto, luz difusa de fim de tarde, atmosfera calma e serena, profundidade de campo extremamente curta. Sem texto, sem logótipos, sem pessoas."
+  }
+]

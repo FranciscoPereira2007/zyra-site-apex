@@ -1,0 +1,32 @@
+[
+  {
+    "file": "pintura-serra.png",
+    "ratio": "3:2",
+    "ref": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-cc24ca462279ca23250c.jpg",
+    "prompt": "Pintura a óleo de paisagem ao estilo dos estudos ao ar livre do século XIX (escola do rio Hudson), pinceladas visíveis e suaves sobre tela fina. Composição horizontal: no terço superior um céu leitoso e enevoado em lavanda pálido e creme; ao centro uma cadeia de montanhas rochosas em tons de lilás, malva e cinzento rosado, picos recortados à esquerda com neve leve, um grande maciço de rocha à direita que sobe até quase ao topo do quadro, inspirado na Serra da Estrela vista de longe. Ao meio uma faixa baixa de terra verde amarelada com árvores escuras e prados, a entrar pela esquerda até ao centro. Toda a metade inferior é um lago calmo e largo em lavanda azulado com reflexos muito ténues e algumas pinceladas menta claras na água. Luz difusa de fim de tarde, sem sol direto, contraste baixo, paleta pastel: lavanda, lilás, creme, verde azeitona, um leve toque menta. Sem pessoas, sem edifícios, sem texto, sem logótipos, sem moldura."
+  },
+  {
+    "file": "pintura-costa.png",
+    "ratio": "3:2",
+    "ref": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/misc/asset-85923e7fafe00c9c0d1f.jpg",
+    "prompt": "Pintura a óleo luminista do século XIX, muito serena, de uma praia da linha de Cascais junto à Parede. Céu enorme ocupando dois terços da tela, cinzento pérola quente, liso e enevoado. Horizonte baixo e reto à esquerda com mar calmo em verde acinzentado e cinzento azulado. À direita uma falésia arredondada coberta de mato escuro, vermelho acastanhado e verde musgo, que desce em curva até à areia. Uma língua de areia branca e creme faz uma curva suave do canto inferior direito para o centro, com a água rasa a lamber a margem. Tons apagados e desbotados, como uma pintura antiga ligeiramente amarelada, pinceladas finas, sem pessoas, sem barcos, sem casas. Ligeiro brilho menta muito subtil na água rasa. Sem texto, sem logótipos, sem moldura."
+  },
+  {
+    "file": "pintura-vale.png",
+    "ratio": "3:2",
+    "ref": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/internal-brand/internal-brand-023-3291bb4c.jpg",
+    "prompt": "Pintura a óleo realista do século XIX de um vale português visto do alto de uma encosta ao pôr do sol, inspirada no rio Zêzere e na albufeira de Castelo do Bode. Metade superior: céu com nuvens em faixas horizontais, rosa salmão, pêssego e dourado sobre fundo azul acinzentado pálido. Ao meio cadeias de colinas azuladas e enevoadas que se sobrepõem até ao horizonte. Ao centro um lago ramificado com pequenas ilhas e penínsulas escuras, a água a refletir um rasto de luz dourada do sol. Primeiro plano em baixo: encosta com erva seca dourada, rochas cinzentas à direita e pequenos pinheiros e arbustos jovens à esquerda e ao centro, recortados contra a luz. Atmosfera quente, nebulosa, contraste suave, paleta pêssego, rosa, dourado, azul lavanda e verde seco. Sem pessoas, sem texto, sem logótipos, sem moldura."
+  },
+  {
+    "file": "pintura-noite.png",
+    "ratio": "16:9",
+    "ref": "https://cursor.com/marketing-static/demos/cursor-wallpaper.png",
+    "prompt": "Pintura a óleo nocturna no mesmo estilo de paisagem do século XIX, pinceladas suaves: Lisboa vista do rio Tejo às 22h, céu azul profundo quase preto com uma lua discreta envolta em névoa, colinas da cidade em silhueta azul escura com pequenas luzes quentes âmbar nas janelas, o castelo de São Jorge apenas sugerido no alto à esquerda. Metade inferior: o rio calmo e escuro a refletir as luzes em riscos dourados e um ou dois reflexos menta muito subtis. Contraste baixo, tons azul marinho, ardósia, âmbar e preto quente. Atmosfera tranquila, cidade adormecida, sem pessoas, sem barcos em destaque, sem texto, sem logótipos, sem moldura."
+  },
+  {
+    "file": "equipa-leiria.png",
+    "ratio": "16:9",
+    "ref": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/homepage/homepage-team-photo.jpg",
+    "prompt": "Fotografia documental cinematográfica, tirada por entre plantas desfocadas em primeiro plano (folhas verdes grandes a tapar os cantos e a parte de baixo). Numa sala de trabalho em Leiria, um homem jovem de cabelo castanho curto e camisa verde azeitona está de pé a explicar, com a mão direita a gesticular, em frente a um quadro de ardósia escuro com desenhos a giz: um telemóvel, uma onda de voz, setas e uma pequena grelha de agenda (sem palavras legíveis). Em primeiro plano, de costas e desfocados, duas pessoas sentadas a ouvir, uma de camisola azul à esquerda e outra de cabelo escuro ao centro. À direita uma janela grande com luz natural rosada e suave e mais plantas. Profundidade de campo curta, foco no homem ao fundo, grão de película, tons quentes, verdes, castanhos e azul ardósia. Sem texto legível, sem logótipos."
+  }
+]

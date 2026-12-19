@@ -1,0 +1,26 @@
+[
+  {
+    "file": "cubo-hero.png",
+    "ratio": "1:1",
+    "ref": "https://resend.com/static/cube.mp4",
+    "prompt": "Render 3D fotorrealista de um cubo tipo cubo mágico 3x3 totalmente preto, feito de pequenos cubos de vidro fumado preto e plástico preto lacado com arestas ligeiramente arredondadas, separados por ranhuras finas. O cubo flutua inclinado cerca de 30 graus, visto ligeiramente de baixo, com uma das camadas laterais rodada a meio movimento, deixando um degrau aberto na parte inferior direita. Alguns cubinhos têm a face com uma textura de malha fina pontilhada (micro furos como grelha de altifalante), outros são lisos e brilhantes. Num dos cubinhos da face frontal, ao centro, uma luz menta suave (#6ee7c5) sai de dentro do vidro, desenhando discretamente uma onda de voz com 5 barras verticais, como se o cubo estivesse a falar. Iluminação de estúdio muito escura e dramática: luz de contorno branca fria fina nas arestas superiores, reflexos especulares discretos, quase todo o resto em sombra. Fundo preto absoluto (#000000) liso, sem chão visível, com um halo menta muito ténue atrás do cubo. Estilo Spline ou Octane, minimalista e premium, objeto centrado a ocupar cerca de 65% do quadro. Sem texto, sem logótipos."
+  },
+  {
+    "file": "raios-hero.png",
+    "ratio": "16:9",
+    "ref": "https://resend.com/static/landing-page/bg-hero-1.jpg",
+    "prompt": "Fundo abstrato quase totalmente preto (#000000) em 16:9. Na metade inferior, duas ou três faixas de luz longas e muito desfocadas atravessam o quadro em diagonal suave, a descer da esquerda para a direita com inclinação de cerca de 8 graus, como reflexos de seda ou fitas de luz numa superfície escura. A faixa principal é cinzento quente muito claro com brilho suave, as outras mais ténues e largas. Numa das faixas, perto do lado direito, um reflexo levíssimo em verde menta (#6ee7c5) quase impercetível. Muito contraste, grão fino de filme, nada no terço superior (fica limpo e preto para o título). Fotografia de luz abstrata, minimalista, elegante. Sem texto, sem logótipos, sem objetos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://resend.com/static/cover.jpg",
+    "prompt": "Render 3D abstrato em 16:9 com fundo preto profundo. Ao centro, ligeiramente acima do meio, um grande anel de vidro preto espesso e polido visto em perspetiva a 3/4, como uma órbita, com um fino filete de luz menta (#6ee7c5) a percorrer a aresta interior. Dentro do anel flutuam, desfocados, três pequenos cubos de vidro fumado preto ao estilo cubo mágico, com reflexos brancos frios nas arestas. Por baixo, faixas de luz cinzenta muito desfocadas a atravessar o quadro na diagonal, como seda. Iluminação dramática de estúdio, muito escura, com névoa menta muito suave no centro e as margens a desaparecer no preto puro para o texto ser legível por cima. Estilo Spline premium, minimalista. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cubo-cta.png",
+    "ratio": "16:10",
+    "ref": "https://resend.com/static/cube.mp4",
+    "prompt": "Render 3D fotorrealista em 16:10: o mesmo cubo 3x3 preto de vidro fumado e plástico lacado, agora visto de frente e mais de longe, a flutuar no centro do quadro sobre fundo preto absoluto, a ocupar cerca de 35% da altura. Várias camadas do cubo estão ligeiramente desfasadas, como se estivesse a meio de rodar. Do interior das ranhuras escapa uma luz menta suave (#6ee7c5) que ilumina o espaço à volta com um halo difuso, e por baixo uma reflexão muito ténue num chão invisível. Luz de contorno branca fria fina nas arestas, resto em sombra, grão fino. Margens totalmente pretas para o título por cima ficar legível. Estilo Spline ou Octane, premium e minimalista. Sem texto, sem logótipos."
+  }
+]

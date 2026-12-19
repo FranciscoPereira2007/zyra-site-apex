@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-onda.png",
+    "ratio": "16:9",
+    "ref": "https://supabase.com/images/og/supabase-og.png",
+    "prompt": "Fundo de hero quase preto (#121212) em 16:9, estilo render 3D minimalista como as páginas de lançamento de uma plataforma de programação escura. Na metade inferior do quadro, uma onda de voz larga e suave feita de centenas de linhas finas paralelas em verde menta (#3ecf8e), como fios de luz translúcidos, a ondular da esquerda para a direita e a subir ligeiramente no centro, com brilho volumétrico menta muito ténue por baixo. O terço superior fica vazio e escuro para o título branco centrado ficar legível. Profundidade de campo curta: as linhas nas pontas esbatem-se em desfoque. Ruído fino de película, sem pontos brilhantes fortes. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "voz-agenda.png",
+    "ratio": "16:10",
+    "ref": "https://supabase.com/images/index/products/data-apis-dark.svg",
+    "prompt": "Ilustração 3D isométrica em fundo quase preto (#151a17), equivalente ao cartão grande de base de dados da referência (uma grelha de tabela em perspetiva que se desvanece). Aqui é uma grelha de agenda semanal de uma clínica vista em isometria, com colunas de dias e linhas de horas feitas de células de vidro fumado escuro com arestas finas cinzentas (#2e2e2e). Algumas células estão preenchidas a verde menta (#3ecf8e) luminoso, como marcações, e uma delas acende-se mais forte. Por cima da grelha, a flutuar no canto superior direito, uma onda de voz de 9 barras verticais arredondadas em menta, com reflexo suave nas células por baixo. A grelha ocupa a metade direita e desvanece-se para preto à esquerda, deixando espaço para texto. Luz fria de estúdio, sombras suaves, estética de produto tech premium. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "whatsapp-bolhas.png",
+    "ratio": "8:9",
+    "ref": "https://supabase.com/images/index/products/realtime-dark.svg",
+    "prompt": "Render 3D vertical em fundo quase preto (#141414), equivalente ao cartão de tempo real da referência (cursores e avatares a flutuar sobre uma grelha). Três a cinco bolhas de conversa de chat em vidro fosco escuro, vazias, a flutuar em profundidades diferentes, umas inclinadas, com arestas arredondadas e contorno fino de luz; uma bolha à direita é verde menta translúcida (#3ecf8e) e brilha por dentro. Por baixo, uma grelha de pontos fina em perspetiva a perder-se no escuro. Um pequeno cursor de seta branco perto de uma bolha. Halo menta difuso na parte inferior direita. Muito espaço escuro no topo. Sem texto dentro das bolhas, sem logótipos."
+  },
+  {
+    "file": "clinica-quiropraxia.png",
+    "ratio": "16:10",
+    "ref": "https://supabase.com/customers",
+    "prompt": "Fotografia editorial de interior, equivalente à imagem dos casos de clientes da referência mas no contexto de uma clínica de quiropraxia em Lisboa ao fim do dia. Sala de tratamento moderna e calma: marquesa de quiropraxia em pele cinzenta escura ao centro em ligeira diagonal, parede de microcimento escuro, uma janela alta à esquerda com luz azulada do anoitecer de Lisboa (telhados desfocados lá fora). Em primeiro plano à direita, sobre um balcão de receção em madeira escura, um telemóvel com o ecrã aceso em tom menta suave (#3ecf8e) a iluminar o balcão. Luz ambiente quente baixa, sombras profundas, tons dominantes grafite, preto e menta. Lente 35 mm, profundidade de campo média, sem pessoas, sem texto legível no ecrã, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://supabase.com/pricing",
+    "prompt": "Render 3D abstrato para fundo de secção de preços, quase preto (#121212). Ao centro, ligeiramente acima do meio, três lâminas de vidro grossas e verticais com arestas biseladas, dispostas em leque e de alturas crescentes (pequena, média, grande), como colunas de um gráfico de planos. A lâmina do meio é atravessada por uma luz verde menta (#3ecf8e) intensa vinda de trás, que se refrata em faixas suaves de menta e ciano no chão escuro brilhante. As outras duas têm apenas contorno de luz branca fria. Muita escuridão à volta para os cartões de preços ficarem legíveis por cima. Estilo Octane, materiais vidro e acrílico, reflexos limpos. Sem texto, sem números, sem logótipos."
+  },
+  {
+    "file": "sem-fidelizacao.png",
+    "ratio": "4:3",
+    "ref": "https://supabase.com/open-source",
+    "prompt": "Render 3D de produto em fundo quase preto (#141414), equivalente à ilustração da secção de código aberto da referência (um objeto central luminoso aberto e transparente). Um telemóvel de vidro transparente e fumado, sem marca, a flutuar inclinado 20 graus ao centro, com o interior visível e vazio. Do ecrã sai uma onda de voz de linhas menta (#3ecf8e) que se desenrola em fita à volta do telemóvel, como uma órbita aberta, sem se fechar. Um cadeado aberto pequeno em metal escovado prateado flutua ao lado, a simbolizar liberdade. Halo menta suave atrás do telemóvel, chão escuro com reflexo ténue. Iluminação de estúdio contrastada, aspeto premium. Sem texto, sem logótipos."
+  }
+]

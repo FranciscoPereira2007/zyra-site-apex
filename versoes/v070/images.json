@@ -1,0 +1,38 @@
+[
+  {
+    "file": "mundo-hero.png",
+    "ratio": "16:9",
+    "ref": "https://assets.clayrun.dev/Hero%2006-02%20Lossy%200001-0240.mp4",
+    "prompt": "Cena em claymation (plasticina e massa de modelar, estilo stop motion artesanal, com marcas de dedos e textura mate visível) vista de cima em ângulo de três quartos, como uma maqueta em miniatura: uma pequena praça de uma cidade portuguesa à noite, com casas baixas de telhado de telha laranja e paredes brancas arredondadas, calçada portuguesa feita de bolinhas de plasticina, árvores redondas tipo pirulito, candeeiros de rua. No centro, um edifício de clínica um pouco maior, com janelas iluminadas por dentro com luz menta suave (#6ee7c5) e uma porta de vidro; à frente da clínica, um telemóvel gigante de plasticina deitado como um banco de jardim com o ecrã aceso em menta e bolhas de conversa redondas a flutuar por cima. Pequenas personagens de plasticina simples, sem rosto detalhado, a caminhar com telemóveis na mão. Paleta escura de noite: azul petróleo profundo, verde muito escuro, toques pastel de amarelo limão, lilás e rosa nos telhados e nos objetos, e a luz menta como fonte principal. Iluminação suave de estúdio de animação, sombras macias, profundidade de campo ligeira, tudo a ocupar o quadro inteiro de ponta a ponta, horizonte alto, céu quase preto no topo para o texto ficar legível. Sem texto, sem logótipos."
+  },
+  {
+    "file": "pilar-voz.png",
+    "ratio": "1:1",
+    "ref": "https://assets.clayrun.dev/Data%2006-16%201000px.webm",
+    "prompt": "Ilustração 3D em claymation (plasticina mate, textura artesanal, bordos arredondados, marcas subtis de modelação), quadrado 1:1, fundo escuro liso verde quase preto (#0b1410) com um halo menta muito suave ao centro. Composição de diorama flutuante como os módulos de dados de uma marca de software: um telefone fixo antigo de plasticina cor menta (#6ee7c5) com auscultador levantado no ar, de onde saem três ondas de voz em arco feitas de cordões de plasticina menta e lilás, a ligar-se a um pequeno calendário de plasticina branco com quadradinhos coloridos (amarelo limão, rosa, azul claro). À volta, pequenos objetos a orbitar: um balão de fala, um relógio redondo a marcar 22h14, uma folha com linhas como transcrição. Luz de estúdio suave vinda de cima à esquerda, sombras macias de contacto por baixo dos objetos, sensação lúdica e premium. Objeto centrado na metade superior, deixando o terço inferior mais vazio e escuro. Sem texto, sem logótipos."
+  },
+  {
+    "file": "pilar-whatsapp.png",
+    "ratio": "1:1",
+    "ref": "https://assets.clayrun.dev/Agents%2006-16%201000px.webm",
+    "prompt": "Ilustração 3D em claymation (plasticina mate com textura feita à mão, formas fofas e arredondadas), quadrado 1:1, fundo escuro liso entre grafite e verde muito escuro (#0c0f10) com brilho lilás e menta difuso atrás. Uma pilha inclinada de balões de conversa de plasticina a flutuar em espiral: os balões do paciente em cinzento escuro, os da clínica em verde menta (#6ee7c5), cada um com pequenas bolinhas como se fossem três pontos a escrever. Ao lado, uma pequena personagem simpática de plasticina em forma de gota menta, sem boca detalhada, a segurar uma agenda aberta com dois quadradinhos assinalados com visto. Pequenos detalhes a orbitar: um relógio, um visto duplo azul claro, uma estrela amarela limão. Iluminação de estúdio suave, sombras de contacto macias, estética stop motion premium. Composição concentrada no lado esquerdo e no topo, deixando o lado direito inferior mais escuro e livre. Sem texto, sem logótipos."
+  },
+  {
+    "file": "pilar-crm.png",
+    "ratio": "1:1",
+    "ref": "https://assets.clayrun.dev/Orch%2006-16%201000px.webm",
+    "prompt": "Ilustração 3D em claymation (plasticina mate, textura artesanal, marcas de dedos subtis), quadrado 1:1, fundo escuro liso quase preto esverdeado (#0a0f0d) com halo amarelo limão e menta muito suave. Uma pequena secretária de receção de clínica em miniatura feita de plasticina, vista em três quartos de cima: em cima dela, um monitor arredondado com o ecrã aceso em menta (#6ee7c5) mostrando blocos coloridos de agenda semanal, um dossier de fichas de paciente com separadores coloridos, um pequeno molar de plasticina branco (referência à ficha dentária), um recibo enrolado a sair de uma mini impressora e um envelope com uma notificação. Linhas finas de plasticina ligam os objetos como um fluxo de trabalho visual. Paleta: menta como cor principal, toques pastel de lilás, amarelo limão e rosa, branco quente. Iluminação suave de estúdio, sombras de contacto, sensação lúdica e premium. Objeto centrado na metade superior, terço inferior escuro e livre. Sem texto, sem logótipos."
+  },
+  {
+    "file": "precos-fundo.png",
+    "ratio": "16:9",
+    "ref": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/689f524fd2d233b497525f66_Loop.avif",
+    "prompt": "Render 3D abstrato em claymation para fundo, 16:9, muito escuro (#07100d): um grande laço contínuo em forma de oito (fita infinita) feito de um cordão grosso de plasticina menta (#6ee7c5) com textura mate artesanal, a atravessar o quadro na horizontal, com pequenas bolinhas de plasticina lilás, amarelo limão e rosa encaixadas ao longo do laço como contas. O laço tem um brilho menta suave por dentro, como se fosse uma linha de chamadas a correr. Fundo quase preto com névoa verde muito ténue, sombras macias, profundidade de campo que desfoca as pontas do laço. Centro do quadro mais escuro e sem objetos para os cartões de preço por cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "mundo-rodape.png",
+    "ratio": "16:6",
+    "ref": "https://assets.clayrun.dev/Footer%2005-29%20Lossy%200001-0060.mp4",
+    "prompt": "Panorama largo em claymation (plasticina mate, textura artesanal, estilo stop motion), formato muito horizontal: uma rua de uma vila portuguesa ao anoitecer vista de frente ao nível do chão, com várias clínicas pequenas lado a lado (fachadas arredondadas brancas, azulejo azul simplificado, telhados de telha laranja), cada uma com a janela iluminada em menta (#6ee7c5). Por cima dos telhados flutuam suavemente balões de conversa e pequenos telemóveis de plasticina ligados por fios menta, como sinais a viajar. No chão, calçada portuguesa de bolinhas e uma ou duas personagens de plasticina simples a entrar numa porta. O céu passa de quase preto no topo (para fundir com a página escura) a verde petróleo e um brilho menta no horizonte. Toques pastel de lilás, rosa e amarelo limão. Luz suave, sombras macias. Sem texto, sem logótipos."
+  }
+]

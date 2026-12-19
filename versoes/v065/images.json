@@ -1,0 +1,32 @@
+[
+  {
+    "file": "fita-hero.png",
+    "ratio": "10:7",
+    "ref": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/wave-fallback-desktop-2x.f0521908.webp",
+    "prompt": "Render 3D abstrato de uma fita de seda larga e fluida que entra pelo canto superior esquerdo do quadro, desce na diagonal e torce-se sobre si mesma duas vezes antes de sair pelo canto inferior direito, exatamente como uma faixa de tecido acetinado a dobrar em espiral. A fita tem várias camadas sobrepostas e ligeiramente desfasadas, com bordas suaves e um pouco desfocadas, e uma textura fina de fibras escovadas visível na superfície, como seda ou cetim. Gradiente de cor contínuo ao longo da fita: azul elétrico profundo (#1b6fd1) no início, a passar por azul petróleo (#0e8f8a), verde menta vivo (#3be0b4) no centro da torção e menta muito claro quase branco (#9ff5dc) nas zonas de maior brilho, com um toque de azul violeta (#4a5bd6) na parte interior da última dobra. Luz suave e difusa, brilho especular macio ao longo das arestas da torção, sem sombras duras. Fundo totalmente preto azulado muito escuro (#06141f), liso, para a fita poder ser sobreposta em modo screen. A fita ocupa a metade direita do quadro, a metade esquerda fica quase vazia e escura. Estilo render Cinema 4D/Octane, ultra limpo, alta resolução. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rececao-cima.png",
+    "ratio": "7:3",
+    "ref": "https://images.stripeassets.com/fzn2n1nzq965/1v5hJ2NWvKpQfVbMqOzCpE/c900b9ed4c288f7cf0a0dced5f4983f2/enterprise-accordion-instacart.png",
+    "prompt": "Fotografia vista diretamente de cima (plano zenital, 90 graus), formato panorâmico largo. No centro, um balcão de receção de clínica de quiropraxia em pedra tipo terrazzo clara com pequenas pedrinhas cinzentas e bege, enquadrado à esquerda e à direita por paredes brancas texturadas e uma soleira de madeira clara, tal como uma entrada de porta vista de cima. Em cima do balcão, ligeiramente à esquerda do centro, um tabuleiro retangular verde menta mate com: um telemóvel com ecrã aceso a mostrar uma conversa com bolhas de mensagem verdes menta (sem texto legível), um ramo pequeno de tulipas cor-de-rosa, uma agenda de papel aberta, uma caneca de café, um vaso pequeno de manjericão e um par de auscultadores sem fios brancos. Luz de fim de tarde dura vinda do canto superior direito, sombras diagonais nítidas e longas sobre o terrazzo, contraste quente e natural. Cores: terrazzo creme, verde menta, rosa suave, branco. Fotorrealista, nitidez alta, estilo editorial de lifestyle. Sem pessoas, sem texto, sem logótipos."
+  },
+  {
+    "file": "cartao-gradiente.png",
+    "ratio": "5:2",
+    "ref": "https://images.stripeassets.com/fzn2n1nzq965/1DZkp4Ce0kiwj2F2Z0kJ16/fcb4904fd728f49521385059618245b9/card_startups.png",
+    "prompt": "Forma abstrata de luz em gradiente, como um plano quadrado translúcido visto em perspetiva e inclinado, a entrar pelo lado direito do quadro, com a aresta inferior esquerda nítida e fina e as outras bordas a dissolverem-se em desfoque suave como névoa luminosa. Gradiente intenso: azul profundo (#1b3fd1) na aresta inferior esquerda, a passar por azul petróleo (#0e8f8a) no centro, verde menta saturado (#3be0b4) e menta claro brilhante (#9ff5dc) no canto superior direito. Um fio fino de luz menta mais clara ao longo da aresta inferior. Fundo preto azulado totalmente liso (#06141f), a metade esquerda do quadro vazia. Estilo gráfico digital minimalista, suave, sem grão, alta resolução. Sem texto, sem logótipos."
+  },
+  {
+    "file": "onda-numeros.png",
+    "ratio": "16:9",
+    "ref": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/wave-fallback-tablet-2x.96d6cae7.webp",
+    "prompt": "Render 3D abstrato muito largo de várias fitas finas de seda paralelas que ondulam horizontalmente pelo quadro como uma onda sonora suave, a subir na direita e a descer na esquerda, com uma torção ao centro. Superfície acetinada com textura de fibras escovadas, bordas suaves e desfocadas. Cores: azul petróleo escuro (#0e5a6a), verde menta (#3be0b4) e menta claro brilhante (#9ff5dc) nas cristas, com reflexos azuis (#2f7fe0) nas zonas de sombra. Fundo preto azulado profundo (#081a28) liso, com as fitas a ocupar sobretudo o terço superior direito e a parte de baixo quase escura para o texto ficar legível. Luz suave, brilho especular macio, estilo Octane, ultra limpo. Sem texto, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/wave-fallback-desktop-2x.f0521908.webp",
+    "prompt": "Render 3D abstrato para fundo de secção de preços: ao centro e atrás, uma grande fita de seda larga em gradiente azul elétrico (#1b6fd1), azul petróleo (#0e8f8a) e verde menta (#3be0b4) que faz um laço suave em forma de anel inclinado, como uma órbita de tecido, com brilho menta claro (#9ff5dc) nas arestas. Dentro do laço, ligeiramente desfocado, um pequeno telemóvel preto a flutuar com o ecrã a emitir luz menta suave. Muito espaço escuro à volta. Fundo preto azulado (#06141f) com um halo radial menta muito suave atrás do anel. Profundidade de campo curta, partes da fita em desfoque. Estilo Cinema 4D/Octane, limpo, premium. Sem texto, sem números, sem logótipos."
+  }
+]

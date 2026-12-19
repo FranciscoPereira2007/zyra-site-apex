@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-retrato.png",
+    "ratio": "2:3",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502db243047254c2cb79271_hero%20image.png",
+    "prompt": "Retrato fotográfico vertical, enquadramento de meio corpo frontal, de uma rececionista de clínica portuguesa com cerca de 28 anos, cabelo castanho ondulado e volumoso pelos ombros, sorriso largo e genuíno a mostrar os dentes, olhos semicerrados de alegria, a olhar diretamente para a câmara. Veste uma camisa de colarinho com botões, padrão geométrico de losangos em verde petróleo escuro e menta sobre fundo branco, ligeiramente desapertada no colarinho, e um auricular sem fios discreto numa orelha. Fundo: parede branca com molduras de porta clássicas em relevo e uma aresta vertical de porta atrás do ombro esquerdo, luz natural difusa de janela vinda da esquerda, sombras suaves. Tons frios e limpos, brancos ligeiramente acinzentados, pele natural com textura real, grão fino de filme, profundidade de campo média, aspeto editorial de agência. Sem texto, sem logótipos."
+  },
+  {
+    "file": "painel-escadas.png",
+    "ratio": "16:10",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502db24c8ee4a72fd5fe1cc_panel%20image.png",
+    "prompt": "Fotografia horizontal de rua, plano geral, de duas mulheres jovens sentadas em degraus largos de granito cinzento à frente de um edifício moderno com fachada de lâminas verticais de madeira castanha e caixilhos de vidro, à esquerda a mulher loira de óculos, camisola preta e calças de ganga cinzentas com um portátil aberto no colo, à direita uma rapariga de cabelo comprido loiro escuro, casaco cinzento de malha, sapatilhas azul escuro, virada para a amiga a sorrir e a segurar um telemóvel com uma conversa de WhatsApp verde menta visível mas ilegível. Ao fundo à direita, parede de painéis claros e porta de vidro de uma clínica. Início de noite em Lisboa: céu já escuro, as lâminas de madeira iluminadas por dentro com luz quente âmbar, os degraus com luz fria azulada, leve brilho menta do ecrã do telemóvel no rosto. Composição com as pessoas no terço esquerdo e muito espaço de fachada à direita, perspetiva ligeiramente de baixo, fotografia realista, grão fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "zigzag-voz.png",
+    "ratio": "4:5",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502e34b8d2b592610a8257f_zigzag%20image%201.jpg",
+    "prompt": "Retrato de estúdio vertical, meio corpo, de uma mulher portuguesa de 26 anos com cabelo castanho escuro, comprido e liso caído sobre os ombros, argolas douradas, expressão pensativa e desconfiada com uma sobrancelha franzida e os olhos a olhar para cima à direita, a apontar com o indicador da mão direita para o canto superior esquerdo. Na outra mão segura um smartphone encostado ao peito, ecrã virado para fora com uma onda de voz menta ilegível. Veste uma camisola de malha grossa verde esmeralda e uma alça de mala de couro castanho avermelhado com argola metálica a atravessar o peito. Fundo totalmente liso cor salmão terracota (#DB9365), sem sombras, iluminação de estúdio suave e frontal, recorte nítido, cores saturadas, estilo fotografia publicitária editorial. Sem texto, sem logótipos."
+  },
+  {
+    "file": "video-fundo.png",
+    "ratio": "16:10",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502db3fe0e3ff7b42ff62f8_lighbox%20video%20bg.jpg",
+    "prompt": "Fotografia horizontal larga de uma reunião de equipa numa clínica portuguesa luminosa: mesa comprida de madeira clara em perspetiva, ao centro um homem careca de óculos pretos e camisa branca de linho com caneta na mão a ouvir com atenção, à esquerda uma mulher de cabelo curto encaracolado, óculos e túnica cinzenta a segurar um tablet com uma agenda semanal em tons escuros e blocos menta (ilegível), em primeiro plano desfocado à direita o ombro e a cabeça de um colega com um tablet, à esquerda outra pessoa desfocada de camisola bordeaux. Sobre a mesa, um pequeno cato em vaso de barro, uma chávena verde, um telemóvel pousado e cadernos. Fundo: parede de azulejo branco mate e uma janela alta com luz de dia suave e quente, tons neutros quentes, profundidade de campo curta, fotografia documental realista, grão fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "ilustracao-papeis.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502db233a3d415cc3ece671_panel%20illustration%201.svg",
+    "prompt": "Ilustração desenhada à mão em traço de pincel grosso e irregular, uma só cor de tinta verde petróleo muito escuro (#0E2B2F) sobre fundo liso turquesa menta (#73CFD0): um homem de cabelo curto e penteado, de perfil a três quartos, a correr em passada larga para a esquerda, com um casaco escuro cheio de rabiscos brancos em forma de laços, braço estendido à frente, rodeado de folhas de papel e pequenos cartões de marcação a voar, mais um telemóvel a voar entre os papéis, traços de movimento curtos. A figura entra pelo canto inferior direito e está cortada pela margem direita e de baixo, ocupando dois terços do quadro, deixando o canto superior esquerdo vazio. Estilo doodle editorial moderno, plano, sem sombreado. Sem texto, sem logótipos."
+  },
+  {
+    "file": "ilustracao-salto.png",
+    "ratio": "2:1",
+    "ref": "https://cdn.prod.website-files.com/6502d6c62228ca1ac75ca598/6502db2394b2f0806454386d_panel%20illustration%202.svg",
+    "prompt": "Ilustração desenhada à mão em traço de pincel fino e solto cor salmão terracota (#DB9365) sobre fundo liso verde petróleo muito escuro (#0E2B2F): uma mulher de cabelo encaracolado volumoso a dar um salto em grande passada para a direita, braços abertos, top preto preenchido, calções com riscas na diagonal, sapatilhas, a segurar na mão estendida um pequeno balão de conversa vazio. A figura está no canto superior direito, cortada pela margem de cima e da direita, o resto do quadro vazio. Estilo doodle editorial moderno, plano, sem sombreado. Sem texto, sem logótipos."
+  }
+]

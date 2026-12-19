@@ -1,0 +1,32 @@
+[
+  {
+    "file": "estrada-aerea.png",
+    "ratio": "3:4",
+    "ref": "https://meridian-template.modulify.website/images/truck-road.jpg",
+    "prompt": "Fotografia aérea de drone, vista de cima a pique, de uma estrada reta e comprida que atravessa um campo de neve branca e lisa, enquadramento vertical com a estrada a descer do topo ao fundo ligeiramente à esquerda do centro. A meio da metade inferior, um único carro pequeno e moderno, com o tejadilho em menta pastel e a frente em rosa pastel, a andar na direção do fundo da imagem, a caminho de uma clínica. Sombras longas e azuladas a cair para a direita, trilhos de pneus na neve em tons turquesa e ciano, um leve brilho rosa ao lado do carro como reflexo do sol baixo. Luz de inverno ao fim da tarde, paleta pastel de branco, ciano gelo, menta e rosa, alto contraste suave, textura fina da neve visível, nitidez de câmara de drone profissional. Sem texto, sem logótipos, sem matrículas legíveis."
+  },
+  {
+    "file": "telemovel-mar.png",
+    "ratio": "9:16",
+    "ref": "https://meridian-template.modulify.website/images/ship-top.jpg",
+    "prompt": "Fotografia aérea vertical, vista de cima a pique, sobre mar profundo azul petróleo muito escuro e liso, quase sem ondas. No centro, alinhado na vertical e a ocupar cerca de dois terços da altura, um objeto comprido e estreito como um navio porta-contentores visto de cima, mas aqui é um enorme smartphone preto deitado na água como uma embarcação: o ecrã voltado para cima mostra blocos retangulares de mensagens em menta, branco e cinzento arrumados em filas como contentores, com a proa arredondada no topo e uma pequena esteira de espuma branca a sair da base. Luz suave de dia nublado, reflexos discretos no vidro, brilho menta muito leve à volta do aparelho. Paleta: azul petróleo quase preto, menta, branco, cinzento. Realismo fotográfico, grande nitidez, muito espaço negativo de água à volta. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "aviao-papel.png",
+    "ratio": "1:1",
+    "ref": "https://meridian-template.modulify.website/images/plane-top.png",
+    "prompt": "Render 3D fotorrealista, vista de cima a pique e perfeitamente simétrica, de um avião de papel branco grande, centrado, com o bico a apontar para cima, asas abertas em forma de seta a ocupar quase toda a largura, dobras nítidas e sombras suaves nas vincos, papel branco mate com ligeira textura, um fino rebordo menta brilhante nas pontas das asas como luzes de navegação. Fundo totalmente transparente (PNG com canal alfa), sem sombra projetada no fundo. Iluminação de estúdio suave vinda de cima, aspeto limpo e premium como o render de um avião comercial visto de cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "janela-ceu.png",
+    "ratio": "9:16",
+    "ref": "https://meridian-template.modulify.website/images/window-clouds-real.jpg",
+    "prompt": "Fotografia vertical, de frente e centrada, de uma janela oval de avião com moldura de plástico branco acinzentado e cortina de correr recolhida no topo, ocupando quase toda a imagem, paredes interiores claras e suaves à volta. Pela janela vê-se um mar de nuvens brancas e fofas em baixo e céu azul limpo em cima com nuvens finas, ao fim da tarde com um ligeiro toque dourado. Novidade Zyra: no rebordo inferior da janela está pousado um smartphone pequeno de ecrã aceso em menta, a mostrar uma conversa de WhatsApp desfocada, a lançar um reflexo menta suave na moldura. Luz natural difusa, tons de branco, cinzento quente, azul céu e um toque de menta, realismo fotográfico, grande nitidez. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://meridian-template.modulify.website/",
+    "prompt": "Render 3D abstrato e cinematográfico em fundo quase preto: no centro, um grande planeta escuro visto de lado com a superfície coberta de pequenos pontos de luz menta formando continentes em retícula, e um anel brilhante de luz menta a contornar o horizonte do planeta na metade inferior da imagem, como um nascer do sol sobre a Terra vista do espaço. Arcos finos de luz menta saem de um ponto em Portugal e curvam-se sobre o globo para outros pontos. Fundo com campo de estrelas discreto e nebulosas muito suaves em menta e azul petróleo. Muito espaço escuro em cima para texto por cima. Iluminação dramática, brilho volumétrico, estilo render premium. Sem texto, sem logótipos."
+  }
+]

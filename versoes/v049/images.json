@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hero-rececionista.png",
+    "ratio": "1:1",
+    "ref": "https://www.partnero.com/a/7gbb1cVnFyiJp1MLWbsV8c/person-1.webp",
+    "prompt": "Fotografia editorial de retrato, enquadramento da cintura para cima, quase quadrado. Uma rececionista de clínica portuguesa, cerca de 30 anos, cabelo castanho claro liso pelos ombros com risca ao meio, brincos finos de barra prateada, sorriso aberto e natural a olhar para baixo, para o ecrã. Veste uma camisa branca de algodão com colarinho e mangas arregaçadas até ao antebraço. Está de pé, ligeiramente virada para a direita, a segurar com a mão esquerda um portátil cinzento escuro aberto que entra pelo canto inferior direito do enquadramento, a mão direita pousada no trackpad, anel fino no dedo. Fundo: um móvel alto de madeira pintada de preto com textura escovada e riscos claros do desgaste, a ocupar quase todo o fundo, com uma ponta de folha de planta verde no topo. Luz natural suave de janela à esquerda, sombras profundas, contraste alto entre a camisa branca e o fundo quase preto, tons frios com um ligeiro reflexo menta muito subtil no ecrã do portátil. Profundidade de campo curta, grão fino de película, aspeto de banco de imagem premium. Sem texto, sem logótipos."
+  },
+  {
+    "file": "hero-fisioterapeuta.png",
+    "ratio": "4:5",
+    "ref": "https://www.partnero.com/a/5Pc9tIUulKJux9czuTbRzv/gediminas-partnero.webp",
+    "prompt": "Fotografia editorial de retrato vertical 4:5, plano médio de frente. Um fisioterapeuta português de cerca de 35 anos, cabelo louro escuro ondulado pelo queixo puxado para trás, barba cheia aparada, sorriso largo e genuíno com os olhos semicerrados a olhar para baixo, para o ecrã de um portátil. Veste uma t-shirt preta lisa de algodão, sem qualquer logótipo nem texto. Está sentado, braços pousados à frente; a tampa de um portátil cinzento escuro aparece em primeiro plano no terço inferior direito, de costas para a câmara, com um pequeno autocolante redondo cor menta sem desenho. Fundo: parede de ripas de madeira queimada preta (estilo shou sugi ban) com textura carbonizada e tábuas irregulares sobrepostas. Luz natural difusa de dia, vinda da frente e ligeiramente da direita, pele quente, contraste alto entre pele e fundo preto. Profundidade de campo curta, nitidez no rosto, aspeto de fotografia de equipa de startup premium. Sem texto, sem logótipos."
+  },
+  {
+    "file": "ondas-linhas.png",
+    "ratio": "9:16",
+    "ref": "https://www.partnero.com/a/6eH0GECMRIgV9ORGjifMj1/waves.webp",
+    "prompt": "Ilustração vetorial minimalista em fundo branco puro (#ffffff), formato vertical 9:16. Uma faixa de cerca de 40 linhas muito finas (0,5 px), paralelas e ligeiramente desfasadas, que formam uma onda fluida em fita torcida, a descer de cima para baixo em grandes curvas em S, como uma onda sonora suave ou uma fita de seda em malha de arame. As linhas cruzam-se em zonas onde a fita se torce, criando um padrão de moiré delicado. Cor das linhas: cinzento azulado muito claro (#d5dce5) com um ligeiro toque menta (#bfeee9) em algumas linhas, opacidade baixa. Muito espaço branco, sem sombras, sem gradientes de fundo, aspeto limpo e técnico de site SaaS. Sem texto, sem logótipos."
+  },
+  {
+    "file": "seda-menta.png",
+    "ratio": "3:2",
+    "ref": "https://www.partnero.com/a/18VPx9Icnrm2vsze69OQH4/pawel-czerwinski-rmmcds-nh74-unsplash.webp",
+    "prompt": "Fotografia abstrata macro em formato 3:2 de folhas de papel ou seda curvadas, verde-esverdeado escuro sobre fundo quase preto. Duas ou três tiras finas e brilhantes atravessam a imagem na diagonal, do canto superior esquerdo para o centro, cruzando-se, e uma curva larga e suave sobe para a direita como uma onda de voz. Grandes zonas desfocadas em primeiro plano em baixo, verde-jade translúcido. Paleta: preto profundo (#020a08), verde petróleo (#134e4a), menta suave (#7df1e8) apenas nos realces das arestas. Luz rasante lateral que cria realces finos de cetim, profundidade de campo muito curta, bokeh suave, aspeto de wallpaper premium. Sem texto, sem logótipos."
+  },
+  {
+    "file": "clinica-quiropraxia.png",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "Fotografia editorial horizontal 4:3 de uma sala de tratamento de quiropraxia em Lisboa, moderna e calma: marquesa de tratamento em pele cinzenta-escura ao centro, parede em tom verde petróleo muito escuro, chão de madeira clara, janela alta à esquerda com luz natural suave de fim de tarde. Na receção ao fundo, um balcão claro com um iPhone pousado cujo ecrã mostra um brilho menta suave. Plantas verdes discretas. Paleta: verde petróleo (#134e4a), menta (#7df1e8) nos realces, branco quente e madeira. Profundidade de campo média, aspeto de revista de arquitetura, tons frios e limpos, contraste moderado. Sem pessoas reconhecíveis, sem texto, sem logótipos."
+  }
+]

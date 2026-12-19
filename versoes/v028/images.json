@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hero-blob.png",
+    "ratio": "4:5",
+    "ref": "https://cybiopharma.com/blurs/Hero_blob.webp",
+    "prompt": "Mancha de luz abstrata, totalmente desfocada, como um gradiente de malha muito suave, sobre fundo cinzento claro liso e uniforme (#f5f5f5) que ocupa toda a imagem e se funde sem limites nas margens. Composição vertical: a mancha ocupa o centro da imagem, com cerca de 70 por cento da largura, em forma de gota irregular inclinada. Metade de cima: azul elétrico médio (#3f74cf) que desvanece para azul marinho muito escuro nas bordas. Metade de baixo: magenta rosa intenso (#d9298a) em forma de meia-lua alongada na diagonal, mais larga à esquerda. Na zona onde o azul encontra o magenta há uma faixa violeta (#7a5bb8) e um brilho fino verde menta (#7fe3c4) muito subtil, como um reflexo de onda de voz. Desfoque gaussiano extremo, nenhuma aresta, nenhuma forma nítida, grão fotográfico muito leve. Estilo de aura cromática de identidade de biotecnologia premium. Sem texto, sem logótipos, sem objetos."
+  },
+  {
+    "file": "sobre-mar.png",
+    "ratio": "4:5",
+    "ref": "https://images.prismic.io/ency-cy/qW829JHsjkkDCZ50_ency.webp",
+    "prompt": "Fotografia vertical de mar calmo ao amanhecer na costa de Portugal, perto de Leiria e São Pedro de Moel, tirada ao nível da água com teleobjetiva. Terço inferior e metade da imagem: superfície do mar em azul cobalto profundo (#1f4f9e a #2e6bc4) com ondulação suave e larga, reflexos sedosos e escuros em primeiro plano, as ondas ficam mais pequenas e claras até à linha do horizonte, ligeiramente abaixo do meio da imagem. Linha do horizonte: camadas de colinas e serras em silhueta, envoltas em bruma azul pálida, cada camada mais clara que a anterior, perspetiva atmosférica forte. Metade de cima: céu limpo em degradê de azul celeste claro (#a9def5) a branco azulado quase lilás junto às colinas. Luz difusa de manhã, sem sol visível, tons frios e serenos, alta saturação nos azuis da água. Um brilho menta muito ténue (#8ee8d0) na água junto ao horizonte, como a luz de um ecrã ao longe. Sem pessoas, sem barcos, sem texto, sem logótipos. Estilo de fotografia editorial minimalista, nitidez média, grão fino."
+  },
+  {
+    "file": "cta-blob.png",
+    "ratio": "6:5",
+    "ref": "https://cybiopharma.com/blurs/CTA_blob.webp",
+    "prompt": "Mancha de luz abstrata totalmente desfocada sobre fundo cinzento claro liso e uniforme (#ebebeb) que ocupa toda a imagem. Composição horizontal: uma forma arredondada e macia, como um coração deformado ou uma gota deitada, ao centro e ligeiramente à direita. Núcleo laranja vivo (#f08519) em cima à direita, a passar para amarelo dourado (#d9a50a) em baixo à esquerda, com uma transição para verde azeitona muito escuro nas bordas inferiores esquerdas. Um anel quase invisível de verde menta (#7fe3c4) numa das margens, como um eco de voz. Desfoque gaussiano extremo, sem arestas, grão fotográfico leve, aspeto de aura quente e luminosa de marca premium de saúde. Sem texto, sem logótipos, sem objetos."
+  },
+  {
+    "file": "noite-mar.png",
+    "ratio": "16:9",
+    "ref": "https://images.prismic.io/ency-cy/qW829JHsjkkDCZ50_ency.webp (variação noturna da mesma paisagem)",
+    "prompt": "Fotografia panorâmica horizontal da mesma paisagem de mar calmo com serras em bruma, mas à noite, às 22h: mar em azul marinho muito escuro (#0d1b33) com ondulação larga e reflexos sedosos, horizonte ligeiramente abaixo do meio com camadas de colinas em silhueta azul acinzentada envoltas em névoa, céu em degradê de azul petróleo (#1b3550) a quase preto no topo, sem estrelas fortes. Em primeiro plano à direita, pousado numa pedra lisa e molhada à beira da água, um smartphone moderno sem marca com o ecrã aceso a mostrar uma conversa de mensagens desfocada, o brilho do ecrã é verde menta (#8ee8d0) e reflete-se na água como um rasto de luz suave. Atmosfera serena, silenciosa, luz fria, longa exposição, grão fino. Sem pessoas, sem texto legível, sem logótipos."
+  },
+  {
+    "file": "rececao-bruma.png",
+    "ratio": "4:5",
+    "ref": "https://images.prismic.io/ency-cy/qW829JHsjkkDCZ50_ency.webp (mesma paleta aplicada a um interior)",
+    "prompt": "Fotografia vertical de um balcão de receção de uma clínica de quiropraxia em Lisboa, vazio, de manhã cedo, com a mesma paleta azul fria e enevoada de uma paisagem de mar em bruma: paredes em azul celeste muito pálido (#cfe9f7), balcão curvo em madeira clara lacada de azul acinzentado, uma janela grande ao fundo com luz difusa e névoa, plantas discretas. No balcão, um smartphone pousado com o ecrã aceso em verde menta (#8ee8d0) e um auricular. Profundidade de campo curta, primeiro plano do balcão nítido, fundo suave e enevoado, tons de azul cobalto nas sombras, luz suave sem sol direto, estilo editorial minimalista. Sem pessoas, sem texto legível, sem logótipos."
+  }
+]

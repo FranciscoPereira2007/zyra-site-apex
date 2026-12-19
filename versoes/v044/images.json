@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://ruul.io/videos/verdant-hero-16x9.webp",
+    "prompt": "Render 3D minimalista e onírico, totalmente monocromático em verde menta e verde-garrafa, com grão de filme forte por cima de toda a imagem. À esquerda, ocupando quase metade do quadro, um edifício neoclássico de pedra lisa visto a três quartos, com frontão triangular, friso de pequenos blocos e uma longa colunata de cerca de dezassete colunas dóricas lisas assentes numa escadaria baixa de três degraus; o edifício lembra uma clínica portuguesa elegante, sem letreiros. A fachada da direita está muito iluminada, quase branca esverdeada, e a da esquerda em sombra verde suave. Fundo com colinas baixas e arredondadas a desaparecer num nevoeiro verde claro, céu liso verde pálido quase branco. À direita, a cerca de um terço da altura, uma única figura humana pequena e escura, de pé, de costas para a câmara, a segurar um telemóvel junto ao ouvido com um pequeno brilho menta no ecrã, com sombra longa e suave no chão. No primeiro plano, uma faixa de erva alta muito desfocada em verde escuro quase preto atravessa toda a largura da base. Luz difusa de dia nublado, atmosfera calma e silenciosa, perspetiva frontal baixa, muito espaço vazio no céu. Sem texto, sem logótipos."
+  },
+  {
+    "file": "plataforma-fundo.png",
+    "ratio": "16:9",
+    "ref": "https://ruul.io/images/platform/dashboard-poster.jpg",
+    "prompt": "Fotografia arquitetónica abstrata em contrapicado, estilo render 3D com textura de reboco granulado: volumes geométricos retos de paredes brancas creme e verdes recortados contra um céu liso azul petróleo. À esquerda uma parede alta com uma diagonal de luz solar quente a atravessá-la e o resto em sombra verde escura; ao centro, mais abaixo, um cubo pequeno com uma face clara e outra verde; à direita um grande bloco com uma face creme iluminada e outra em sombra verde esmeralda profunda com um raio de luz diagonal. Em cima uma laje escura verde-floresta a cortar o céu em diagonal e em baixo uma faixa escura quase preta a fazer de parapeito inclinado. Contrastes fortes, sombras nítidas, paleta: azul petróleo, verde esmeralda, verde-floresta quase preto e creme pálido, grão fotográfico subtil. Sugere a arquitetura moderna de uma clínica portuguesa ao fim da tarde, sem pessoas. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rececionista-luz.png",
+    "ratio": "9:10",
+    "ref": "https://ruul.io/images/platform/payout-sent.avif",
+    "prompt": "Retrato editorial de estúdio, enquadramento do peito para cima, de uma rececionista portuguesa de clínica com cerca de 30 anos, cabelo castanho escuro apanhado, a olhar para cima e para a direita com expressão serena e confiante, queixo levantado, rosto a três quartos. Usa uma camisa branca de colarinho aberto e um casaco escuro azul-marinho com riscas finas brancas, e um auricular discreto numa orelha. Luz solar dura vinda da esquerda a desenhar o rosto com sombras profundas, fundo escuro quase preto com grandes faixas diagonais de luz verde esmeralda projetadas na parede, como luz a passar por estores. Pele natural com textura real, tons quentes no rosto contra o verde frio do fundo, contraste alto, grão de película, estilo fotografia de moda cinematográfica. A parte superior da imagem fica mais escura e limpa para caber uma notificação por cima. Sem texto, sem logótipos."
+  },
+  {
+    "file": "dunas.png",
+    "ratio": "16:9",
+    "ref": "https://ruul.io/images/footer/footer-bg-green.avif",
+    "prompt": "Paisagem abstrata 3D de dunas ou colinas suaves feitas de um material aveludado e muito granulado, como espuma ou areia fina pintada. Três ou quatro camadas de ondas curvas sobrepostas atravessam o quadro: em primeiro plano uma onda larga verde menta iluminada que desce da esquerda para a direita, ao centro uma colina com o topo quase amarelo creme pela luz do sol, à direita uma encosta verde-floresta e uma grande zona em sombra verde quase preta no canto inferior direito, com sombras longas e suaves entre as camadas. Céu liso azul petróleo esverdeado no topo. Luz rasante e quente de fim de tarde vinda da esquerda, paleta: azul petróleo, verde menta, verde esmeralda, verde quase preto e um toque de creme amarelado. Atmosfera calma e premium, grão visível em toda a superfície, sem horizonte realista, sem pessoas. Sem texto, sem logótipos."
+  }
+]

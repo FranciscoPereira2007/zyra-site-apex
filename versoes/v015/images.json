@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "16:9",
+    "ref": "https://framerusercontent.com/images/W9YA0rpYGXeDtr4dSqzy18avHA.png",
+    "prompt": "Fotografia aérea cinematográfica, com ligeiro desfoque de movimento, de uma única crista de montanha íngreme que entra pelo canto inferior esquerdo e sobe em diagonal até ao centro direito do enquadramento, como se o drone voasse rente ao cume. A encosta está coberta de erva rasteira e musgo verde oliva escuro, quase preta nas sombras, com a aresta do cume iluminada por uma luz lateral suave de madrugada. À volta e por cima, neblina densa e nuvens baixas em tons de branco leitoso, cinzento azulado e verde acinzentado, que ocupam todo o lado esquerdo e o topo da imagem, deixando bastante espaço negativo claro para texto. Pequena diferença: no topo da crista, onde a luz bate, um brilho ténue cor menta (#3fe0b5) dissolvido na neblina, como se houvesse uma luz calma ao longe, sem forma definida. Paleta: verde musgo escuro, oliva, branco nevoeiro, cinzento azulado frio, um toque menta. Atmosfera calma, premium, silenciosa, estilo fotografia de paisagem editorial, grão fino de película, contraste suave, sem céu azul. Proporção 16:9 larga, 2400x1345. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "metodo.png",
+    "ratio": "1:1",
+    "ref": "https://framerusercontent.com/images/1Jm1sHfnh4B1oJWOoAKY8NZibU.png",
+    "prompt": "Fotografia quadrada, enquadramento a meio corpo, de duas pessoas sentadas lado a lado a uma mesa de madeira clara, a olhar para um portátil prateado aberto à direita do enquadramento. Contexto: receção de uma clínica de fisioterapia em Portugal ao fim da tarde. À esquerda, uma rececionista de 30 anos, pele morena, cabelo escuro apanhado num coque, camisola de malha verde petróleo, sorriso ligeiro, a olhar para o ecrã. À direita, um fisioterapeuta de 35 anos, óculos de armação escura, barba curta, camisola cinzenta, a apontar para o ecrã do portátil com a mão direita enquanto explica. No ecrã (só se vê o brilho, não o conteúdo) reflete uma luz fria; ao lado do portátil, um telemóvel pousado com o ecrã aceso numa ligeira luz menta. Fundo: parede de cimento cinzento quente desfocada, uma porta de vidro com caixilho preto fino, uma planta. Luz natural lateral vinda da esquerda, suave e quente, sombras profundas, tons dessaturados: verde petróleo, cinzento quente, madeira, preto. Estilo fotografia editorial de marca, profundidade de campo curta, grão fino. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "deserto.png",
+    "ratio": "3:2",
+    "ref": "https://framerusercontent.com/images/vM6iqUAAeRfMLUc4PE1d35vcwA.png",
+    "prompt": "Fotografia de paisagem ampla ao pôr do sol, quase igual a um vale de badlands: à esquerda, uma falésia alta de rocha sedimentar com estratos horizontais em ocre, castanho e areia, iluminada de lado pela luz dourada rasante; a falésia desce em degraus para o centro, onde se abre um vale largo com mesetas planas ao fundo, no horizonte. Céu limpo de amarelo pálido e creme a dourado junto ao horizonte, sem nuvens fortes. Primeiro plano: terreno arenoso com marcas suaves e tufos altos de erva seca dourada e cor de cobre, um tufo grande no canto inferior direito ligeiramente desfocado, a brilhar em contraluz. Pequena diferença para a Zyra: uma linha finíssima de luz cor menta (#3fe0b5) a atravessar o céu na horizontal, quase impercetível, como um rasto de sinal ou uma onda de voz muito subtil sobre o horizonte. Paleta: ocre, dourado, areia, castanho escuro nas sombras, amarelo pálido no céu. Atmosfera épica e calma, grão de película, estilo editorial. A metade inferior deve ter zonas escuras para texto branco por cima. Proporção 3:2, 2400x1600. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "card-voz.png",
+    "ratio": "2:3",
+    "ref": "https://framerusercontent.com/images/4oCM0XPDQiihtu9aaO7HwX2AgB8.png",
+    "prompt": "Fotografia vertical 2:3 de arquitetura minimalista ao crepúsculo, quase igual à original: no centro do terço inferior, um pavilhão branco de betão liso, baixo e aberto, com duas paredes laterais em ângulo e uma abertura retangular central iluminada por dentro com luz branca fria, pousado sobre uma laje de pedra molhada que reflete o céu. Atrás, colinas escuras cobertas de floresta densa, e um céu enorme e pesado de nuvens cinzento azuladas que ocupa os dois terços superiores. Contexto Zyra: dentro da abertura iluminada vê-se, minúscula, uma bancada de receção vazia com um telemóvel pousado cujo ecrã emite um pequeno brilho menta (#3fe0b5); uma linha muito ténue de luz menta desenha no céu um anel discreto, como uma onda de voz. Paleta: cinzento azulado, azul ardósia, verde escuro, branco do betão, um ponto menta. Luz da hora azul, silenciosa, premium, grão fino. Sem texto, sem logótipos, sem pessoas visíveis."
+  },
+  {
+    "file": "card-whatsapp.png",
+    "ratio": "2:3",
+    "ref": "https://framerusercontent.com/images/x01kei749q9oGaoCoY2AVGpK3I.png",
+    "prompt": "Fotografia vertical 2:3 ao fim do dia, quase igual à original: à direita, um edifício cúbico de reboco liso cor de areia rosada, com uma parede alta que sobe até ao topo do enquadramento e uma porta estreita aberta de onde sai luz quente alaranjada; à esquerda e em primeiro plano, mato mediterrânico denso, arbustos escuros, catos e pedras, como numa encosta alentejana. Céu limpo verde azulado acinzentado no terço superior esquerdo. Contexto Zyra: é a entrada de uma pequena clínica em Portugal fora de horas; ao lado da porta, encostada à parede, uma pessoa de casaco escuro olha para o telemóvel, cujo ecrã ilumina a cara com uma luz menta suave (#3fe0b5), figura pequena e discreta. Paleta: verde azulado do céu, areia rosada, laranja quente da porta, verdes escuros e castanhos do mato. Luz de crepúsculo suave, sombras longas, estilo editorial, grão fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "card-crm.png",
+    "ratio": "3:4",
+    "ref": "https://framerusercontent.com/images/6vV0yqpGg6XnS0bbemxeqdHBZp0.png",
+    "prompt": "Fotografia vertical 3:4, enquadramento largo e frontal, de uma sala escura de paredes castanho acinzentadas com uma grande mesa retangular clara ao centro, iluminada por uma luz quente vinda de cima e da esquerda, com cortinas escuras pesadas ao fundo à esquerda. Contexto Zyra: gabinete de gestão de uma clínica em Portugal; à esquerda da mesa, um homem de 30 anos, cabelo escuro, casaco castanho, sentado de frente; à direita, uma mulher de 30 anos, cabelo louro liso, camisola clara, sentada de perfil a falar com ele. Entre os dois, um portátil aberto cujo ecrã mostra o brilho escuro de uma agenda semanal com pequenos blocos cor menta (#3fe0b5), sem texto legível, papéis e uma caneca. Metade inferior da imagem ocupada pela superfície da mesa e pelo chão em sombra, para dar espaço a texto branco. Paleta: castanho escuro, cinzento quente, bege, preto, um toque menta no ecrã. Luz dramática e quente, tipo clarescuro, estilo editorial cinematográfico, grão fino. Sem texto legível, sem logótipos."
+  }
+]

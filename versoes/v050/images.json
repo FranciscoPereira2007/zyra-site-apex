@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-dia.png",
+    "ratio": "16:9",
+    "ref": "https://gridora.modulify.website/images/hero-house-morning.jpg",
+    "prompt": "Fotografia arquitetónica fotorrealista, enquadramento frontal ligeiramente a três quartos, de uma pequena clínica térrea moderna isolada no centro da imagem, a ocupar cerca de 60% da largura e o terço inferior do quadro: paredes de reboco branco mate, telhado de duas águas em zinco cinzento escuro com painéis solares pretos, alpendre de entrada recuado com revestimento de madeira clara e porta de vidro, janelas altas de caixilho preto, canteiro baixo de plantas verdes e hortênsias brancas junto à fachada. Paisagem rural portuguesa à volta, colinas suaves e árvores escuras a desaparecer num nevoeiro matinal espesso, cor creme e salva. Luz de madrugada muito suave e difusa vinda da direita, céu cor de pêssego pálido a bege no canto superior direito, sem sombras duras. Paleta: bege #dcdccb, creme, verde salva, cinzento quente. Atmosfera calma e silenciosa, muito espaço vazio de céu e nevoeiro em cima para título. Uma janela com um brilho menta muito discreto vindo de um ecrã. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "hero-noite.png",
+    "ratio": "16:9",
+    "ref": "https://gridora.modulify.website/images/hero-house-night.jpg",
+    "prompt": "Exatamente a mesma imagem, o mesmo edifício, o mesmo enquadramento e a mesma posição de câmara da clínica térrea moderna (reboco branco, telhado de zinco escuro com painéis solares, alpendre de madeira clara, janelas altas de caixilho preto, canteiro de plantas), mas à noite, por volta das 22h: céu azul ardósia profundo #1f2a33 com algumas estrelas, colinas e árvores em silhuetas escuras, nevoeiro azul acinzentado rasteiro. Todas as janelas e a porta acesas com luz quente âmbar e dourada, um candeeiro de parede aceso junto à entrada, a luz a derramar-se suavemente no caminho de gravilha. Dentro de uma janela vê-se o balcão da receção vazio com um telemóvel pousado de ecrã aceso em menta. Fotorrealista, contraste suave, muito espaço escuro em cima. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "vale.png",
+    "ratio": "16:9",
+    "ref": "https://gridora.modulify.website/images/hero-turbine.jpg",
+    "prompt": "Fotografia de paisagem fotorrealista, panorâmica larga: colinas verdes ondulantes e húmidas no interior de Portugal perto de Leiria, relva alta em primeiro plano a ocupar o terço inferior, vales sucessivos com muros de pedra e sebes a desaparecer num nevoeiro branco leitoso ao fundo. No centro exato do quadro, no topo de uma colina, uma única torre fina e branca de telecomunicações, elegante e minimalista, a lembrar a silhueta de uma turbina eólica, com um pequeno anel de luz menta no topo a emitir ondas de sinal muito ténues. Céu branco nublado e difuso, luz de manhã cinzenta e suave, sem sol direto. Paleta: verde relva #6f9a4c, verde salva, branco nevoeiro, cinzento pálido. Muito ar e calma. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "colinas.png",
+    "ratio": "4:5",
+    "ref": "https://gridora.modulify.website/images/hills-mist.jpg",
+    "prompt": "Fotografia de paisagem vertical fotorrealista: colinas verdes de relva fresca a descer em diagonal da direita para a esquerda, com flores brancas silvestres pequenas e algumas pedras cinzentas no primeiro plano em baixo, um vale com um pequeno lago prateado meio escondido em nevoeiro ao centro, montes mais altos à direita a desaparecer em névoa branca. Céu branco quase sem detalhe, luz de manhã muito difusa e fria. Paleta: verde vivo #4f8f3a, verde musgo, branco, cinzento azulado. Composição com a metade superior muito clara e vazia, a metade inferior rica em textura de relva. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "sobre.png",
+    "ratio": "3:4",
+    "ref": "https://gridora.modulify.website/images/about-wind-farm.jpg",
+    "prompt": "Fotografia vertical minimalista fotorrealista: uma única torre branca fina e alta, estilo turbina eólica moderna, mas com um anel de luz menta no topo, de pé no centro do quadro numa planície coberta de geada e neve fina, horizonte muito baixo no quinto inferior com uma linha de árvores escuras minúsculas e distantes. Céu azul limpo e intenso em gradiente, azul profundo #1f6fb8 em cima a azul claro junto ao horizonte, sem nuvens. Luz de inverno nítida, sombras azuladas suaves na neve. Muito espaço negativo, sensação de calma, precisão e solidão. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "produto.png",
+    "ratio": "16:9",
+    "ref": "https://gridora.modulify.website/images/solar-array.jpg",
+    "prompt": "Render 3D de produto, fotorrealista, em fundo branco puro #ffffff: uma estação de receção modular de clínica vista em perspetiva a três quartos de cima, composta por seis ecrãs finos tipo tablet de vidro azul escuro em grelha 3x2, inclinados a 24 graus sobre uma estrutura de alumínio escovado com pés em blocos de betão cinzento claro, exatamente como uma mesa de painéis solares. Nos ecrãs reflexos de luz branca e linhas muito discretas de uma agenda semanal e de uma onda de voz menta. Iluminação de estúdio suave vinda de cima à esquerda, sombras de contacto suaves no chão. Paleta: azul cobalto profundo, prateado, cinzento betão, toque menta. Muito limpo, estilo catálogo. Sem texto legível, sem logótipos."
+  }
+]

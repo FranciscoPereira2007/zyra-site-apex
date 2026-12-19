@@ -1,0 +1,1949 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Zyra AI | A receção que nunca fecha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #000;
+        --grey: #141414;
+        --item: #181818;
+        --item-h: #292929;
+        --line: #3f3f3f;
+        --muted: #a0a0a0;
+        --muted2: #b4b4b4;
+        --slate: #364153;
+        --slate-h: #39455a;
+        --mint: #5ef2c2;
+        --mint-d: #1fbf8f;
+        --mint-bg: rgba(94, 242, 194, 0.16);
+        --max: 1680px;
+        --pad: clamp(1rem, 3vw, 3rem);
+        --head: "Outfit", sans-serif;
+        --body: "Inter", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        background: var(--bg);
+        color: #fff;
+        font-family: var(--body);
+        font-size: 18px;
+        line-height: 1.2;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      .wrap {
+        width: 100%;
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 0 var(--pad);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--head);
+        font-weight: 600;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+      }
+
+      /* barra de anúncio */
+      .bar {
+        background: var(--mint);
+        color: #04140e;
+        text-align: center;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.5;
+        padding: 9px 16px;
+      }
+      .bar a {
+        display: inline-flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .bar span.arr {
+        transition: transform 0.3s;
+      }
+      .bar a:hover span.arr {
+        transform: translateX(4px);
+      }
+
+      /* nav */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(0, 0, 0, 0.82);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      .nav-in {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+        gap: 24px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--head);
+        font-weight: 600;
+        font-size: 22px;
+      }
+      .logo img {
+        width: 30px;
+        height: 30px;
+      }
+      .links {
+        display: flex;
+        gap: 30px;
+        font-size: 16px;
+        color: #e8e8e8;
+      }
+      .links a {
+        position: relative;
+        padding: 4px 0;
+      }
+      .links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        height: 1px;
+        width: 0;
+        background: #fff;
+        transition: width 0.35s;
+      }
+      .links a:hover::after {
+        width: 100%;
+      }
+      .nav-r {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        font-size: 16px;
+      }
+      .nav-new {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .badge {
+        color: var(--mint);
+        background: var(--mint-bg);
+        border-radius: 100px;
+        padding: 4px 8px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      .lang {
+        color: var(--muted);
+        font-size: 14px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 3px 7px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border-radius: 100px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1;
+        padding: 12px 22px;
+        transition:
+          background 0.3s,
+          border-color 0.3s,
+          transform 0.3s;
+      }
+      .btn-w {
+        background: #fff;
+        color: #0f1213;
+      }
+      .btn-w:hover {
+        background: #e4e4e4;
+      }
+      .btn-o {
+        border: 1px solid #fff;
+        color: #fff;
+      }
+      .btn-o:hover {
+        border-color: #6d6d6d;
+      }
+      .btn-sm {
+        padding: 9px 16px;
+        font-size: 15px;
+      }
+      .navline {
+        height: 1px;
+        background: var(--line);
+      }
+      .burger {
+        display: none;
+        width: 40px;
+        height: 40px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: none;
+        color: #fff;
+        cursor: pointer;
+      }
+      .burger span {
+        display: block;
+        width: 18px;
+        height: 1.5px;
+        background: #fff;
+        margin: 4px auto;
+        transition:
+          transform 0.3s,
+          opacity 0.3s;
+      }
+      .mnav {
+        display: none;
+      }
+
+      /* hero */
+      .hero {
+        position: relative;
+        text-align: center;
+        padding: clamp(56px, 8vw, 120px) 0 0;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: -20%;
+        width: min(1400px, 140vw);
+        height: 780px;
+        transform: translateX(-50%);
+        background: radial-gradient(
+          closest-side,
+          rgba(94, 242, 194, 0.2),
+          rgba(94, 242, 194, 0) 70%
+        );
+        pointer-events: none;
+      }
+      .hero-c {
+        position: relative;
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .hero h1 {
+        font-size: clamp(40px, 6.2vw, 96px);
+        max-width: 900px;
+        margin: 22px 0 0;
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--mint);
+      }
+      .hero p.sub {
+        color: var(--muted);
+        max-width: 560px;
+        margin: 22px auto 0;
+        line-height: 1.5;
+      }
+      .hero .ctas {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 34px;
+      }
+      .hero .note {
+        color: var(--muted2);
+        font-size: 14px;
+        margin-top: 18px;
+      }
+
+      /* painel inclinado */
+      .tilt-stage {
+        perspective: 1600px;
+        margin-top: clamp(48px, 6vw, 90px);
+        padding: 0 var(--pad);
+      }
+      .tilt {
+        max-width: 1400px;
+        margin: 0 auto;
+        border-radius: 1.4rem;
+        padding: 0.6rem;
+        background: var(--item);
+        border: 1px solid #262626;
+        transform-origin: 50% 0;
+        transform: rotateX(var(--rx, 32deg)) scale(var(--sc, 0.9));
+        box-shadow:
+          0 -20px 120px rgba(94, 242, 194, 0.14),
+          0 60px 120px rgba(0, 0, 0, 0.6);
+        will-change: transform;
+      }
+      .tilt .shot {
+        border-radius: 1rem;
+        overflow: hidden;
+        aspect-ratio: 16/10;
+        background: linear-gradient(160deg, #0d1512, #060807);
+      }
+      .tilt img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* secção cartão grande (all-access) */
+      .sec {
+        padding: clamp(64px, 8vw, 120px) 0;
+      }
+      .aab {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        background: var(--item);
+        border-radius: 1.9rem;
+        padding: 0.7rem;
+        align-items: stretch;
+      }
+      .aab-c {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: clamp(1.5rem, 3vw, 3.5rem);
+      }
+      .aab-c h2 {
+        font-size: clamp(32px, 3.6vw, 56px);
+        margin-bottom: 18px;
+      }
+      .gp {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+      .gp b {
+        color: #fff;
+        font-weight: 500;
+      }
+      .aab-img {
+        border-radius: 1.4rem;
+        overflow: hidden;
+        min-height: 420px;
+        background: radial-gradient(
+          120% 90% at 70% 30%,
+          #123a2e,
+          #07100d 60%,
+          #030504
+        );
+        position: relative;
+      }
+      .aab-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        inset: 0;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin: 30px 0 32px;
+        width: 100%;
+      }
+      .stat {
+        background: #0f0f0f;
+        border: 1px solid #262626;
+        border-radius: 12px;
+        padding: 16px;
+      }
+      .stat strong {
+        display: block;
+        font-family: var(--head);
+        font-size: clamp(34px, 3.4vw, 54px);
+        font-weight: 600;
+        color: #fff;
+      }
+      .stat span {
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      /* galeria filtrável */
+      .gal-h {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+      }
+      .gal-h h2 {
+        font-size: clamp(32px, 3.6vw, 56px);
+        max-width: 700px;
+      }
+      .filters {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .chip {
+        font: 500 15px var(--body);
+        color: rgba(255, 255, 255, 0.55);
+        background: #181818;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 11px 18px;
+        cursor: pointer;
+        transition: all 0.25s;
+      }
+      .chip:hover {
+        border-color: rgba(255, 255, 255, 0.2);
+        background: #222;
+        color: #fff;
+      }
+      .chip[aria-pressed="true"] {
+        color: #04140e;
+        background: var(--mint);
+        border-color: var(--mint);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+      }
+      .card {
+        background: var(--item);
+        border-radius: 0.5rem;
+        padding: 0.5rem;
+        display: flex;
+        flex-direction: column;
+        transition:
+          background-color 0.4s,
+          opacity 0.5s,
+          transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .card:hover {
+        background: var(--item-h);
+      }
+      .card.hidden {
+        display: none;
+      }
+      .card .im {
+        position: relative;
+        border-radius: 0.25rem;
+        overflow: hidden;
+        padding-top: 128%;
+        background: linear-gradient(170deg, #11201b, #060908);
+      }
+      .card .im img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .card:hover .im img {
+        transform: scale(1.05);
+      }
+      .card .im.contain img {
+        object-fit: contain;
+        padding: 8% 10% 0;
+        object-position: bottom;
+      }
+      .card .ct {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 14px 0.5rem 6px;
+      }
+      .card .nm {
+        font-size: 1rem;
+        font-weight: 400;
+      }
+      .card .pr {
+        color: var(--muted2);
+        font-size: 0.9rem;
+        white-space: nowrap;
+      }
+      .card .tg {
+        padding: 0 0.5rem;
+        font-size: 0.8rem;
+        color: var(--muted2);
+      }
+      .card .tg i {
+        font-style: normal;
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--mint);
+        margin-right: 7px;
+        vertical-align: 1px;
+      }
+      .card .dl {
+        margin-top: 0.6rem;
+        display: flex;
+        gap: 6px;
+        justify-content: center;
+        align-items: center;
+        background: var(--slate);
+        border-radius: 8px;
+        padding: 13px;
+        font-size: 14px;
+        line-height: 1;
+        transition: background 0.3s;
+      }
+      .card .dl:hover {
+        background: var(--slate-h);
+      }
+      .more {
+        display: flex;
+        justify-content: center;
+        margin-top: 48px;
+      }
+
+      /* história */
+      .story .aab-img {
+        background: linear-gradient(180deg, #0b1714, #050807);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(18px, 3vw, 40px);
+      }
+      .story .aab-img > img {
+        opacity: 0.35;
+      }
+      .chat {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 430px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .chat .time {
+        align-self: center;
+        font-size: 13px;
+        color: #cfd8d4;
+        background: rgba(0, 0, 0, 0.55);
+        border-radius: 100px;
+        padding: 6px 12px;
+        backdrop-filter: blur(6px);
+      }
+      .bub {
+        max-width: 82%;
+        padding: 13px 16px;
+        border-radius: 18px;
+        font-size: 16px;
+        line-height: 1.4;
+        opacity: 0;
+        transform: translateY(14px);
+        transition:
+          opacity 0.5s,
+          transform 0.5s;
+      }
+      .bub.in {
+        opacity: 1;
+        transform: none;
+      }
+      .bub.p {
+        align-self: flex-end;
+        background: #1e2a26;
+        border-bottom-right-radius: 5px;
+      }
+      .bub.z {
+        align-self: flex-start;
+        background: var(--mint);
+        color: #03140d;
+        border-bottom-left-radius: 5px;
+      }
+      .bub small {
+        display: block;
+        font-size: 11px;
+        opacity: 0.6;
+        margin-bottom: 3px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      /* passos */
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        margin-top: 40px;
+      }
+      .step {
+        background: var(--item);
+        border-radius: 0.5rem;
+        padding: 1.6rem 1.4rem;
+        min-height: 230px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: background 0.4s;
+      }
+      .step:hover {
+        background: var(--item-h);
+      }
+      .step .n {
+        font-family: var(--head);
+        font-size: 64px;
+        font-weight: 600;
+        color: var(--mint);
+        line-height: 1;
+      }
+      .step h3 {
+        font-size: 22px;
+        font-weight: 500;
+        margin-top: 30px;
+      }
+      .step p {
+        color: var(--muted);
+        font-size: 15px;
+        margin-top: 8px;
+        line-height: 1.45;
+      }
+
+      /* preços */
+      .pricing {
+        position: relative;
+        overflow: hidden;
+        background: var(--grey);
+      }
+      .pricing .bgimg {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(60% 60% at 50% 40%, #0f3a2d, #070b0a 70%);
+      }
+      .pricing .bgimg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.55;
+      }
+      .pricing .bgimg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(20, 20, 20, 0.75),
+          rgba(20, 20, 20, 0.35) 40%,
+          rgba(20, 20, 20, 0.9)
+        );
+      }
+      .pricing .wrap {
+        position: relative;
+      }
+      .ph {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 50px;
+      }
+      .ph h2 {
+        font-size: clamp(32px, 4.2vw, 64px);
+      }
+      .ph p {
+        color: #c9c9c9;
+        margin-top: 16px;
+        line-height: 1.5;
+      }
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+      .plan {
+        background: rgba(24, 24, 24, 0.82);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 1.2rem;
+        padding: 0.5rem;
+        display: flex;
+        flex-direction: column;
+      }
+      .plan.top {
+        border-color: var(--mint);
+        box-shadow: 0 0 80px rgba(94, 242, 194, 0.18);
+      }
+      .plan .pi {
+        padding: 1.6rem 1.4rem 1rem;
+        flex: 1;
+      }
+      .plan .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .plan h3 {
+        font-size: 22px;
+        font-weight: 500;
+      }
+      .plan .num {
+        font-family: var(--head);
+        font-weight: 600;
+        font-size: clamp(72px, 7vw, 120px);
+        line-height: 1;
+        margin: 26px 0 6px;
+        letter-spacing: -0.03em;
+      }
+      .plan .num small {
+        font-size: 20px;
+        font-weight: 500;
+        color: var(--muted);
+        letter-spacing: 0;
+      }
+      .plan ul {
+        list-style: none;
+        margin-top: 22px;
+        border-top: 1px solid #2a2a2a;
+      }
+      .plan li {
+        padding: 12px 0;
+        border-bottom: 1px solid #2a2a2a;
+        color: #d9d9da;
+        font-size: 15px;
+        display: flex;
+        gap: 10px;
+      }
+      .plan li::before {
+        content: "";
+        flex: none;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--mint);
+        margin-top: 6px;
+      }
+      .plan .dl {
+        display: flex;
+        justify-content: center;
+        background: var(--slate);
+        border-radius: 8px;
+        padding: 15px;
+        font-size: 15px;
+        transition: background 0.3s;
+      }
+      .plan .dl:hover {
+        background: var(--slate-h);
+      }
+      .plan.top .dl {
+        background: #fff;
+        color: #0f1213;
+      }
+      .plan.top .dl:hover {
+        background: #e4e4e4;
+      }
+      .pnote {
+        text-align: center;
+        color: #c9c9c9;
+        font-size: 14px;
+        margin-top: 28px;
+      }
+
+      /* faq */
+      .faq {
+        max-width: 1000px;
+        margin: 40px auto 0;
+      }
+      .q {
+        background: var(--item);
+        border-radius: 0.5rem;
+        margin-bottom: 0.75rem;
+        transition: background 0.3s;
+      }
+      .q:hover {
+        background: var(--item-h);
+      }
+      .q button {
+        all: unset;
+        box-sizing: border-box;
+        width: 100%;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        padding: 22px 24px;
+        font-size: 18px;
+        font-weight: 500;
+      }
+      .q button:focus-visible {
+        outline: 2px solid var(--mint);
+        border-radius: 0.5rem;
+      }
+      .q .pl {
+        flex: none;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: #262626;
+        position: relative;
+        transition:
+          transform 0.35s,
+          background 0.35s;
+      }
+      .q .pl::before,
+      .q .pl::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 11px;
+        height: 1.5px;
+        background: #fff;
+        transform: translate(-50%, -50%);
+      }
+      .q .pl::after {
+        transform: translate(-50%, -50%) rotate(90deg);
+      }
+      .q[data-open="true"] .pl {
+        transform: rotate(45deg);
+        background: var(--mint);
+      }
+      .q[data-open="true"] .pl::before,
+      .q[data-open="true"] .pl::after {
+        background: #04140e;
+      }
+      .q .a {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.4s;
+      }
+      .q[data-open="true"] .a {
+        grid-template-rows: 1fr;
+      }
+      .q .a > div {
+        overflow: hidden;
+      }
+      .q .a p {
+        padding: 0 24px 22px;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      /* cta final */
+      .cta {
+        position: relative;
+        border-radius: 1.9rem;
+        overflow: hidden;
+        min-height: 480px;
+        display: flex;
+        align-items: center;
+        background: linear-gradient(120deg, #08120f, #0c2a21);
+      }
+      .cta > img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .cta::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.88) 0%,
+          rgba(0, 0, 0, 0.6) 45%,
+          rgba(0, 0, 0, 0.1) 100%
+        );
+      }
+      .cta-c {
+        position: relative;
+        z-index: 2;
+        padding: clamp(2rem, 5vw, 5rem);
+        max-width: 720px;
+      }
+      .cta h2 {
+        font-size: clamp(36px, 4.6vw, 72px);
+      }
+      .cta p {
+        color: #cfcfcf;
+        margin: 18px 0 30px;
+        line-height: 1.5;
+      }
+
+      /* rodapé */
+      footer {
+        background: var(--grey);
+        margin-top: clamp(64px, 8vw, 120px);
+        padding: 64px 0 0;
+      }
+      .ft {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px;
+      }
+      .ft .big {
+        font-family: var(--head);
+        font-size: clamp(26px, 2.4vw, 38px);
+        font-weight: 600;
+        line-height: 1.15;
+        max-width: 460px;
+        margin-top: 20px;
+      }
+      .fh {
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 15px;
+      }
+      .ft ul {
+        list-style: none;
+      }
+      .ft li {
+        margin-bottom: 12px;
+        color: var(--muted);
+        font-size: 16px;
+      }
+      .ft li a:hover {
+        color: #fff;
+      }
+      .fb {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        border-top: 1px solid #2a2a2a;
+        margin-top: 56px;
+        padding: 24px 0 32px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* reveal */
+      .rv {
+        opacity: 0;
+        transform: translate3d(0, 20px, 0);
+        transition:
+          opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+          transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .rv.on {
+        opacity: 1;
+        transform: none;
+      }
+
+      @media (max-width: 1180px) {
+        .links {
+          gap: 20px;
+        }
+        .grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .steps {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 991px) {
+        .links,
+        .nav-r .lang,
+        .nav-r .enter,
+        .nav-new .badge {
+          display: none;
+        }
+        .burger {
+          display: block;
+        }
+        .mnav {
+          display: block;
+          overflow: hidden;
+          max-height: 0;
+          transition: max-height 0.4s;
+          background: #000;
+        }
+        .mnav.open {
+          max-height: 420px;
+          border-bottom: 1px solid var(--line);
+        }
+        .mnav a {
+          display: block;
+          padding: 14px var(--pad);
+          border-top: 1px solid #1d1d1d;
+          font-size: 17px;
+        }
+        .aab {
+          grid-template-columns: 1fr;
+        }
+        .aab-img {
+          min-height: 340px;
+        }
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .plans {
+          grid-template-columns: 1fr;
+          max-width: 560px;
+        }
+        .ft {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ft > div:first-child {
+          grid-column: 1/-1;
+        }
+      }
+      @media (max-width: 600px) {
+        body {
+          font-size: 16px;
+        }
+        .bar {
+          font-size: 13px;
+        }
+        .grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 0.75rem;
+        }
+        .card .ct {
+          flex-direction: column;
+          gap: 4px;
+          padding: 10px 0.3rem 4px;
+        }
+        .card .tg {
+          padding: 0 0.3rem;
+        }
+        .card .dl {
+          font-size: 13px;
+          padding: 11px;
+        }
+        .stats {
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 8px;
+        }
+        .stat {
+          padding: 12px 10px;
+        }
+        .steps {
+          grid-template-columns: 1fr;
+        }
+        .step {
+          min-height: 0;
+        }
+        .step h3 {
+          margin-top: 18px;
+        }
+        .hero .ctas .btn {
+          flex: 1 1 100%;
+        }
+        .gal-h {
+          margin-bottom: 24px;
+        }
+        .q button {
+          padding: 18px;
+          font-size: 16px;
+        }
+        .q .a p {
+          padding: 0 18px 18px;
+        }
+        .cta {
+          min-height: 420px;
+        }
+        .cta::after {
+          background: linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.92) 20%,
+            rgba(0, 0, 0, 0.45)
+          );
+        }
+        .cta {
+          align-items: flex-end;
+        }
+        .nav-r .btn-sm {
+          padding: 8px 13px;
+          font-size: 14px;
+        }
+      }
+      @media (min-width: 1900px) {
+        body {
+          font-size: 20px;
+        }
+        .grid {
+          gap: 2rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
+        .rv {
+          opacity: 1;
+          transform: none;
+        }
+        .bub {
+          opacity: 1;
+          transform: none;
+        }
+        .tilt {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <a href="https://zyra-ai.pt/#demo"
+        >14 dias de teste em todos os planos, sem fidelização. Marque já a sua
+        demo <span class="arr" aria-hidden="true">&rarr;</span></a
+      >
+    </div>
+
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a href="#topo" class="logo" aria-label="Zyra, início"
+          ><img
+            src="/img/zyra-mark-128.webp"
+            width="30"
+            height="30"
+            alt=""
+          />Zyra</a
+        >
+        <nav class="links" aria-label="Principal">
+          <a href="#agente">O agente</a>
+          <a href="#precos">Preços</a>
+          <a href="#perguntas">Perguntas</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+        <div class="nav-r">
+          <a href="https://zyra-ai-crm.pt/auth" class="enter">Entrar</a>
+          <div class="nav-new">
+            <span class="badge">NOVO</span
+            ><a href="https://zyra-ai.pt/#demo" class="btn btn-w btn-sm"
+              >Marcar demo</a
+            >
+          </div>
+          <span class="lang">PT</span>
+          <button
+            class="burger"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="mnav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mnav" id="mnav">
+        <a href="#agente">O agente</a><a href="#precos">Preços</a
+        ><a href="#perguntas">Perguntas</a><a href="#sobre">Sobre</a
+        ><a href="https://zyra-ai-crm.pt/auth">Entrar</a>
+      </div>
+      <div class="navline"></div>
+    </header>
+
+    <main id="topo">
+      <section class="hero">
+        <div class="wrap hero-c">
+          <span class="badge rv">ATENDE 24 HORAS</span>
+          <h1 class="rv">A receção que <em>nunca fecha.</em></h1>
+          <p class="sub rv">
+            A Zyra atende o telefone e o WhatsApp da sua clínica em português de
+            Portugal e marca na agenda real.
+          </p>
+          <div class="ctas rv">
+            <a href="https://zyra-ai.pt/#demo" class="btn btn-w">Marcar demo</a>
+            <a href="#precos" class="btn btn-o">Ver preços</a>
+          </div>
+          <p class="note rv">
+            14 dias de teste. Sem fidelização. Arranque em 48 horas.
+          </p>
+        </div>
+        <div class="tilt-stage">
+          <div class="tilt" id="tilt">
+            <div class="shot">
+              <img
+                src="/img/crm-agenda.webp"
+                width="1600"
+                height="1000"
+                alt="Agenda semanal do Zyra AI CRM com consultas marcadas pela Zyra"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="sobre">
+        <div class="wrap">
+          <div class="aab rv">
+            <div class="aab-c">
+              <span class="badge" style="margin-bottom: 18px"
+                >JÁ A ATENDER</span
+              >
+              <h2>Uma clínica real, todos os dias</h2>
+              <p class="gp">
+                Já atende pacientes numa
+                <b>clínica de quiropraxia em Lisboa e na Parede</b>, ao telefone
+                e no WhatsApp, com <b>a agenda verdadeira</b> da equipa.
+              </p>
+              <div class="stats">
+                <div class="stat">
+                  <strong data-count="205">205</strong
+                  ><span>chamadas atendidas</span>
+                </div>
+                <div class="stat">
+                  <strong data-count="666">666</strong
+                  ><span>respostas no WhatsApp</span>
+                </div>
+                <div class="stat">
+                  <strong data-count="70">70</strong
+                  ><span>pessoas atendidas</span>
+                </div>
+              </div>
+              <a href="https://zyra-ai.pt/#demo" class="btn btn-w"
+                >Ver a Zyra a atender</a
+              >
+            </div>
+            <div class="aab-img">
+              <img
+                src="/versoes/v059/img/banner-colagem.png"
+                width="1600"
+                height="1200"
+                alt="Colagem de ecrãs do Zyra AI CRM inclinados sobre fundo escuro com brilho menta"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="agente" style="padding-top: 0">
+        <div class="wrap">
+          <div class="gal-h rv">
+            <h2>Tudo o que a Zyra faz pela sua receção</h2>
+            <div class="filters" role="group" aria-label="Filtrar">
+              <button class="chip" aria-pressed="true" data-f="all">
+                Tudo
+              </button>
+              <button class="chip" aria-pressed="false" data-f="voz">
+                Voz
+              </button>
+              <button class="chip" aria-pressed="false" data-f="wa">
+                WhatsApp
+              </button>
+              <button class="chip" aria-pressed="false" data-f="crm">
+                Zyra AI CRM
+              </button>
+            </div>
+          </div>
+          <div class="grid" id="grid">
+            <article class="card rv" data-c="voz">
+              <div class="im">
+                <img
+                  src="/img/crm-voz.webp"
+                  width="1600"
+                  height="1000"
+                  alt="Chamada transcrita no CRM"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Atende o telefone</span
+                ><span class="pr">24 horas</span>
+              </div>
+              <div class="tg"><i></i>Voz</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ouvir na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="voz">
+              <div class="im">
+                <img
+                  src="/versoes/img/rececionista.png"
+                  width="1024"
+                  height="1024"
+                  alt="Receção de clínica"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Marca, remarca e cancela</span
+                ><span class="pr">Agenda real</span>
+              </div>
+              <div class="tg"><i></i>Voz</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ouvir na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="voz">
+              <div class="im">
+                <img
+                  src="/versoes/v059/img/card-transcricao.png"
+                  width="1000"
+                  height="1280"
+                  alt="Telemóvel com chamada e texto transcrito"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Cada chamada fica escrita</span
+                ><span class="pr">Transcrição</span>
+              </div>
+              <div class="tg"><i></i>Voz</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ouvir na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="wa">
+              <div class="im contain">
+                <img
+                  src="/img/hero-phone.webp"
+                  width="420"
+                  height="889"
+                  alt="iPhone com conversa WhatsApp da Zyra"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Vagas reais no WhatsApp</span
+                ><span class="pr">Na hora</span>
+              </div>
+              <div class="tg"><i></i>WhatsApp</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="wa">
+              <div class="im">
+                <img
+                  src="/versoes/img/paciente-telemovel.png"
+                  width="1024"
+                  height="1024"
+                  alt="Paciente a escrever no telemóvel"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Confirma sozinha</span
+                ><span class="pr">Sem equipa</span>
+              </div>
+              <div class="tg"><i></i>WhatsApp</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="crm">
+              <div class="im">
+                <img
+                  src="/img/crm-agenda.webp"
+                  width="1600"
+                  height="1000"
+                  alt="Agenda do CRM"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Agenda da clínica</span
+                ><span class="pr">Semana inteira</span>
+              </div>
+              <div class="tg"><i></i>Zyra AI CRM</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="crm">
+              <div class="im">
+                <img
+                  src="/img/crm-ficha.webp"
+                  width="1600"
+                  height="1000"
+                  alt="Ficha clínica com odontograma"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Ficha do paciente</span
+                ><span class="pr">Histórico</span>
+              </div>
+              <div class="tg"><i></i>Zyra AI CRM</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv" data-c="crm">
+              <div class="im">
+                <img
+                  src="/versoes/v059/img/card-lembrete.png"
+                  width="1000"
+                  height="1280"
+                  alt="Telemóvel com lembrete de consulta"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Lembretes SMS e email</span
+                ><span class="pr">Na véspera</span>
+              </div>
+              <div class="tg"><i></i>Zyra AI CRM</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv extra hidden" data-c="crm">
+              <div class="im">
+                <img
+                  src="/versoes/v059/img/card-fatura.png"
+                  width="1000"
+                  height="1280"
+                  alt="Fatura de consulta em cima do balcão"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Faturação certificada</span
+                ><span class="pr">InvoiceXpress</span>
+              </div>
+              <div class="tg"><i></i>Zyra AI CRM</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv extra hidden" data-c="wa">
+              <div class="im">
+                <img
+                  src="/img/crm-whatsapp.webp"
+                  width="1600"
+                  height="1000"
+                  alt="Conversas WhatsApp no CRM"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Conversas num só sítio</span
+                ><span class="pr">Tudo escrito</span>
+              </div>
+              <div class="tg"><i></i>WhatsApp</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ver na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv extra hidden" data-c="voz">
+              <div class="im">
+                <img
+                  src="/versoes/img/onda-voz.png"
+                  width="1024"
+                  height="1024"
+                  alt="Onda de voz 3D em menta"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Português de Portugal</span
+                ><span class="pr">E inglês</span>
+              </div>
+              <div class="tg"><i></i>Voz</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ouvir na demo &rarr;</a
+              >
+            </article>
+            <article class="card rv extra hidden" data-c="voz">
+              <div class="im">
+                <img
+                  src="/versoes/img/quiropraxia.png"
+                  width="1024"
+                  height="1024"
+                  alt="Clínica de quiropraxia"
+                  loading="lazy"
+                />
+              </div>
+              <div class="ct">
+                <span class="nm">Passa à equipa</span
+                ><span class="pr">Ou deixa recado</span>
+              </div>
+              <div class="tg"><i></i>Voz</div>
+              <a class="dl" href="https://zyra-ai.pt/#demo"
+                >Ouvir na demo &rarr;</a
+              >
+            </article>
+          </div>
+          <div class="more">
+            <button
+              class="btn btn-o"
+              id="more"
+              style="background: none; cursor: pointer; font-family: inherit"
+            >
+              Ver mais
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec story" style="padding-top: 0">
+        <div class="wrap">
+          <div class="aab rv">
+            <div class="aab-c">
+              <span class="badge" style="margin-bottom: 18px"
+                >DEPOIS DO FECHO</span
+              >
+              <h2>São 22h14. A clínica já fechou.</h2>
+              <p class="gp">
+                O paciente escreve quando pode. A Zyra responde
+                <b>com vagas reais</b>, marca na agenda e
+                <b>envia o lembrete</b>. De manhã, a equipa encontra a consulta
+                feita.
+              </p>
+              <div style="margin-top: 30px">
+                <a href="https://zyra-ai.pt/#demo" class="btn btn-w"
+                  >Marcar demo</a
+                >
+              </div>
+            </div>
+            <div class="aab-img">
+              <img
+                src="/versoes/img/rececao-noite.png"
+                width="1024"
+                height="1024"
+                alt=""
+                loading="lazy"
+              />
+              <div
+                class="chat"
+                id="chat"
+                aria-label="Conversa de exemplo no WhatsApp"
+              >
+                <span class="time">Hoje, 22:14</span>
+                <div class="bub p">
+                  <small>Paciente</small>Boa noite, queria marcar uma consulta
+                  para esta semana.
+                </div>
+                <div class="bub z">
+                  <small>Zyra</small>Tenho quinta às 10h00 ou sexta às 9h30.
+                  Qual prefere?
+                </div>
+                <div class="bub p"><small>Paciente</small>Sexta às 9h30.</div>
+                <div class="bub z">
+                  <small>Zyra</small>Feito. Envio-lhe um lembrete na véspera.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" style="padding-top: 0">
+        <div class="wrap">
+          <div class="gal-h rv" style="margin-bottom: 0">
+            <h2>Como arranca, em quatro passos</h2>
+            <a href="https://zyra-ai.pt/#demo" class="btn btn-w"
+              >Começar agora</a
+            >
+          </div>
+          <div class="steps">
+            <div class="step rv">
+              <span class="n">01</span>
+              <div>
+                <h3>Mostramos com o seu caso</h3>
+                <p>Uma demo de 20 minutos com a sua clínica.</p>
+              </div>
+            </div>
+            <div class="step rv">
+              <span class="n">02</span>
+              <div>
+                <h3>Tratamos da configuração</h3>
+                <p>Agenda, serviços e horários, feitos por nós.</p>
+              </div>
+            </div>
+            <div class="step rv">
+              <span class="n">03</span>
+              <div>
+                <h3>Liga o reencaminhamento</h3>
+                <p>Fica com o mesmo número de sempre.</p>
+              </div>
+            </div>
+            <div class="step rv">
+              <span class="n">04</span>
+              <div>
+                <h3>A Zyra começa a atender</h3>
+                <p>Telefone e WhatsApp, a qualquer hora.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec pricing" id="precos">
+        <div class="bgimg">
+          <img
+            src="/versoes/v059/img/precos-render.png"
+            width="1920"
+            height="1080"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+        <div class="wrap">
+          <div class="ph rv">
+            <span class="badge">SEM CUSTO DE ARRANQUE</span>
+            <h2 style="margin-top: 18px">Um preço por mês, sem surpresas</h2>
+            <p>Valores sem IVA. 14 dias de teste em qualquer plano.</p>
+          </div>
+          <div class="plans">
+            <div class="plan rv">
+              <div class="pi">
+                <div class="row">
+                  <h3>Consultório</h3>
+                  <span class="lang">1 a 3 profissionais</span>
+                </div>
+                <div class="num">129<small> €/mês</small></div>
+                <ul>
+                  <li>120 chamadas incluídas</li>
+                  <li>Depois, 1,20 € por chamada</li>
+                  <li>Voz, WhatsApp e Zyra AI CRM</li>
+                  <li>Sem custo de arranque</li>
+                </ul>
+              </div>
+              <a class="dl" href="https://zyra-ai.pt/#demo">Marcar demo</a>
+            </div>
+            <div class="plan top rv">
+              <div class="pi">
+                <div class="row">
+                  <h3>Clínica</h3>
+                  <span class="badge">MAIS ESCOLHIDO</span>
+                </div>
+                <div class="num">249<small> €/mês</small></div>
+                <ul>
+                  <li>250 chamadas incluídas</li>
+                  <li>Depois, 1,00 € por chamada</li>
+                  <li>3 a 10 profissionais</li>
+                  <li>Integração Cliniko e Cal.com</li>
+                  <li>Sem custo de arranque</li>
+                </ul>
+              </div>
+              <a class="dl" href="https://zyra-ai.pt/#demo">Marcar demo</a>
+            </div>
+            <div class="plan rv">
+              <div class="pi">
+                <div class="row">
+                  <h3>Grupo</h3>
+                  <span class="lang">Várias moradas</span>
+                </div>
+                <div class="num">449<small> €/mês</small></div>
+                <ul>
+                  <li>500 chamadas incluídas</li>
+                  <li>Depois, 0,85 € por chamada</li>
+                  <li>Várias moradas numa só conta</li>
+                  <li>299 € de arranque, grátis no anual</li>
+                </ul>
+              </div>
+              <a class="dl" href="https://zyra-ai.pt/#demo">Marcar demo</a>
+            </div>
+          </div>
+          <p class="pnote">Sem fidelização. Cancela quando quiser.</p>
+        </div>
+      </section>
+
+      <section class="sec" id="perguntas">
+        <div class="wrap">
+          <div class="ph rv" style="margin-bottom: 0">
+            <h2>Perguntas frequentes</h2>
+          </div>
+          <div class="faq">
+            <div class="q rv" data-open="false">
+              <button aria-expanded="false">
+                Fala mesmo português de Portugal?<span
+                  class="pl"
+                  aria-hidden="true"
+                ></span>
+              </button>
+              <div class="a">
+                <div>
+                  <p>Sim, e muda para inglês se a pessoa falar inglês.</p>
+                </div>
+              </div>
+            </div>
+            <div class="q rv" data-open="false">
+              <button aria-expanded="false">
+                Tenho de mudar de número?<span
+                  class="pl"
+                  aria-hidden="true"
+                ></span>
+              </button>
+              <div class="a">
+                <div><p>Não, configuramos o reencaminhamento.</p></div>
+              </div>
+            </div>
+            <div class="q rv" data-open="false">
+              <button aria-expanded="false">
+                E se a Zyra não souber responder?<span
+                  class="pl"
+                  aria-hidden="true"
+                ></span>
+              </button>
+              <div class="a">
+                <div><p>Passa à equipa ou deixa recado escrito.</p></div>
+              </div>
+            </div>
+            <div class="q rv" data-open="false">
+              <button aria-expanded="false">
+                Há fidelização?<span class="pl" aria-hidden="true"></span>
+              </button>
+              <div class="a">
+                <div><p>Não, cancela quando quiser.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" style="padding-top: 0">
+        <div class="wrap">
+          <div class="cta rv">
+            <img
+              src="/versoes/v059/img/cta-rececao.png"
+              width="1920"
+              height="900"
+              alt=""
+              loading="lazy"
+            />
+            <div class="cta-c">
+              <span class="badge">DEMO DE 20 MINUTOS</span>
+              <h2 style="margin-top: 18px">
+                Veja a Zyra a atender a sua clínica.
+              </h2>
+              <p>Mostramos com o seu caso, ao vivo, numa chamada curta.</p>
+              <a href="https://zyra-ai.pt/#demo" class="btn btn-w"
+                >Marcar demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="ft">
+          <div>
+            <a href="#topo" class="logo"
+              ><img
+                src="/img/zyra-mark-128.webp"
+                width="30"
+                height="30"
+                alt=""
+              />Zyra</a
+            >
+            <p class="big">Criamos a receção que atende, marca e confirma.</p>
+          </div>
+          <div>
+            <h2 class="fh">Produto</h2>
+            <ul>
+              <li><a href="#agente">O agente</a></li>
+              <li><a href="#precos">Preços</a></li>
+              <li><a href="https://zyra-ai-crm.pt/auth">Entrar</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="fh">Empresa</h2>
+            <ul>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#perguntas">Perguntas</a></li>
+              <li><a href="https://zyra-ai.pt/#demo">Marcar demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="fh">Contacto</h2>
+            <ul>
+              <li>
+                <a href="mailto:contact@zyra-ai.pt">contact@zyra-ai.pt</a>
+              </li>
+              <li><a href="tel:+351919657717">+351 919 657 717</a></li>
+              <li>Leiria, Portugal</li>
+            </ul>
+          </div>
+        </div>
+        <div class="fb">
+          <span>Zyra AI, Leiria, Portugal.</span
+          ><span>contact@zyra-ai.pt · +351 919 657 717</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        // imagens em falta: o fundo do contentor fica
+        document.querySelectorAll("img").forEach(function (i) {
+          i.addEventListener("error", function () {
+            i.style.visibility = "hidden";
+          });
+        });
+        // menu
+        var b = document.querySelector(".burger"),
+          m = document.getElementById("mnav");
+        b.addEventListener("click", function () {
+          var o = m.classList.toggle("open");
+          b.setAttribute("aria-expanded", o);
+        });
+        m.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", function () {
+            m.classList.remove("open");
+            b.setAttribute("aria-expanded", "false");
+          });
+        });
+        // reveal com atraso em cascata
+        var io = new IntersectionObserver(
+          function (es) {
+            es.forEach(function (e) {
+              if (e.isIntersecting) {
+                e.target.classList.add("on");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+        );
+        function watch(root) {
+          var k = 0;
+          root.querySelectorAll(".rv:not(.on)").forEach(function (el) {
+            if (el.closest(".grid")) {
+              el.style.transitionDelay = (k++ % 4) * 80 + "ms";
+            }
+            io.observe(el);
+          });
+        }
+        watch(document);
+        // painel inclinado que se endireita
+        var t = document.getElementById("tilt");
+        function tilt() {
+          if (rm) return;
+          var r = t.getBoundingClientRect(),
+            vh = innerHeight;
+          var p = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.85)));
+          t.style.setProperty("--rx", (32 * (1 - p)).toFixed(2) + "deg");
+          t.style.setProperty("--sc", (0.9 + 0.1 * p).toFixed(3));
+        }
+        addEventListener("scroll", tilt, { passive: true });
+        addEventListener("resize", tilt);
+        tilt();
+        // contadores
+        var cio = new IntersectionObserver(
+          function (es) {
+            es.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              cio.unobserve(e.target);
+              var el = e.target,
+                n = +el.dataset.count;
+              if (rm) {
+                el.textContent = n;
+                return;
+              }
+              var s = performance.now();
+              (function f(now) {
+                var p = Math.min(1, (now - s) / 1400);
+                el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3)));
+                if (p < 1) requestAnimationFrame(f);
+              })(s);
+            });
+          },
+          { threshold: 0.6 },
+        );
+        document.querySelectorAll("[data-count]").forEach(function (el) {
+          el.textContent = "0";
+          cio.observe(el);
+        });
+        // filtros e ver mais
+        var cards = [].slice.call(document.querySelectorAll(".card")),
+          more = document.getElementById("more"),
+          shown = false,
+          f = "all";
+        function apply() {
+          cards.forEach(function (c) {
+            var ok =
+              (f === "all" || c.dataset.c === f) &&
+              (shown || f !== "all" || !c.classList.contains("extra"));
+            c.classList.toggle("hidden", !ok);
+            if (ok) {
+              c.classList.remove("on");
+              requestAnimationFrame(function () {
+                requestAnimationFrame(function () {
+                  c.classList.add("on");
+                });
+              });
+            }
+          });
+          more.parentNode.style.display = f === "all" && !shown ? "" : "none";
+        }
+        document.querySelectorAll(".chip").forEach(function (ch) {
+          ch.addEventListener("click", function () {
+            document.querySelectorAll(".chip").forEach(function (x) {
+              x.setAttribute("aria-pressed", "false");
+            });
+            ch.setAttribute("aria-pressed", "true");
+            f = ch.dataset.f;
+            apply();
+          });
+        });
+        more.addEventListener("click", function () {
+          shown = true;
+          apply();
+        });
+        // conversa
+        var bubs = document.querySelectorAll(".bub");
+        var chio = new IntersectionObserver(
+          function (es) {
+            if (!es[0].isIntersecting) return;
+            chio.disconnect();
+            bubs.forEach(function (x, i) {
+              setTimeout(
+                function () {
+                  x.classList.add("in");
+                },
+                rm ? 0 : 300 + i * 650,
+              );
+            });
+          },
+          { threshold: 0.4 },
+        );
+        chio.observe(document.getElementById("chat"));
+        // faq
+        document.querySelectorAll(".q button").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var q = btn.parentNode,
+              o = q.dataset.open === "true";
+            q.dataset.open = !o;
+            btn.setAttribute("aria-expanded", !o);
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

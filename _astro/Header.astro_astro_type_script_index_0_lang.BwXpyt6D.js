@@ -1,0 +1,1 @@
+const l=document.querySelector("[data-znav]");if(l){let t=!1;const o=()=>{const e=scrollY>36;e!==t&&l.classList.toggle("pill",t=e)};addEventListener("scroll",o,{passive:!0}),o(),l.querySelectorAll(".znav-sheet a").forEach(e=>e.addEventListener("click",()=>l.querySelector("details")?.removeAttribute("open")))}

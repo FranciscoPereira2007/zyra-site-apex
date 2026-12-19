@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hero-faixas.png",
+    "ratio": "16:9",
+    "ref": "https://www.raycast.com/ (render 3D do hero: lâminas diagonais vermelhas de vidro sobre preto)",
+    "prompt": "Render 3D abstrato sobre fundo preto puro (#07080a), no estilo exato do hero do original: um conjunto de sete a nove lâminas longas, finas e paralelas, dispostas lado a lado na diagonal (inclinadas cerca de 45 graus, de baixo à esquerda para cima à direita), como persianas de vidro ou acrílico vermelho, ocupando a metade direita da imagem e a sair do enquadramento pelo canto superior direito. Cada lâmina tem a face larga vermelho intenso a vermelho coral (#ff2a2a a #ff6363), com uma risca de luz branca rosada muito fina ao longo da aresta, e as pontas desfazem-se em grão escuro, como fumo ou ruído granulado preto e bordeaux (#3a0d12). Gradiente de cor ao longo do conjunto: rosa magenta (#ff2d6f) em cima, vermelho vivo no meio, vermelho alaranjado em baixo. Brilho difuso vermelho suave à volta, sem reflexos de ambiente. Pequena diferença Zyra: as pontas das lâminas formam uma linha ondulada subtil, como a forma de uma onda de voz, e uma das lâminas do centro tem um reflexo menta muito ténue (#7ef0c8). Metade esquerda em preto limpo para texto. Estilo render de produto de software premium, grão fino. Sem texto, sem logótipos, sem pessoas."
+  },
+  {
+    "file": "teclado.png",
+    "ratio": "21:9",
+    "ref": "https://www.raycast.com/ (gráfico do teclado na secção It's not about saving time)",
+    "prompt": "Render 3D de um teclado de computador completo, preto, visto de frente e ligeiramente de cima, em perspetiva que se afasta para o fundo, sobre fundo preto (#07080a). Teclas quadradas de plástico grafite com gradiente vertical suave (#161616 em cima a #0d0d0d em baixo), arestas arredondadas, uma linha de luz fria muito fina no topo de cada tecla e sombra preta por baixo. Filas completas: esc e F1 a F12 em cima, fila dos números, QWERTY, fila do meio, shift, e em baixo fn, control, option, command e barra de espaço larga. Uma única tecla, a letra Z, é vermelho coral brilhante (#ff6363) iluminada por dentro, a lançar um halo vermelho nas teclas vizinhas. As filas da frente nítidas, as do fundo a desvanecer para preto. Atmosfera escura, minimalista e tecnológica. Sem texto nas teclas além da forma, sem logótipos."
+  },
+  {
+    "file": "vidro-azul.png",
+    "ratio": "5:4",
+    "ref": "https://www.raycast.com/_next/static/immutable/media/snippets-blue-glass.12b4c3jsxgqqw.png",
+    "prompt": "Render 3D abstrato quase igual ao original: oito a dez lâminas largas e paralelas de vidro azul, inclinadas na diagonal de baixo à esquerda para cima à direita, lado a lado como uma persiana aberta, a atravessar toda a imagem. Cada lâmina é ciano luminoso (#3ef3ff) no centro e azul elétrico profundo (#052dff) nas laterais, com as pontas superiores desfeitas em grão azul marinho muito escuro (#06112e), como pó ou ruído granulado, e um ligeiro toque verde petróleo nas pontas da esquerda. Brilho interior suave, sem reflexos de ambiente, superfície lisa e acetinada. Fundo preto puro (#07080a). Pequena diferença Zyra: as lâminas do meio têm um brilho menta muito subtil (#7ef0c8) numa das arestas. Composição larga, com espaço ao centro para pousar por cima um telemóvel com uma conversa de WhatsApp. Sem texto, sem logótipos."
+  },
+  {
+    "file": "comunidade-fundo.png",
+    "ratio": "5:4",
+    "ref": "https://www.raycast.com/_next/static/immutable/media/community-background.20de4iisgwlf-.png",
+    "prompt": "Render 3D abstrato quase igual ao original: uma fila de dez a doze lâminas vermelhas brilhantes, inclinadas na diagonal de baixo à esquerda para cima à direita, mas desta vez curvas e onduladas como fitas ou pétalas, com bordas arredondadas e superfície lacada muito brilhante (vermelho #ff1f1f a coral #ff6363, com reflexos especulares brancos nas curvas). As lâminas do centro são grandes, nítidas e saturadas; as das pontas ficam mais pequenas, finas e desfocadas, com as bordas a passar para verde petróleo escuro (#0f5a5a) e a desfazer-se em grão. Fundo preto puro (#07080a). Pequena diferença Zyra: a sequência das alturas das lâminas desenha o perfil de uma onda de voz, mais alta no centro. Muito espaço preto à volta para texto. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cubo.png",
+    "ratio": "1:1",
+    "ref": "https://www.raycast.com/_next/static/immutable/media/isolatedCube.06utybfu6soit.png",
+    "prompt": "Render 3D quase igual ao original: uma forma quadrada rodada cerca de 45 graus (como um losango ou um cubo visto de frente na diagonal), centrada sobre fundo preto puro (#07080a), formada por oito lâminas paralelas na diagonal (de baixo à esquerda para cima à direita) encostadas umas às outras, como um cubo fatiado ou uma tecla feita de persianas. Gradiente de cor: rosa magenta (#ff2d6f) no canto superior esquerdo, vermelho vivo (#ff2020) ao centro, vermelho alaranjado em baixo. Cada lâmina tem uma risca de luz rosa clara fina na aresta e sombras bordeaux quase pretas nas juntas; as pontas das lâminas desfazem-se em grão preto granulado nas bordas do quadrado, e duas ou três lâminas finas soltas flutuam nos cantos superior esquerdo e inferior direito. Pequena diferença Zyra: no centro, por entre as lâminas, passa uma luz menta muito ténue (#7ef0c8). Estilo render de produto premium, alto contraste. Sem texto, sem letras, sem logótipos."
+  }
+]

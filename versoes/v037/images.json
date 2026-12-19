@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero.png",
+    "ratio": "3:2",
+    "ref": "https://siha.com.au/cdn/shop/files/SIHA_Skincare_Natural.jpg",
+    "prompt": "Fotografia editorial realista, horizontal 3:2, tons quentes e suaves de película analógica, grão fino. Interior de uma clínica em Portugal com paredes de azulejo retangular branco creme em métrica vertical, juntas finas, e um friso de madeira castanho avermelhado a meia altura na parede da esquerda; no canto superior esquerdo um espelho redondo de madeira cortado pelo enquadramento. Uma toalha de linho creme com textura canelada pendurada num gancho entre as duas paredes. Duas mulheres de perfil a três quartos, viradas para a esquerda do quadro, como se estivessem diante de um espelho: ao centro, uma mulher de cerca de 30 anos, pele clara, cabelo castanho escuro liso pelos ombros, top de alças de cetim branco, encosta um telemóvel ao ouvido com a mão direita junto à face, a outra mão segura um tablet pequeno à cintura, expressão calma; em primeiro plano à direita, desfocada ligeiramente, uma mulher de cerca de 28 anos, pele morena, cabelo preto encaracolado volumoso, top de alças branco, mãos juntas junto ao queixo a segurar um telemóvel cujo ecrã emite um brilho menta muito subtil. Luz natural lateral suave vinda da esquerda, sombras macias, paleta creme, branco quente, terracota e castanho. Sem texto, sem logótipos."
+  },
+  {
+    "file": "rotina.png",
+    "ratio": "3:4",
+    "ref": "https://siha.com.au/cdn/shop/files/Find_your_Routine_-_Skin_Quiz.jpg",
+    "prompt": "Fotografia vertical 3:4, exterior ao fim da tarde com sol baixo e dourado a entrar pela direita, sombras longas e contraste quente. Vista de cima e ligeiramente de lado de uma pessoa sentada no chão de terra com folhas secas, pedras pequenas e ervas escuras desfocadas no fundo. Veste uma camisola canelada creme de manga comprida e calções de ganga. Com a mão esquerda aberta, palma para cima, segura um telemóvel pequeno de ecrã aceso que mostra uma bolha de conversa verde menta (sem texto legível); com a mão direita, por cima, aponta com o indicador para o ecrã como quem confirma uma marcação. Na palma, junto ao telemóvel, um pequeno cartão de consulta creme. A luz desenha um reflexo dourado na pele e no vidro do ecrã. Paleta: castanho terra, verde azeitona escuro, creme, dourado e um toque menta. Profundidade de campo curta, grão fino de película. Sem texto, sem logótipos."
+  },
+  {
+    "file": "plano-consultorio.png",
+    "ratio": "3:4",
+    "ref": "https://siha.com.au/cdn/shop/files/Activist-Manuka-Honey-SIHA.jpg",
+    "prompt": "Retrato vertical 3:4, estilo fotografia de filme quente e ligeiramente desbotado, luz interior suave de janela. Uma fisioterapeuta portuguesa de cerca de 30 anos, cabelo castanho escuro muito comprido e ondulado, t-shirt preta de malha justa, sentada num sofá de tecido bouclé castanho claro. Corpo virado para a frente, cabeça virada para a direita do quadro, olhar sereno ao longe, lábios num meio sorriso. Com a mão direita segura um telemóvel branco junto ao ombro esquerdo, ecrã virado para a câmara com um brilho menta suave, na mesma pose de quem mostra um produto. Fundo de parede lisa cinzento quente e bege, sem objetos. Paleta: bege, cinza quente, preto, pele dourada, ponto menta. Grão fino, aspeto analógico. Sem texto, sem logótipos."
+  },
+  {
+    "file": "plano-clinica.png",
+    "ratio": "3:4",
+    "ref": "https://siha.com.au/cdn/shop/files/Activist-Manuka-Honey-SIHA.jpg",
+    "prompt": "Retrato vertical 3:4, mesma linguagem de fotografia de filme quente e suave. Uma rececionista de clínica de cerca de 35 anos, cabelo castanho claro apanhado num coque baixo, camisa de linho creme, de pé atrás de um balcão de receção em madeira clara com azulejo branco no fundo. Corpo de frente, cabeça virada a três quartos para a esquerda, olhar tranquilo. Segura um auricular sem fios numa mão junto à face e, na outra mão encostada ao peito, um telemóvel com ecrã a brilhar em verde menta. Sobre o balcão uma jarra de cerâmica terracota com ramos secos. Luz natural lateral, sombras macias, paleta creme, terracota, madeira clara e um toque menta. Grão fino. Sem texto, sem logótipos."
+  },
+  {
+    "file": "plano-grupo.png",
+    "ratio": "3:4",
+    "ref": "https://siha.com.au/cdn/shop/files/Activist-Manuka-Honey-SIHA.jpg",
+    "prompt": "Retrato vertical 3:4, fotografia de filme quente e ligeiramente desbotada. Uma diretora clínica de cerca de 45 anos, cabelo preto curto, blazer castanho chocolate sobre camisola preta, de pé num corredor comprido de uma clínica com várias portas de madeira e paredes de azulejo creme, perspetiva a fugir para o fundo desfocado. Cabeça virada para a direita, olhar seguro. Com a mão direita segura um tablet encostado ao ombro, ecrã virado para a câmara com uma agenda em tons menta (sem texto legível). Luz quente vinda de janelas laterais, chão de ladrilho terracota. Paleta: castanho, terracota, creme, preto e um ponto menta. Grão fino, aspeto analógico. Sem texto, sem logótipos."
+  },
+  {
+    "file": "banner.png",
+    "ratio": "21:10",
+    "ref": "https://siha.com.au/cdn/shop/files/cta-banner-desktop.jpg",
+    "prompt": "Imagem horizontal panorâmica 21:10 em duotone monocromático terracota (fundo salmão rosado claro #d98f74 e sombras vermelho tijolo #a33314), estilo fotograma botânico ou cianotipia em tons quentes. Do lado esquerdo, a subir na diagonal do canto inferior esquerdo até ao topo ao centro, um ramo de folhas recortadas tipo salsa ou artemísia, ligeiramente desfocado, com detalhe de nervuras. Do lado direito, duas formas orgânicas lisas e arredondadas tipo seixos ou gotas, sólidas, cor vermelho tijolo profundo, uma grande a meio à direita e outra cortada pelo limite inferior direito; entre elas, muito subtil, uma linha fina e ondulada como uma onda de voz em tom mais claro. Grande área livre ao centro e à esquerda para texto. Grão de papel fino, luz difusa, sem sombras duras. Sem texto, sem logótipos."
+  }
+]

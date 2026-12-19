@@ -1,0 +1,1 @@
+try{const e=document.getElementById("ck");e&&!localStorage.zck&&(setTimeout(()=>{e.hidden=!1,requestAnimationFrame(()=>e.classList.add("on"))},1200),document.getElementById("ck-ok").onclick=()=>{localStorage.zck=1,e.classList.remove("on"),setTimeout(()=>e.hidden=!0,300)})}catch{}

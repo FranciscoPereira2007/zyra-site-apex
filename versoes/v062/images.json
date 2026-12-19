@@ -1,0 +1,38 @@
+[
+  {
+    "file": "dispositivo.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d06243/65523fd6f2706dec834c4bb1_Delaware%20Spline%20Hero%401-1728x996%202.webp",
+    "prompt": "Render 3D de produto, vista frontal ligeiramente de cima, de um dispositivo de secretária quadrado de cantos muito arredondados (como um terminal de pagamento minimalista), em plástico mate grafite escuro com acabamento acetinado suave. A face superior tem um painel interior rebaixado, também quadrado de cantos arredondados, com um friso fino em relevo à volta. No centro do painel, gravado em relevo muito subtil (baixo-relevo tom sobre tom), um ícone de onda de voz feito de 4 arcos concêntricos ao lado de uma pequena bolha de conversa, exatamente no lugar onde estaria o símbolo contactless. No canto inferior esquerdo, um pequeno ecrã retangular preto brilhante embutido com uma linha de barras verticais de onda de voz a brilhar em verde menta (#6ee7c5), sem números nem letras. Luz de estúdio suave e difusa vinda de cima à esquerda, sombras muito leves, reflexos suaves nas arestas arredondadas, fundo cinzento carvão muito escuro (#121514) liso com um leve halo menta atrás do objeto. Fotorrealista, estilo Spline ou Keyshot, objeto centrado a ocupar 80% do quadro. Sem texto, sem logótipos."
+  },
+  {
+    "file": "cartao-metal.png",
+    "ratio": "16:10",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d06243/65523fddc99dda8c54946b18_Metal%20Credit%20Card%401-1728x996%201.png",
+    "prompt": "Render 3D fotorrealista de um cartão metálico retangular de cantos arredondados, proporção de cartão bancário, visto de frente e totalmente plano a ocupar quase todo o quadro, em aço escovado prateado com um reflexo diagonal largo e escuro a atravessar o centro (gradiente de prata clara para cinzento escuro e de volta a prata), exatamente como um cartão de crédito de metal premium. No lado esquerdo, a meio da altura, em vez do chip, uma pequena placa quadrada de vidro escuro com reflexos iridescentes em tons de menta e azul petróleo, com finas linhas de onda de voz gravadas. Bordas com um leve bisel brilhante. Sem qualquer texto, nome, número ou logótipo. Fundo transparente ou cinzento muito escuro liso. Luz de estúdio suave."
+  },
+  {
+    "file": "detalhe-ecra.png",
+    "ratio": "4:3",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d06243/65cce989c806989501442b9a_product-black.webp",
+    "prompt": "Macro fotografia de produto em fundo preto profundo: grande plano inclinado do canto de um dispositivo grafite mate, a mostrar só o pequeno ecrã retangular preto brilhante embutido, de cantos arredondados, que ocupa o centro do quadro. No ecrã, uma onda de voz feita de barras verticais finas de alturas diferentes a brilhar em verde menta (#6ee7c5) com um leve brilho difuso, sem números nem letras. Uma faixa de reflexo branco suave atravessa o vidro do ecrã na diagonal, do lado direito. Profundidade de campo curta, a aresta do dispositivo desfocada no primeiro plano, iluminação dramática de estúdio com recorte lateral. Paleta: preto, grafite, menta. Sem texto, sem logótipos."
+  },
+  {
+    "file": "mao-telemovel.png",
+    "ratio": "3:4",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d06243/6548b71f1af93c76ccbb87bc_image%202.webp",
+    "prompt": "Silhueta escura quase preta de uma mão a segurar um smartphone moderno na vertical, vista de lado e ligeiramente de baixo, a mão entra pelo canto inferior direito do quadro, dedos fechados à volta do telemóvel, polegar levantado. Contraluz suave, a mão sem detalhe de pele, só a forma recortada contra o fundo. O telemóvel ocupa o terço esquerdo superior com o ecrã apagado em cinzento muito escuro com um leve reflexo. Fundo cinzento carvão liso (#1d2120) com um halo de luz menta muito suave atrás do telemóvel. Fotografia de estúdio minimalista, muito espaço vazio à esquerda e em cima. Sem texto, sem logótipos, ecrã sem interface legível."
+  },
+  {
+    "file": "clinica-atendimento.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d06243/6548c4918247852ce5c75a3d_Rectangle%2054.webp",
+    "prompt": "Fotografia editorial dentro de uma clínica de quiropraxia moderna em Lisboa, enquadramento exatamente igual a uma foto de barbearia com cliente sentado à esquerda e profissional de pé à direita: à esquerda, um paciente homem de cerca de 30 anos, barba curta, sentado de lado numa marquesa, a sorrir e a olhar para a frente; à direita, de pé e ligeiramente inclinado sobre ele, um quiroprático de t-shirt verde azeitona escura e avental ou bata azul-marinho, braços tatuados, mãos a ajustar o ombro do paciente. Fundo com profundidade de campo curta: paredes de tijolo e madeira escura, prateleiras desfocadas, candeeiros pendentes com bokeh quente. Luz natural quente misturada com luz de candeeiros, tons escuros e ricos, ligeiro toque menta num objeto do fundo. Câmara à altura do peito, 35 mm. Sem texto, sem logótipos."
+  },
+  {
+    "file": "render-precos.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/654221e257c92df6e9d062b2/6548eece5fd2c1405d1d4628_Mask%20group.jpg",
+    "prompt": "Render 3D de produto em fundo cinzento carvão escuro liso (#121514): no canto superior esquerdo, o dispositivo quadrado de cantos arredondados em grafite mate com onda de voz em relevo e pequeno ecrã menta, ligeiramente rodado e a flutuar com sombra suave; à frente e à direita, uma silhueta escura de mão a segurar um smartphone na vertical cujo ecrã mostra uma interface escura com bolhas de conversa menta e cinzentas e uma pequena agenda em cima, sem texto legível. Composição igual a uma foto de produto com terminal ao fundo e telemóvel na mão à frente. Luz de estúdio suave de cima, brilho menta difuso atrás dos objetos, metade inferior do quadro mais vazia e escura para caber um número grande por cima. Fotorrealista, estilo Spline. Sem texto, sem logótipos."
+  }
+]

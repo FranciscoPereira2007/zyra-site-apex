@@ -1,0 +1,32 @@
+[
+  {
+    "file": "obj-icosaedro.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/665047fb760364e4dc40cf0b/6650483fb7f70d5740ec0257_Camera%201.png",
+    "prompt": "Render 3D de estúdio de um icosaedro sólido isolado sobre fundo preto puro (#000000), exatamente como um objeto flutuante de site premium: poliedro de 20 faces triangulares lisas, material plástico mate acetinado, cor verde petróleo muito escuro quase preto (#0d2b26) nas faces em sombra e menta suave (#7ff5d0) nas faces viradas para a luz, uma face inteira quase branca menta pálida a refletir a luz principal, arestas finas ligeiramente arredondadas com um fio de luz, um brilho especular branco suave no canto superior direito. Luz principal de cima à esquerda, luz de recorte fraca à direita, ruído de grão subtil nas sombras. Objeto inclinado cerca de 15 graus, centrado, a ocupar 80% da imagem, sem sombra no chão, sem chão, fundo totalmente preto para recortar. Sem texto, sem logótipos."
+  },
+  {
+    "file": "obj-tubo.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/665047fb760364e4dc40cf0b/6650483c3004c82573136c5e_Cones%202.png",
+    "prompt": "Render 3D de estúdio de um tubo cilíndrico oco e curto, como um anel grosso ou um pedaço de cano com bordas muito arredondadas, isolado sobre fundo preto puro, visto em perspetiva a três quartos, inclinado cerca de 30 graus para a esquerda, a abertura virada para o observador mostrando o interior. Material plástico lacado muito brilhante, cor verde menta profundo (#1f8f72) a passar para menta claro (#8cf7d6) nas zonas iluminadas, reflexos especulares brancos fortes e longos em faixa vertical no exterior e no interior do tubo, interior mais escuro com reflexo branco curvo. Luz de estúdio suave, contraste alto, sem chão, sem sombra projetada, objeto centrado a ocupar 80% da imagem. Sem texto, sem logótipos."
+  },
+  {
+    "file": "obj-cone.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/665047fb760364e4dc40cf0b/6650483cb0a2be1e8340b765_Cones%201.png",
+    "prompt": "Render 3D de estúdio de um cone sólido de base redonda, isolado sobre fundo preto puro, a flutuar inclinado cerca de 40 graus com a ponta para cima e para a direita, a base circular ligeiramente visível. Material plástico lacado brilhante, cor verde menta escuro (#16614f) nas sombras e menta luminoso (#7ff5d0) na face iluminada, um reflexo especular branco longo ao longo da geratriz do cone, borda da base com fio de luz. Luz principal de cima à esquerda, fundo totalmente preto, sem chão, sem sombra, objeto centrado a ocupar 75% da imagem, estilo idêntico ao de objetos 3D flutuantes de uma landing page de fintech escura. Sem texto, sem logótipos."
+  },
+  {
+    "file": "emblema-zyra.png",
+    "ratio": "1:1",
+    "ref": "https://cdn.prod.website-files.com/665047fb760364e4dc40cf0b/665057402e9289bc526a53f7_Cta%20Image.svg",
+    "prompt": "Emblema 3D metálico em forma de escudo facetado (topo plano largo, laterais em ângulo, base em bico, como o emblema de uma moeda digital), feito de metal prateado escovado com faces chanfradas, centrado sobre um disco circular verde menta liso (#5cf2c2) que preenche quase toda a imagem. No centro do escudo, em relevo, um desenho abstrato de uma onda de voz com cinco barras verticais de alturas diferentes, também em prata polida. Luz suave de frente, reflexos brancos nas arestas, sombra muito leve do escudo sobre o disco menta, um halo luminoso menta à volta do disco a dissolver-se em fundo preto nos cantos. Composição frontal e simétrica, o escudo ocupa 50% da largura. Sem texto, sem letras, sem logótipos."
+  },
+  {
+    "file": "precos-render.png",
+    "ratio": "16:9",
+    "ref": "https://az-san-antonio.webflow.io/home (fundo da secção de preços)",
+    "prompt": "Fundo abstrato 3D escuro para secção de preços: fundo preto profundo (#050607), à direita e em baixo um conjunto de formas 3D flutuantes em plástico lacado menta (#5cf2c2 a #0f3d33): um tubo oco grande cortado pela margem direita, um icosaedro mate pequeno, um cone inclinado e uma esfera pequena, todos com reflexos especulares brancos, ligeiramente desfocados em profundidade de campo. Do lado esquerdo e no centro, muito espaço negro vazio para texto e cartões de preço legíveis por cima. Uma névoa de luz menta muito ténue a vir do canto inferior direito. Estilo render de estúdio, cinematográfico, alto contraste. Sem texto, sem logótipos."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "heroi.png",
+    "ratio": "1:1",
+    "ref": "https://hellotime.io/illustrations/superhero.png",
+    "prompt": "Ilustração 3D simpática e lúdica, ao estilo de render de estúdio suave com materiais tipo plástico mate e argila lisa: um telefone fixo clássico de auscultador, em verde menta (#14b88f) com detalhes em branco e cinzento claro, a voar na diagonal da esquerda em baixo para a direita em cima, em pleno voo, com três riscos de movimento curvos e brancos. O fio em espiral do auscultador ondula atrás como uma fita. Objeto centrado, a ocupar cerca de 70% do quadro, ligeiramente inclinado, com sombra muito suave por baixo. Fundo branco puro e liso (#ffffff), sem cenário, luz difusa de cima e da esquerda, reflexos subtis, cores limpas e saturadas como numa ilustração de produto SaaS moderno. Sem texto, sem logótipos, sem personagens, sem caras."
+  },
+  {
+    "file": "card-voz.png",
+    "ratio": "4:3",
+    "ref": "https://hellotime.io/features/fast.png",
+    "prompt": "Composição de interface em close-up, estilo screenshot de produto SaaS muito limpo, vista frontal a encher o quadro e cortada nas margens: um cartão branco com cantos arredondados e borda cinzenta fina (#c8cad0) sobre fundo cinzento muito claro (#f3f3f5), a mostrar uma chamada em curso, com um botão redondo laranja (#e38800) com ícone de telefone, uma onda de voz em barras verticais finas em laranja e cinzento, e por baixo três linhas de transcrição em blocos cinzentos arredondados sem letras legíveis. Um pequeno cursor de rato preto a clicar no botão, com um halo laranja suave. Sombras muito suaves, luz neutra, tipografia ausente ou totalmente desfocada, sensação de rapidez e simplicidade. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "card-whatsapp.png",
+    "ratio": "4:3",
+    "ref": "https://hellotime.io/features/design.png",
+    "prompt": "Close-up de interface de design muito limpo e elegante, estilo screenshot de produto SaaS, vista frontal cortada nas margens, fundo cinzento azulado muito claro (#eef0f4): três bolhas de conversa empilhadas, a de cima branca com borda fina cinzenta encostada à esquerda, a do meio escura (#25272d) encostada à direita, e por baixo uma fila de três pequenos chips arredondados azuis (#0560fd) que representam horários livres, um deles selecionado com um halo azul suave. Uma pequena marca de verificação verde num círculo ao lado da última bolha. Texto substituído por linhas cinzentas arredondadas, sem letras legíveis. Sombras suaves, espaço generoso, sensação de clareza. Sem logótipos, sem marcas do WhatsApp."
+  },
+  {
+    "file": "card-crm.png",
+    "ratio": "4:3",
+    "ref": "https://hellotime.io/features/keyboard.png",
+    "prompt": "Render 3D em close-up de três teclas de teclado grandes e arredondadas, estilo keycaps modernos em plástico mate cinzento muito claro (#f3f3f5) com bordas suaves, dispostas em fila ligeiramente em perspetiva vista de cima a 30 graus, a encher o quadro e cortadas nas margens. Em cada tecla, um ícone simples gravado em cinzento escuro (#363940): um calendário, uma ficha de paciente com uma cruz médica, e um sino de lembrete. A tecla do meio está premida e tem um contorno verde menta (#059669) luminoso e suave. Fundo menta muito claro (#e8f6f0), luz de estúdio difusa de cima, sombras macias por baixo das teclas. Sem letras, sem texto, sem logótipos."
+  },
+  {
+    "file": "guia.png",
+    "ratio": "4:3",
+    "ref": "https://hellotime.io/the-agile-studio-playbook.png",
+    "prompt": "Fotografia de produto em estúdio, enquadramento horizontal com o objeto assente na base do quadro e cortado em baixo: um caderno de capa dura em verde menta mate (#14b88f), ligeiramente rodado, pousado sobre uma superfície clara, e em cima dele um iPhone moderno de ecrã escuro a mostrar uma conversa de mensagens com bolhas cinzentas e escuras sem texto legível. Ao lado, uma caneta preta. Fundo em gradiente menta muito claro (#e7f6ef para #b8dccd), luz suave e difusa da esquerda, sombras longas e delicadas, sensação calma e organizada de receção de clínica em Portugal. Sem texto legível, sem logótipos, sem pessoas."
+  }
+]

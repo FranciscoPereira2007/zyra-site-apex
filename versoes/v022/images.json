@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-voz.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/hero-v2-blur/hero-img-cross-border.webp",
+    "prompt": "Imagem quadrada. Fundo de céu azul vivo (#1f8fd6 a #5fb8f0) totalmente desfocado com arrastamento de movimento na diagonal, nuvens brancas esticadas em faixas suaves como fotografadas de um avião em movimento, mais claras no canto inferior direito. Ao centro, ligeiramente acima do meio, um único cartão de vidro fosco translúcido de cantos muito arredondados (raio grande, tipo squircle), com borda fina branca a 40 por cento e reflexo subtil no topo, ocupando cerca de 60 por cento da largura. Dentro do cartão, dois blocos empilhados separados por uma linha fina e um pequeno círculo de vidro com uma seta para baixo: em cima um avatar redondo com contorno branco de uma rececionista portuguesa sorridente de cabelo castanho apanhado, com um pequeno distintivo verde menta (#3fe0b4) com um ícone de auscultador; em baixo um avatar redondo de uma paciente de meia idade com um distintivo menta com ícone de calendário. À direita de cada avatar, barras horizontais arredondadas brancas semitransparentes em vez de texto. Por baixo, dentro do cartão, um botão largo de vidro azul mais escuro (#4a86c0 a 70 por cento) com uma pequena onda de voz branca ao centro. Luz natural de dia, difusa, sem sombras duras, estética de render de interface premium tipo fintech. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "hero-whatsapp.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/hero-v2-blur/hero-img-wallets-gga.webp",
+    "prompt": "Imagem quadrada. Fundo de céu azul ciano saturado (#0a9dd7 a #6ed4f3) desfocado com arrastamento de movimento diagonal, faixas brancas de nuvens esticadas. Ao centro, um iPhone moderno branco visto de frente, cortado pela base da imagem (só se vê dos dois terços de cima), com moldura espessa de vidro azul gelo translúcido à volta do ecrã e cantos muito arredondados. No ecrã, interface clara em tons de branco e cinza muito claro (#f8f8f7): barra de estado em cima com relógio, rede e bateria; um título curto representado por barra escura; um cartão horizontal com gradiente de azul para verde menta (#15b9eb para #3fe0b4) no topo, a sugerir o cabeçalho de uma conversa de WhatsApp; por baixo um grande cartão branco com bolhas de conversa alternadas, umas brancas à direita e outras verde menta claro à esquerda, com linhas cinzentas no lugar do texto; três botões arredondados em fila e dois pequenos cartões em baixo, um com uma mini barra de progresso e outro com um pequeno calendário. Iluminação de estúdio suave e limpa, estilo render de produto de app financeira premium. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "hero-agenda.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/hero-v2-blur/hero-img-cards.webp",
+    "prompt": "Imagem quadrada. Fundo de céu azul claro com grandes nuvens brancas fofas totalmente desfocadas e arrastadas pelo movimento, tons #5fb8f0, #cfeeff e branco. Ao centro, ligeiramente rodado no espaço em perspetiva suave, um cartão de vidro fosco translúcido grande de cantos muito arredondados com reflexos brancos nas arestas, como um cartão bancário premium mas mais alto. Dentro do cartão uma mini agenda semanal: cinco colunas finas de dias e blocos de marcação arredondados em verde menta (#3fe0b4), azul claro e branco, um deles destacado com um pequeno brilho menta e um visto de confirmação. Por trás, a espreitar ligeiramente, um segundo cartão de vidro com gradiente azul para menta. Luz difusa de dia, sombras muito suaves, estética de render 3D de interface fintech minimalista. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "crm-portatil.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/dev-blur/dev-img-docs.webp",
+    "prompt": "Imagem quadrada. Fundo fotográfico de paisagem desfocada com arrastamento horizontal forte: em cima montanhas escuras cinzento ardósia com neblina, em baixo um lago turquesa (#1fa3b3 a #7fd9de) com reflexos claros, tudo em faixas de movimento. A partir do canto inferior direito entra uma janela de aplicação web em modo claro, cortada pelas margens direita e inferior, com moldura cinzenta clara fina e cantos arredondados, ligeira sombra. Dentro: barra de topo com um pequeno logótipo abstrato em forma de Z prateado e uma caixa de pesquisa arredondada; uma fila de separadores com o primeiro sublinhado; barra lateral esquerda cinzenta muito clara (#f0f0ee) com ícones de linha finos e etiquetas em barras cinzentas; zona principal branca com um título grande em barras cinzento escuro, uma faixa horizontal em gradiente verde menta com pontos subtis e um cartão branco com um ícone de calendário menta e três linhas de ligação em menta. Luz natural, nitidez máxima na interface, contraste suave. Sem texto legível, sem logótipos reais."
+  },
+  {
+    "file": "reencaminhamento.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/dev-blur/dev-img-sandbox.webp",
+    "prompt": "Imagem quadrada. Fundo de água de mar turquesa e verde azulado (#0f6f7a a #7fd9de) vista de cima, desfocada com arrastamento de movimento diagonal, reflexos de luz em faixas brancas. Ao centro, um cartão de vidro fosco translúcido de cantos muito arredondados com borda branca fina, a flutuar com sombra suave. No cartão, dois ícones circulares de telefone ligados por uma linha curva fina com uma seta, à direita um interruptor tipo iOS ligado em verde menta (#3fe0b4) com brilho suave, e por baixo duas barras arredondadas brancas semitransparentes no lugar do texto. Estética limpa de render de interface premium, luz de dia difusa. Sem texto legível, sem logótipos."
+  },
+  {
+    "file": "noite-ceu.png",
+    "ratio": "1:1",
+    "ref": "https://www.lightspark.com/images/hero-v2-blur/hero-img-messaging-gga.webp",
+    "prompt": "Imagem quadrada para fundo. Céu de fim de tarde a passar para noite, azul profundo em cima (#0f5d8f) a clarear para azul ciano (#43aee6) e azul gelo (#a6e3f7) em baixo, com nuvens esticadas e desfocadas por arrastamento de movimento diagonal, como vistas da janela de um avião. No canto inferior direito, uma luz difusa verde menta (#3fe0b4) muito suave, como um brilho de ecrã de telemóvel refletido nas nuvens. Zona central limpa e calma para colocar por cima um cartão de conversa de vidro. Sem objetos, sem pessoas, sem texto, sem logótipos."
+  }
+]
