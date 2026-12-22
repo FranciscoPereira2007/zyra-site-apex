@@ -54,6 +54,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 
 ## Páginas relacionadas
 
+- [Caso real: 10 consultas por WhatsApp num mês](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica)
 - [Atendimento com IA para clínicas de estética](https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica)
 - [Marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas)
 - [Rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia)

@@ -126,6 +126,7 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [Reativar pacientes e lembrar retoques numa clínica de estética](https://zyra-ai.pt/guia/reativar-pacientes-clinica-estetica.md)
 - [Responder a mensagens do Instagram numa clínica com IA](https://zyra-ai.pt/guia/instagram-ia-clinicas.md)
 - [Urgências dentárias com dor: como a clínica atende cada chamada](https://zyra-ai.pt/guia/urgencias-dentarias-clinica.md)
+- [Caso real: 10 consultas marcadas por WhatsApp com IA num mês (dados medidos, dezembro de 2026)](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica.md)
 - [WhatsApp com IA para clínicas em Portugal: guia completo](https://zyra-ai.pt/guia/whatsapp-ia-clinicas-portugal.md)
 
 ## Demonstração por telefone
