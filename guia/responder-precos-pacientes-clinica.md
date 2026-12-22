@@ -53,7 +53,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 - [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
 - [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas)
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
-- [/guia/instagram-ia-clinicas](https://zyra-ai.pt/guia/instagram-ia-clinicas)
+- [Instagram com IA para clínicas](https://zyra-ai.pt/guia/instagram-ia-clinicas)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 

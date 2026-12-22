@@ -49,6 +49,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 
 ## Páginas relacionadas
 
+- [Urgências dentárias com dor](https://zyra-ai.pt/guia/urgencias-dentarias-clinica)
 - [Atendimento fora de horas na clínica](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica)
 - [Como atender chamadas automaticamente](https://zyra-ai.pt/guia/atender-chamadas-automaticamente)
 - [Rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia)

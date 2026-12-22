@@ -45,7 +45,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 - [Atendimento com IA para clínicas de estética](https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica)
 - [Reativar pacientes numa clínica de estética](https://zyra-ai.pt/guia/reativar-pacientes-clinica-estetica)
 - [Como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas)
-- [/guia/instagram-ia-clinicas](https://zyra-ai.pt/guia/instagram-ia-clinicas)
+- [Instagram com IA para clínicas](https://zyra-ai.pt/guia/instagram-ia-clinicas)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 
