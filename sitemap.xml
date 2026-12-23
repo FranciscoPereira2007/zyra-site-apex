@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://zyra-ai.pt/</loc><lastmod>2026-11-03</lastmod><priority>1.0</priority><xhtml:link rel="alternate" hreflang="pt-PT" href="https://zyra-ai.pt/"/><xhtml:link rel="alternate" hreflang="en" href="https://zyra-ai.pt/en"/><xhtml:link rel="alternate" hreflang="es" href="https://zyra-ai.pt/es"/><xhtml:link rel="alternate" hreflang="x-default" href="https://zyra-ai.pt/"/></url>
+  <url><loc>https://zyra-ai.pt/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority><xhtml:link rel="alternate" hreflang="pt-PT" href="https://zyra-ai.pt/"/><xhtml:link rel="alternate" hreflang="en" href="https://zyra-ai.pt/en"/><xhtml:link rel="alternate" hreflang="es" href="https://zyra-ai.pt/es"/><xhtml:link rel="alternate" hreflang="x-default" href="https://zyra-ai.pt/"/></url>
   <url><loc>https://zyra-ai.pt/en</loc><lastmod>2026-11-03</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="pt-PT" href="https://zyra-ai.pt/"/><xhtml:link rel="alternate" hreflang="en" href="https://zyra-ai.pt/en"/><xhtml:link rel="alternate" hreflang="es" href="https://zyra-ai.pt/es"/><xhtml:link rel="alternate" hreflang="x-default" href="https://zyra-ai.pt/"/></url>
   <url><loc>https://zyra-ai.pt/es</loc><lastmod>2026-11-03</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="pt-PT" href="https://zyra-ai.pt/"/><xhtml:link rel="alternate" hreflang="en" href="https://zyra-ai.pt/en"/><xhtml:link rel="alternate" hreflang="es" href="https://zyra-ai.pt/es"/><xhtml:link rel="alternate" hreflang="x-default" href="https://zyra-ai.pt/"/></url>
   <url><loc>https://zyra-ai.pt/servicos</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
@@ -11,14 +11,14 @@
   <url><loc>https://zyra-ai.pt/termos-condicoes</loc><lastmod>2026-12-08</lastmod><priority>0.2</priority></url>
   <url><loc>https://zyra-ai.pt/politica-cookies</loc><lastmod>2026-12-09</lastmod><priority>0.2</priority></url>
   <url><loc>https://zyra-ai.pt/rececionista-virtual-clinicas</loc><lastmod>2026-11-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://zyra-ai.pt/clinicas-dentarias</loc><lastmod>2026-11-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zyra-ai.pt/clinicas-dentarias</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/fisioterapia-quiropraxia</loc><lastmod>2026-11-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/whatsapp-clinicas</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://zyra-ai.pt/melhores-rececionistas-ia-portugal</loc><lastmod>2026-11-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://zyra-ai.pt/melhores-rececionistas-ia-portugal</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://zyra-ai.pt/agente-de-voz-ia</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/advogados</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/barbearias-cabeleireiros</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://zyra-ai.pt/clinicas-esteticas</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://zyra-ai.pt/clinicas-esteticas</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/veterinarias</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://zyra-ai.pt/leiria</loc><lastmod>2026-11-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://zyra-ai.pt/alternativas</loc><lastmod>2026-11-04</lastmod><priority>0.8</priority></url>
@@ -74,6 +74,6 @@
   <url><loc>https://zyra-ai.pt/funchal</loc><lastmod>2026-11-10</lastmod><priority>0.6</priority></url>
   <url>
     <loc>https://zyra-ai.pt/agencias-imobiliarias</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

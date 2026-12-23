@@ -2,11 +2,11 @@
 
 Uma rececionista com IA atende o telefone da sua empresa, responde às perguntas e marca na agenda, para não perder chamadas. Em Portugal há pelo menos 10 empresas a fazê-lo, com preços publicados a partir de 89 € por mês, ou por minuto; a Zyra AI, de Leiria, começa nos 349 € por mês e junta voz, WhatsApp e CRM. Esta página é da Zyra AI, por isso só comparamos o que cada empresa publica no próprio site.
 
-Última verificação: 3 de novembro de 2026.
+Última verificação: 3 de novembro de 2026 (AInora: 23 de dezembro de 2026).
 
 ## Comparação lado a lado
 
-Rececionistas e agentes de voz com IA em Portugal, segundo os sites públicos de cada empresa a 3 de novembro de 2026.
+Rececionistas e agentes de voz com IA em Portugal, segundo os sites públicos de cada empresa a 3 de novembro de 2026 (AInora a 23 de dezembro de 2026).
 
 | Empresa | Para quem | Canais indicados | Preço publicado | Teste ou diagnóstico grátis |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Rececionistas e agentes de voz com IA em Portugal, segundo os sites públicos de
 | Recepteca | Clínicas, salões, restaurantes, imobiliário, serviços profissionais e hotelaria | Telefone | Desde 150 € por mês | Não indicado |
 | Atenda | Cabeleireiros e barbearias, dentárias, restaurantes, stands e imobiliárias | Atendimento automático com IA | 89 € por mês | Não indicado |
 | Atendia | Empresas em geral | Telefone (agentes de voz) | 0,15 € por minuto mais 10 € por mês pela linha | 30 minutos grátis por mês no browser |
+| AInora | Empresas de vários setores, de clínicas a hotéis | Telefone (agentes de voz) | Sob consulta | Demonstração no browser e conversa gratuita |
 | Atende-me | Hotéis, alojamento local, dentárias, imobiliárias e restaurantes | Agentes de IA para empresas | Desde 99 € (segundo o diretório INITE) | Não indicado |
 | MedGenius | PME portuguesas | Receção e WhatsApp | Não publicado | Diagnóstico grátis |
 | MiviCall | Gestão do ciclo do paciente (dentistas, medicina familiar) | Plataforma de gestão do paciente | Tem página de preços pública | Não indicado |

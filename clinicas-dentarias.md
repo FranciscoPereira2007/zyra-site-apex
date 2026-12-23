@@ -1,6 +1,6 @@
 # Atendimento com IA para clínicas dentárias
 
-Numa clínica dentária o telefone não para: primeiras consultas, higienes, urgências com dor e pedidos de orçamento. A Zyra atende tudo em português de Portugal e marca no médico dentista certo, com a duração certa para cada tratamento.
+Numa clínica dentária o telefone não para: primeiras consultas, higienes, urgências com dor e pedidos de orçamento. A Zyra atende tudo em português de Portugal e marca no médico dentista certo, com a duração certa para cada tratamento. Planos desde 349 € por mês, sem IVA. Demonstração por telefone: +351 210 210 077 (a Inês, rececionista IA de uma clínica dentária de demonstração).
 
 ## Marca por tratamento e por profissional
 Uma higiene, uma consulta de avaliação e uma desvitalização não ocupam o mesmo tempo nem o mesmo profissional. A Zyra conhece estas regras e só propõe vagas que fazem sentido.

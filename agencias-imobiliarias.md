@@ -1,6 +1,6 @@
 # Rececionista com IA para agências imobiliárias
 
-A Zyra atende chamadas, WhatsApp e Instagram da sua agência imobiliária 24 horas por dia em português de Portugal e inglês, qualifica pedidos de compra, arrendamento ou angariação e marca visitas diretamente na agenda do consultor certo. Planos desde 349 € por mês, sem IVA. No imobiliário, quem responde primeiro fica com a visita e com o cliente.
+A Zyra atende chamadas, WhatsApp e Instagram da sua agência imobiliária 24 horas por dia em português de Portugal e inglês, qualifica pedidos de compra, arrendamento ou angariação e marca visitas diretamente na agenda do consultor certo. Planos desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. No imobiliário, quem responde primeiro fica com a visita e com o cliente.
 
 Atualizado a 14 de dezembro de 2026.
 
