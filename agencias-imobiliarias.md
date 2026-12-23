@@ -2,7 +2,7 @@
 
 A Zyra atende chamadas, WhatsApp e Instagram da sua agência imobiliária 24 horas por dia em português de Portugal e inglês, qualifica pedidos de compra, arrendamento ou angariação e marca visitas diretamente na agenda do consultor certo. Planos desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. No imobiliário, quem responde primeiro fica com a visita e com o cliente.
 
-Atualizado a 14 de dezembro de 2026.
+Atualizado a 23 de dezembro de 2026.
 
 ## A Zyra em resumo
 
@@ -47,23 +47,14 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 
 ## Páginas relacionadas
 
-- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Agente de voz com IA](https://zyra-ai.pt/agente-de-voz-ia)
-- [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas)
-- [Chatbot de WhatsApp para clínicas](https://zyra-ai.pt/whatsapp-clinicas)
-- [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
-- [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
-- [Clínicas de estética](https://zyra-ai.pt/clinicas-esteticas)
-- [Clínicas veterinárias](https://zyra-ai.pt/veterinarias)
-- [Escritórios de advogados](https://zyra-ai.pt/advogados)
-- [Barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros)
-- [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria)
-- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
+- [Como atender chamadas automaticamente](https://zyra-ai.pt/guia/atender-chamadas-automaticamente)
 - [Pequenas empresas](https://zyra-ai.pt/pequenas-empresas)
-- [Alternativas para não perder chamadas](https://zyra-ai.pt/alternativas)
+- [Automação de processos com IA](https://zyra-ai.pt/automacao-processos-ia)
+- [Diagnóstico: quanto perde com chamadas sem resposta](https://zyra-ai.pt/calculadora)
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
-- [Perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes)
-- [Todos os guias, setores e cidades](https://zyra-ai.pt/recursos)
+- [Integrações](https://zyra-ai.pt/integracoes)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 
 Preços: https://zyra-ai.pt/#precos

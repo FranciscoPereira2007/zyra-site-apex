@@ -59,7 +59,7 @@ Não faz diagnósticos nem decisões clínicas ou jurídicas. Passa essas conver
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
 
 ### É só para clínicas?
-Não. Serve clínicas, escritórios de advogados e outros negócios de marcações. Veja [pequenas empresas](/pequenas-empresas).
+Não. Serve clínicas, escritórios de advogados e outros negócios de marcações. Veja [pequenas empresas](https://zyra-ai.pt/pequenas-empresas).
 
 ## Páginas relacionadas
 

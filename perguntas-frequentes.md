@@ -36,7 +36,7 @@ Com uma demonstração de 30 minutos com os serviços e horários da sua clínic
 É um assistente com inteligência artificial que atende as chamadas e as mensagens de uma clínica como uma rececionista: percebe o pedido, vê a agenda real e marca, remarca ou cancela a consulta. Também se chama rececionista virtual ou agente de voz com IA.
 
 ### Qual é a melhor rececionista IA para clínicas em Portugal?
-Depende do tamanho da clínica e dos canais que usa. A Zyra AI é feita para clínicas de 1 a 10 profissionais que querem telefone, WhatsApp e CRM no mesmo sistema, em português de Portugal, com preço publicado desde 349 € por mês. Para ver as outras empresas, com preços publicados, consulte a [comparação de rececionistas com IA em Portugal](/melhores-rececionistas-ia-portugal).
+Depende do tamanho da clínica e dos canais que usa. A Zyra AI é feita para clínicas de 1 a 10 profissionais que querem telefone, WhatsApp e CRM no mesmo sistema, em português de Portugal, com preço publicado desde 349 € por mês. Para ver as outras empresas, com preços publicados, consulte a [comparação de rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal).
 
 ### Quanto custa a Zyra AI?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
@@ -54,10 +54,10 @@ Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminha
 Sim. Foi feita em Portugal e fala português de Portugal. Se a pessoa falar inglês, muda para inglês na mesma conversa.
 
 ### A Zyra também responde no WhatsApp?
-Sim. O mesmo agente responde no WhatsApp com vagas reais, confirma marcações e guarda a conversa na ficha do paciente. Veja [WhatsApp com IA para clínicas](/whatsapp-clinicas).
+Sim. O mesmo agente responde no WhatsApp com vagas reais, confirma marcações e guarda a conversa na ficha do paciente. Veja [WhatsApp com IA para clínicas](https://zyra-ai.pt/whatsapp-clinicas).
 
 ### Com que software funciona?
-Hoje liga-se ao Cliniko, Google Calendar, Cal.com e InvoiceXpress. Se usar outro programa, vemos na demonstração o melhor caminho, ou passa a usar a agenda do Zyra AI CRM. Veja as [integrações](/integracoes).
+Hoje liga-se ao Cliniko, Google Calendar, Cal.com e InvoiceXpress. Se usar outro programa, vemos na demonstração o melhor caminho, ou passa a usar a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
 
 ### E se a Zyra não souber responder?
 Não inventa. Passa a chamada à equipa ou deixa o recado completo na ficha, com o nome, o telefone e o que a pessoa precisa.
@@ -66,10 +66,10 @@ Não inventa. Passa a chamada à equipa ou deixa o recado completo na ficha, com
 Não. Não dá diagnósticos nem conselhos clínicos ou jurídicos. Em situações de urgência indica o 112 e segue as regras que a clínica definir.
 
 ### A pessoa sabe que está a falar com uma IA?
-Sim. A Zyra identifica-se como assistente virtual no início da conversa, em linha com o artigo 50.º do Regulamento da IA, e avisa quando a chamada é gravada. Veja [IA, RGPD e AI Act nas clínicas](/guia/ia-rgpd-clinicas).
+Sim. A Zyra identifica-se como assistente virtual no início da conversa, em linha com o artigo 50.º do Regulamento da IA, e avisa quando a chamada é gravada. Veja [IA, RGPD e AI Act nas clínicas](https://zyra-ai.pt/guia/ia-rgpd-clinicas).
 
 ### Onde ficam os dados dos pacientes?
-Na União Europeia, em Frankfurt, com dados isolados por clínica. Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. A IA usa fornecedores fora da UE, com o mecanismo de transferência do RGPD. Detalhes na página de [segurança e RGPD](/seguranca).
+Na União Europeia, em Frankfurt, com dados isolados por clínica. Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. A IA usa fornecedores fora da UE, com o mecanismo de transferência do RGPD. Detalhes na página de [segurança e RGPD](https://zyra-ai.pt/seguranca).
 
 ### Quanto tempo demora a pôr a funcionar?
 Cerca de 10 dias úteis depois da demonstração. A configuração é feita pela Zyra, com os serviços, horários e regras da clínica.
@@ -81,7 +81,7 @@ Não no plano mensal. O plano anual paga 10 meses e tem 2 oferecidos.
 Sim, de duas formas. Ligue para o 210 210 077 e fale com a Inês, a rececionista IA de uma clínica dentária de demonstração. Ou marque uma demonstração de 30 minutos com os serviços e horários da sua clínica.
 
 ### A Zyra substitui a rececionista?
-Não. Atende as chamadas a que a equipa não chega: horas de ponta, hora de almoço, depois de fechar e fim de semana. A equipa fica com quem está na clínica. Veja as contas em [rececionista humana ou IA](/guia/rececionista-humana-vs-ia).
+Não. Atende as chamadas a que a equipa não chega: horas de ponta, hora de almoço, depois de fechar e fim de semana. A equipa fica com quem está na clínica. Veja as contas em [rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia).
 
 ### A Zyra serve todo o país?
 Sim. É uma empresa de Leiria e trabalha com clínicas de todo o país à distância, com os mesmos preços. Não é preciso visita para configurar.

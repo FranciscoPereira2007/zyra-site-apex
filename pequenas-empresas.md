@@ -56,6 +56,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
 - [Escritórios de advogados](https://zyra-ai.pt/advogados)
 - [Barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros)
+- [Agências imobiliárias](https://zyra-ai.pt/agencias-imobiliarias)
 - [Automação de processos com IA](https://zyra-ai.pt/automacao-processos-ia)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)

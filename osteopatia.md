@@ -34,13 +34,13 @@ Lembretes antes de cada consulta por SMS, email ou WhatsApp, com confirmação o
 ## Perguntas frequentes
 
 ### Trabalho sozinho como osteopata. Compensa?
-O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA. Para saber se compensa, conte as chamadas que não atende numa semana e quantas eram de pacientes novos. Veja [quanto custa uma chamada perdida](/guia/chamadas-perdidas-clinica).
+O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA. Para saber se compensa, conte as chamadas que não atende numa semana e quantas eram de pacientes novos. Veja [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica).
 
 ### A Zyra distingue primeira consulta de seguimento?
 Sim. Cada tipo de consulta tem a sua duração e as suas regras, e a Zyra pergunta o necessário para marcar a correta.
 
 ### Funciona com a agenda que já uso?
-Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](/integracoes).
+Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
 
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.

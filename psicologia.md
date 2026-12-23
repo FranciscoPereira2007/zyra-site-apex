@@ -43,7 +43,7 @@ Só pergunta o que definir. Pode configurar a Zyra para recolher apenas nome, co
 Sim. O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA.
 
 ### Os dados ficam protegidos?
-Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. Os detalhes estão na página de [segurança e RGPD](/seguranca).
+Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. Os detalhes estão na página de [segurança e RGPD](https://zyra-ai.pt/seguranca).
 
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.

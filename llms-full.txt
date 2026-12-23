@@ -178,6 +178,236 @@ Como começar: marcar uma demonstração de 30 minutos em https://zyra-ai.pt/#de
 
 ---
 
+<!-- https://zyra-ai.pt/rececionista-virtual-clinicas -->
+# Rececionista virtual com IA para clínicas
+
+Uma rececionista virtual com IA é um assistente que atende o telefone e o WhatsApp da clínica, responde às perguntas do dia a dia e marca a consulta na agenda real. A Zyra faz isto 24 horas por dia em português de Portugal, desde 349 € por mês, sem IVA, e entra quando a receção não consegue: à hora de almoço, depois de fechar, ao fim de semana ou com a linha ocupada. Para ouvir como atende, ligue para +351 210 210 077, uma clínica dentária de demonstração.
+
+Atualizado a 23 de dezembro de 2026.
+
+## O que faz a Zyra e o que fica com a equipa
+
+Divisão habitual do trabalho entre a rececionista virtual e a equipa da clínica. As regras finais são definidas pela clínica.
+
+| Pedido do paciente | A Zyra trata | Passa à equipa |
+| --- | --- | --- |
+| Marcar, remarcar ou cancelar | Sim, com as vagas reais da agenda | Quando a pessoa pede |
+| Horário, morada, serviços e preços | Sim, com a informação que a clínica definiu | Quando a resposta não está definida |
+| Confirmar a consulta | Sim, com lembretes automáticos | Não é preciso |
+| Urgência | Segue as regras da clínica e indica o 112 em sintomas graves | Sim, conforme as regras |
+| Dúvidas clínicas ou diagnóstico | Não | Sempre |
+
+## A Zyra em resumo
+
+- **Preço:** Essencial 349 €/mês (1 a 2 profissionais), Clínica 649 €/mês (3 a 5 profissionais, recomendado, várias agendas e recuperação de chamadas perdidas) e Grupo 1 290 €/mês (6 a 10 profissionais ou várias localizações). Preços sem IVA.
+- **Incluído em todos:** Voz 24/7, WhatsApp com IA, número +351 e caixa de entrada única.
+- **Mais volume:** Mais de 150 chamadas por dia ou mais canais: proposta à medida.
+- **Idioma:** Português de Portugal. Se a pessoa falar inglês, muda para inglês na mesma conversa.
+- **Integrações:** Cliniko, Google Calendar, Cal.com, InvoiceXpress e o software que já usa, via API.
+- **Número:** Mantém o seu número. Reencaminha para a Zyra só o que quiser.
+- **Pessoas:** Passa a chamada à equipa sempre que é preciso ou quando a pessoa pede.
+- **Dados:** Base de dados na União Europeia (Frankfurt), com acordo de tratamento de dados do RGPD; a IA usa fornecedores fora da UE.
+- **Arranque:** Cerca de 10 dias úteis depois da demo.
+
+## Como funciona uma rececionista virtual na clínica
+
+### O que muda na receção
+O paciente diz o que quer, a Zyra procura a vaga certa no profissional certo e confirma a consulta. Se o pedido for urgente ou fora do que pode tratar, passa a chamada à equipa ou deixa um recado escrito com o contexto.
+
+### Mantém o número da clínica
+Não precisa de mudar de número. Configuramos o reencaminhamento para quando a linha está ocupada, sem resposta ou fora do horário. A equipa continua a atender quando pode. Veja como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
+
+### Telefone, WhatsApp e Instagram
+As mesmas regras valem em todos os canais e as conversas ficam numa caixa de entrada única. Mais em [WhatsApp com IA para clínicas](https://zyra-ai.pt/whatsapp-clinicas) e no guia de [Instagram com IA](https://zyra-ai.pt/guia/instagram-ia-clinicas).
+
+### Tudo fica registado
+Cada chamada fica escrita no [Zyra AI CRM](https://zyra-ai.pt/crm-clinicas) com o resultado: consulta marcada, remarcada, cancelada ou recado. A receção vê de manhã o que aconteceu durante a noite.
+
+### Um caso medido
+Numa clínica em Portugal, o assistente da Zyra marcou 10 consultas por WhatsApp em 30 dias, de 35 pessoas que escreveram. É uma clínica e um mês, por isso não é uma promessa. Os números e os limites estão no [caso real](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica).
+
+### Pronta em cerca de 10 dias úteis
+Na demonstração vemos os seus serviços, profissionais e regras de agenda. Depois de confirmar, a Zyra fica pronta em cerca de 10 dias úteis. O [arranque passo a passo](https://zyra-ai.pt/guia/arranque-rececionista-ia) está explicado no guia.
+
+## Perguntas frequentes
+
+### O que é uma rececionista virtual com IA?
+É um assistente com inteligência artificial que atende as chamadas e as mensagens da clínica, responde a perguntas práticas e marca consultas na agenda. Não substitui a equipa: passa-lhe o que precisa de uma pessoa.
+
+### Quanto custa uma rececionista virtual com IA?
+Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
+
+### Fica mais barato do que contratar?
+Uma rececionista custa entre 1 550 € e 2 000 € por mês e a Zyra começa nos 349 € por mês, sem IVA. Não fazem o mesmo trabalho: a IA cobre as chamadas que ficam por atender e a pessoa recebe quem está ao balcão. A comparação completa está em [rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia).
+
+### A pessoa sabe que está a falar com uma IA?
+Sim. A Zyra apresenta-se como assistente virtual no início da conversa, como exige o Regulamento Europeu da IA, e passa a chamada a uma pessoa quando o paciente pede.
+
+### Funciona com o programa de agenda que já uso?
+Ligamos ao Zyra AI CRM, ao Cliniko, ao Google Calendar e ao Cal.com. Se usa outro programa, vemos na demonstração a melhor forma de ligar.
+
+### Tenho de mudar de número?
+Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
+
+## Páginas relacionadas
+
+- [Clínicas de estética](https://zyra-ai.pt/clinicas-esteticas)
+- [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
+- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
+- [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
+- [Caso real: 10 consultas por WhatsApp num mês](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica)
+- [8 perguntas antes de contratar uma rececionista IA](https://zyra-ai.pt/guia/perguntas-antes-de-contratar-rececionista-ia)
+- [Agente de voz com IA](https://zyra-ai.pt/agente-de-voz-ia)
+- [Alternativas para não perder chamadas](https://zyra-ai.pt/alternativas)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
+- [Preços](https://zyra-ai.pt/#precos)
+
+Preços: https://zyra-ai.pt/#precos
+Marcar demo: https://zyra-ai.pt/#demo
+
+
+---
+
+<!-- https://zyra-ai.pt/clinicas-dentarias -->
+# Rececionista IA para clínicas dentárias em Portugal
+
+A Zyra é uma rececionista IA para clínicas dentárias em Portugal: atende o telefone e o WhatsApp 24 horas em português de Portugal, marca, remarca e cancela consultas no médico dentista certo e regista tudo no CRM da clínica. Os planos começam nos 349 € por mês (Essencial), 649 € por mês (Clínica, recomendado para 3 a 5 profissionais) e 1 290 € por mês (Grupo), sem IVA e sem custos de implementação. Primeiras consultas, higienes, urgências com dor e pedidos de orçamento ficam todos atendidos, mesmo à hora de almoço e depois das 19h. Para experimentar antes de falar connosco, ligue para o +351 210 210 077: atende a Inês, a rececionista IA de uma clínica dentária de demonstração, e pode marcar uma consulta a sério na agenda dela.
+
+Atualizado a 23 de dezembro de 2026.
+
+## A Zyra em resumo
+
+- **Preço:** Essencial 349 €/mês (1 a 2 profissionais), Clínica 649 €/mês (3 a 5 profissionais, recomendado, várias agendas e recuperação de chamadas perdidas) e Grupo 1 290 €/mês (6 a 10 profissionais ou várias localizações). Preços sem IVA.
+- **Incluído em todos:** Voz 24/7, WhatsApp com IA, número +351 e caixa de entrada única.
+- **Mais volume:** Mais de 150 chamadas por dia ou mais canais: proposta à medida.
+- **Idioma:** Português de Portugal. Se a pessoa falar inglês, muda para inglês na mesma conversa.
+- **Integrações:** Cliniko, Google Calendar, Cal.com, InvoiceXpress e o software que já usa, via API.
+- **Número:** Mantém o seu número. Reencaminha para a Zyra só o que quiser.
+- **Pessoas:** Passa a chamada à equipa sempre que é preciso ou quando a pessoa pede.
+- **Dados:** Base de dados na União Europeia (Frankfurt), com acordo de tratamento de dados do RGPD; a IA usa fornecedores fora da UE.
+- **Arranque:** Cerca de 10 dias úteis depois da demo.
+
+## Marca por tratamento e por profissional
+Uma higiene, uma consulta de avaliação e uma desvitalização não ocupam o mesmo tempo nem o mesmo profissional. A Zyra conhece estas regras e só propõe vagas que fazem sentido.
+
+## Urgências com dor
+Quando um paciente liga com dor, a Zyra procura a primeira vaga disponível para urgência ou passa a chamada à equipa, conforme as regras da clínica. Não dá diagnósticos nem conselhos clínicos. Veja o guia de [urgências dentárias com dor](https://zyra-ai.pt/guia/urgencias-dentarias-clinica).
+
+## CRM feito para medicina dentária
+No Zyra AI CRM a ficha do paciente tem odontograma, planos de tratamento, orçamentos e acordos com seguros. A faturação é certificada via InvoiceXpress, com exportação SAF-T.
+
+## Menos faltas
+Lembretes automáticos por SMS e email antes de cada consulta, com confirmação ou remarcação feita pelo próprio paciente.
+
+## Perguntas frequentes
+
+### Quanto custa uma rececionista IA para uma clínica dentária?
+Essencial 349 €/mês para 1 a 2 profissionais, Clínica 649 €/mês (recomendado) para 3 a 5 profissionais e Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações. Preços sem IVA.
+
+### Há período de experiência?
+O plano é mensal, sem fidelização e sem custos de implementação: se não servir a clínica, cancela. Antes disso há uma demonstração gratuita de 30 minutos com a agenda da clínica.
+
+### Qual é a diferença entre rececionista IA, recepcionista virtual e agente de voz?
+São nomes para a mesma coisa: um assistente com inteligência artificial que atende as chamadas da clínica como uma rececionista, fala em português de Portugal e marca consultas na agenda. A Zyra faz isto por telefone e por WhatsApp.
+
+### Posso experimentar a rececionista IA por telefone?
+Sim. Ligue para o 210 210 077 e fale com a Inês, a rececionista IA de uma clínica dentária de demonstração. Pode pedir uma consulta, perguntar preços e seguros, e remarcar.
+
+### A Zyra fala com pacientes sobre orçamentos?
+Pode dizer se existe um orçamento na ficha e marcar a consulta para o discutir. Valores e decisões clínicas ficam sempre com a equipa.
+
+### Serve para uma clínica com vários médicos dentistas?
+Sim. Cada médico dentista tem a sua agenda e as suas regras. O plano Clínica (3 a 5 profissionais) custa 649 € por mês e o plano Grupo (6 a 10 profissionais ou várias localizações) custa 1 290 € por mês, sem IVA.
+
+### Os dados dos pacientes ficam seguros?
+Seguimos o RGPD, as transcrições ficam 45 dias e assinamos acordo de tratamento de dados. Os detalhes estão na página de segurança.
+
+## Páginas relacionadas
+
+- [Urgências dentárias com dor](https://zyra-ai.pt/guia/urgencias-dentarias-clinica)
+- [Site para clínica dentária](https://zyra-ai.pt/guia/site-clinica-dentaria)
+- [Marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas)
+- [Quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica)
+- [Como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas)
+- [CRM para clínicas](https://zyra-ai.pt/crm-clinicas)
+- [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
+- [Zyra vs Marta Atende](https://zyra-ai.pt/zyra-vs-marta-atende)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
+- [Preços](https://zyra-ai.pt/#precos)
+
+Preços: https://zyra-ai.pt/#precos
+Marcar demo: https://zyra-ai.pt/#demo
+
+
+---
+
+<!-- https://zyra-ai.pt/fisioterapia-quiropraxia -->
+# Atendimento com IA para fisioterapia e quiropraxia
+
+A Zyra é uma rececionista com IA para clínicas de fisioterapia e quiropraxia: atende o telefone e o WhatsApp 24 horas por dia em português de Portugal, desde 349 € por mês, sem IVA. Nestas clínicas o paciente volta muitas vezes. A Zyra marca as sessões seguintes, remarca quando alguém não pode vir e responde às perguntas do dia a dia, enquanto o terapeuta está com o paciente e não pode atender.
+
+Atualizado a 23 de dezembro de 2026.
+
+## A Zyra em resumo
+
+- **Preço:** Essencial 349 €/mês (1 a 2 profissionais), Clínica 649 €/mês (3 a 5 profissionais, recomendado, várias agendas e recuperação de chamadas perdidas) e Grupo 1 290 €/mês (6 a 10 profissionais ou várias localizações). Preços sem IVA.
+- **Incluído em todos:** Voz 24/7, WhatsApp com IA, número +351 e caixa de entrada única.
+- **Mais volume:** Mais de 150 chamadas por dia ou mais canais: proposta à medida.
+- **Idioma:** Português de Portugal. Se a pessoa falar inglês, muda para inglês na mesma conversa.
+- **Integrações:** Cliniko, Google Calendar, Cal.com, InvoiceXpress e o software que já usa, via API.
+- **Número:** Mantém o seu número. Reencaminha para a Zyra só o que quiser.
+- **Pessoas:** Passa a chamada à equipa sempre que é preciso ou quando a pessoa pede.
+- **Dados:** Base de dados na União Europeia (Frankfurt), com acordo de tratamento de dados do RGPD; a IA usa fornecedores fora da UE.
+- **Arranque:** Cerca de 10 dias úteis depois da demo.
+
+## Sessões em série
+A Zyra marca várias sessões de uma vez, no mesmo horário ou no que o paciente preferir, respeitando a agenda de cada terapeuta.
+
+## O terapeuta não precisa de largar o paciente
+Muitas clínicas pequenas não têm receção a tempo inteiro. A Zyra atende enquanto a equipa trata, e tudo fica escrito no CRM para ver no intervalo.
+
+## Feita em Portugal
+A Zyra foi feita em Leiria, fala português de Portugal e atende o telefone e o WhatsApp da clínica 24 horas por dia.
+
+## Menos faltas e buracos na agenda
+Lembretes por SMS e email e remarcação fácil. Quando alguém cancela, a vaga fica livre para outro paciente marcar.
+
+## Perguntas frequentes
+
+### A Zyra responde a perguntas sobre tratamentos?
+Responde a perguntas práticas que a clínica define, como preços, duração das sessões, morada e estacionamento. Não dá aconselhamento clínico.
+
+### Posso usar só o WhatsApp?
+Pode, mas a voz e o WhatsApp estão incluídos em todos os planos. Assim atende também quem prefere ligar.
+
+### Quanto tempo demora a pôr a funcionar?
+Cerca de 10 dias úteis depois da demonstração.
+
+### Tenho de mudar de número?
+Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
+
+### Quanto custa?
+Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
+
+## Páginas relacionadas
+
+- [Osteopatas e clínicas de osteopatia](https://zyra-ai.pt/osteopatia)
+- [Podologistas](https://zyra-ai.pt/podologia)
+- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
+- [Como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas)
+- [Marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas)
+- [CRM para clínicas](https://zyra-ai.pt/crm-clinicas)
+- [Integrações](https://zyra-ai.pt/integracoes)
+- [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
+- [Preços](https://zyra-ai.pt/#precos)
+
+Preços: https://zyra-ai.pt/#precos
+Marcar demo: https://zyra-ai.pt/#demo
+
+
+---
+
 <!-- https://zyra-ai.pt/melhores-rececionistas-ia-portugal -->
 # Melhores rececionistas com IA em Portugal (2026)
 
@@ -449,7 +679,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 
 A Zyra atende chamadas, WhatsApp e Instagram da sua agência imobiliária 24 horas por dia em português de Portugal e inglês, qualifica pedidos de compra, arrendamento ou angariação e marca visitas diretamente na agenda do consultor certo. Planos desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. No imobiliário, quem responde primeiro fica com a visita e com o cliente.
 
-Atualizado a 14 de dezembro de 2026.
+Atualizado a 23 de dezembro de 2026.
 
 ## A Zyra em resumo
 
@@ -494,23 +724,14 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 
 ## Páginas relacionadas
 
-- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Agente de voz com IA](https://zyra-ai.pt/agente-de-voz-ia)
-- [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas)
-- [Chatbot de WhatsApp para clínicas](https://zyra-ai.pt/whatsapp-clinicas)
-- [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
-- [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
-- [Clínicas de estética](https://zyra-ai.pt/clinicas-esteticas)
-- [Clínicas veterinárias](https://zyra-ai.pt/veterinarias)
-- [Escritórios de advogados](https://zyra-ai.pt/advogados)
-- [Barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros)
-- [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria)
-- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
+- [Como atender chamadas automaticamente](https://zyra-ai.pt/guia/atender-chamadas-automaticamente)
 - [Pequenas empresas](https://zyra-ai.pt/pequenas-empresas)
-- [Alternativas para não perder chamadas](https://zyra-ai.pt/alternativas)
+- [Automação de processos com IA](https://zyra-ai.pt/automacao-processos-ia)
+- [Diagnóstico: quanto perde com chamadas sem resposta](https://zyra-ai.pt/calculadora)
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
-- [Perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes)
-- [Todos os guias, setores e cidades](https://zyra-ai.pt/recursos)
+- [Integrações](https://zyra-ai.pt/integracoes)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 
 Preços: https://zyra-ai.pt/#precos
@@ -524,7 +745,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 
 A Zyra é uma rececionista com IA que atende o telefone e o WhatsApp da sua clínica de estética, responde a perguntas sobre tratamentos e marca a avaliação na agenda. Fala português de Portugal, trabalha 24 horas por dia e custa desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. Quem pergunta por um tratamento à noite e não recebe resposta marca noutra clínica de manhã.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 23 de dezembro de 2026.
 
 ## A Zyra em resumo
 
@@ -559,7 +780,7 @@ Segundo o intervalo que a equipa clínica definir, a Zyra pode lembrar pacientes
 Sim. A Zyra responde no WhatsApp e ao telefone, com vagas reais da agenda, e marca a avaliação ou o tratamento na mesma conversa.
 
 ### A Zyra também responde no Instagram?
-Sim. Todos os planos, desde 349 €/mês, incluem Instagram AI para responder automaticamente a mensagens diretas e encaminhar para marcação de avaliação. Veja como no guia [Instagram com IA para clínicas](/guia/instagram-ia-clinicas).
+Sim. Todos os planos, desde 349 €/mês, incluem Instagram AI para responder automaticamente a mensagens diretas e encaminhar para marcação de avaliação. Veja como no guia [Instagram com IA para clínicas](https://zyra-ai.pt/guia/instagram-ia-clinicas).
 
 ### A Zyra diz preços aos clientes?
 Diz o que a clínica definir: preços fixos, intervalos ou apenas que o valor é dado na avaliação.
@@ -578,22 +799,15 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 
 ## Páginas relacionadas
 
-- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
-- [Agente de voz com IA](https://zyra-ai.pt/agente-de-voz-ia)
-- [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas)
+- [Atendimento com IA para clínicas de estética](https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica)
+- [Reativar pacientes numa clínica de estética](https://zyra-ai.pt/guia/reativar-pacientes-clinica-estetica)
+- [Instagram com IA para clínicas](https://zyra-ai.pt/guia/instagram-ia-clinicas)
+- [Caso real: 10 consultas por WhatsApp num mês](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica)
 - [Chatbot de WhatsApp para clínicas](https://zyra-ai.pt/whatsapp-clinicas)
-- [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
-- [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
-- [Clínicas veterinárias](https://zyra-ai.pt/veterinarias)
-- [Escritórios de advogados](https://zyra-ai.pt/advogados)
-- [Barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros)
-- [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria)
-- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
-- [Pequenas empresas](https://zyra-ai.pt/pequenas-empresas)
-- [Alternativas para não perder chamadas](https://zyra-ai.pt/alternativas)
+- [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas)
+- [Zyra vs Punctual](https://zyra-ai.pt/zyra-vs-punctual)
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
-- [Perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes)
-- [Todos os guias, setores e cidades](https://zyra-ai.pt/recursos)
+- [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 
 Preços: https://zyra-ai.pt/#precos
@@ -1453,7 +1667,7 @@ Só pergunta o que definir. Pode configurar a Zyra para recolher apenas nome, co
 Sim. O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA.
 
 ### Os dados ficam protegidos?
-Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. Os detalhes estão na página de [segurança e RGPD](/seguranca).
+Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. Os detalhes estão na página de [segurança e RGPD](https://zyra-ai.pt/seguranca).
 
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
@@ -1537,6 +1751,7 @@ Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês par
 - [Quanto custa uma rececionista com IA](https://zyra-ai.pt/precos-rececionista-ia)
 - [Escritórios de advogados](https://zyra-ai.pt/advogados)
 - [Barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros)
+- [Agências imobiliárias](https://zyra-ai.pt/agencias-imobiliarias)
 - [Automação de processos com IA](https://zyra-ai.pt/automacao-processos-ia)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
@@ -2091,7 +2306,7 @@ Com uma demonstração de 30 minutos com os serviços e horários da sua clínic
 É um assistente com inteligência artificial que atende as chamadas e as mensagens de uma clínica como uma rececionista: percebe o pedido, vê a agenda real e marca, remarca ou cancela a consulta. Também se chama rececionista virtual ou agente de voz com IA.
 
 ### Qual é a melhor rececionista IA para clínicas em Portugal?
-Depende do tamanho da clínica e dos canais que usa. A Zyra AI é feita para clínicas de 1 a 10 profissionais que querem telefone, WhatsApp e CRM no mesmo sistema, em português de Portugal, com preço publicado desde 349 € por mês. Para ver as outras empresas, com preços publicados, consulte a [comparação de rececionistas com IA em Portugal](/melhores-rececionistas-ia-portugal).
+Depende do tamanho da clínica e dos canais que usa. A Zyra AI é feita para clínicas de 1 a 10 profissionais que querem telefone, WhatsApp e CRM no mesmo sistema, em português de Portugal, com preço publicado desde 349 € por mês. Para ver as outras empresas, com preços publicados, consulte a [comparação de rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal).
 
 ### Quanto custa a Zyra AI?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
@@ -2109,10 +2324,10 @@ Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminha
 Sim. Foi feita em Portugal e fala português de Portugal. Se a pessoa falar inglês, muda para inglês na mesma conversa.
 
 ### A Zyra também responde no WhatsApp?
-Sim. O mesmo agente responde no WhatsApp com vagas reais, confirma marcações e guarda a conversa na ficha do paciente. Veja [WhatsApp com IA para clínicas](/whatsapp-clinicas).
+Sim. O mesmo agente responde no WhatsApp com vagas reais, confirma marcações e guarda a conversa na ficha do paciente. Veja [WhatsApp com IA para clínicas](https://zyra-ai.pt/whatsapp-clinicas).
 
 ### Com que software funciona?
-Hoje liga-se ao Cliniko, Google Calendar, Cal.com e InvoiceXpress. Se usar outro programa, vemos na demonstração o melhor caminho, ou passa a usar a agenda do Zyra AI CRM. Veja as [integrações](/integracoes).
+Hoje liga-se ao Cliniko, Google Calendar, Cal.com e InvoiceXpress. Se usar outro programa, vemos na demonstração o melhor caminho, ou passa a usar a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
 
 ### E se a Zyra não souber responder?
 Não inventa. Passa a chamada à equipa ou deixa o recado completo na ficha, com o nome, o telefone e o que a pessoa precisa.
@@ -2121,10 +2336,10 @@ Não inventa. Passa a chamada à equipa ou deixa o recado completo na ficha, com
 Não. Não dá diagnósticos nem conselhos clínicos ou jurídicos. Em situações de urgência indica o 112 e segue as regras que a clínica definir.
 
 ### A pessoa sabe que está a falar com uma IA?
-Sim. A Zyra identifica-se como assistente virtual no início da conversa, em linha com o artigo 50.º do Regulamento da IA, e avisa quando a chamada é gravada. Veja [IA, RGPD e AI Act nas clínicas](/guia/ia-rgpd-clinicas).
+Sim. A Zyra identifica-se como assistente virtual no início da conversa, em linha com o artigo 50.º do Regulamento da IA, e avisa quando a chamada é gravada. Veja [IA, RGPD e AI Act nas clínicas](https://zyra-ai.pt/guia/ia-rgpd-clinicas).
 
 ### Onde ficam os dados dos pacientes?
-Na União Europeia, em Frankfurt, com dados isolados por clínica. Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. A IA usa fornecedores fora da UE, com o mecanismo de transferência do RGPD. Detalhes na página de [segurança e RGPD](/seguranca).
+Na União Europeia, em Frankfurt, com dados isolados por clínica. Assinamos o acordo de tratamento de dados do RGPD e os dados não servem para treinar modelos de IA. A IA usa fornecedores fora da UE, com o mecanismo de transferência do RGPD. Detalhes na página de [segurança e RGPD](https://zyra-ai.pt/seguranca).
 
 ### Quanto tempo demora a pôr a funcionar?
 Cerca de 10 dias úteis depois da demonstração. A configuração é feita pela Zyra, com os serviços, horários e regras da clínica.
@@ -2136,7 +2351,7 @@ Não no plano mensal. O plano anual paga 10 meses e tem 2 oferecidos.
 Sim, de duas formas. Ligue para o 210 210 077 e fale com a Inês, a rececionista IA de uma clínica dentária de demonstração. Ou marque uma demonstração de 30 minutos com os serviços e horários da sua clínica.
 
 ### A Zyra substitui a rececionista?
-Não. Atende as chamadas a que a equipa não chega: horas de ponta, hora de almoço, depois de fechar e fim de semana. A equipa fica com quem está na clínica. Veja as contas em [rececionista humana ou IA](/guia/rececionista-humana-vs-ia).
+Não. Atende as chamadas a que a equipa não chega: horas de ponta, hora de almoço, depois de fechar e fim de semana. A equipa fica com quem está na clínica. Veja as contas em [rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia).
 
 ### A Zyra serve todo o país?
 Sim. É uma empresa de Leiria e trabalha com clínicas de todo o país à distância, com os mesmos preços. Não é preciso visita para configurar.
@@ -2359,13 +2574,13 @@ Lembretes antes de cada consulta por SMS, email ou WhatsApp, com confirmação o
 ## Perguntas frequentes
 
 ### Trabalho sozinho como osteopata. Compensa?
-O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA. Para saber se compensa, conte as chamadas que não atende numa semana e quantas eram de pacientes novos. Veja [quanto custa uma chamada perdida](/guia/chamadas-perdidas-clinica).
+O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA. Para saber se compensa, conte as chamadas que não atende numa semana e quantas eram de pacientes novos. Veja [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica).
 
 ### A Zyra distingue primeira consulta de seguimento?
 Sim. Cada tipo de consulta tem a sua duração e as suas regras, e a Zyra pergunta o necessário para marcar a correta.
 
 ### Funciona com a agenda que já uso?
-Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](/integracoes).
+Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
 
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
@@ -2499,7 +2714,7 @@ A Zyra identifica-se no início, fala português de Portugal e passa a chamada �
 Sim. O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA.
 
 ### Funciona com a agenda que já uso?
-Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](/integracoes).
+Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
 
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
@@ -2653,7 +2868,7 @@ Não faz diagnósticos nem decisões clínicas ou jurídicas. Passa essas conver
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
 
 ### É só para clínicas?
-Não. Serve clínicas, escritórios de advogados e outros negócios de marcações. Veja [pequenas empresas](/pequenas-empresas).
+Não. Serve clínicas, escritórios de advogados e outros negócios de marcações. Veja [pequenas empresas](https://zyra-ai.pt/pequenas-empresas).
 
 ## Páginas relacionadas
 
@@ -3609,16 +3824,16 @@ Atualizado a 10 de novembro de 2026.
 [Rececionista virtual para clínicas](https://zyra-ai.pt/rececionista-virtual-clinicas), [agente de voz com IA](https://zyra-ai.pt/agente-de-voz-ia), [WhatsApp com IA](https://zyra-ai.pt/whatsapp-clinicas), [CRM para clínicas](https://zyra-ai.pt/crm-clinicas), [integrações](https://zyra-ai.pt/integracoes), [serviços](https://zyra-ai.pt/servicos), [quanto custa](https://zyra-ai.pt/precos-rececionista-ia), [perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes) e [segurança e RGPD](https://zyra-ai.pt/seguranca).
 
 ## Por especialidade
-[Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias), [clínicas médicas](https://zyra-ai.pt/clinicas-medicas), [fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia), [osteopatia](https://zyra-ai.pt/osteopatia), [psicologia](https://zyra-ai.pt/psicologia), [nutrição](https://zyra-ai.pt/nutricionistas), [podologia](https://zyra-ai.pt/podologia), [estética](https://zyra-ai.pt/clinicas-esteticas), [veterinárias](https://zyra-ai.pt/veterinarias), [advogados](https://zyra-ai.pt/advogados), [barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros) e [pequenas empresas](https://zyra-ai.pt/pequenas-empresas).
+[Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias), [clínicas médicas](https://zyra-ai.pt/clinicas-medicas), [fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia), [osteopatia](https://zyra-ai.pt/osteopatia), [psicologia](https://zyra-ai.pt/psicologia), [nutrição](https://zyra-ai.pt/nutricionistas), [podologia](https://zyra-ai.pt/podologia), [estética](https://zyra-ai.pt/clinicas-esteticas), [veterinárias](https://zyra-ai.pt/veterinarias), [agências imobiliárias](https://zyra-ai.pt/agencias-imobiliarias), [advogados](https://zyra-ai.pt/advogados), [barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros) e [pequenas empresas](https://zyra-ai.pt/pequenas-empresas).
 
 ## Por cidade
 [Leiria](https://zyra-ai.pt/leiria), [Lisboa](https://zyra-ai.pt/lisboa), [Porto](https://zyra-ai.pt/porto), [Coimbra](https://zyra-ai.pt/coimbra), [Braga](https://zyra-ai.pt/braga), [Guimarães](https://zyra-ai.pt/guimaraes), [Aveiro](https://zyra-ai.pt/aveiro), [Viseu](https://zyra-ai.pt/viseu), [Setúbal](https://zyra-ai.pt/setubal), [Faro](https://zyra-ai.pt/faro) e [Funchal](https://zyra-ai.pt/funchal). A Zyra é de Leiria e serve todo o país à distância.
 
 ## Guias para clínicas
-[Quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica), [como atender chamadas automaticamente](https://zyra-ai.pt/guia/atender-chamadas-automaticamente), [como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas), [site para clínica dentária](https://zyra-ai.pt/guia/site-clinica-dentaria), [atendimento com IA para medicina estética](https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica), [WhatsApp com IA para clínicas](https://zyra-ai.pt/guia/whatsapp-ia-clinicas-portugal), [reativar pacientes em estética](https://zyra-ai.pt/guia/reativar-pacientes-clinica-estetica), [IA, RGPD e AI Act](https://zyra-ai.pt/guia/ia-rgpd-clinicas), [rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia), [pacientes mais velhos e IA](https://zyra-ai.pt/guia/pacientes-idosos-ia), [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica), [central telefónica ou rececionista IA](https://zyra-ai.pt/guia/central-telefonica-ou-rececionista-ia), [marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas), [responder a perguntas de preço](https://zyra-ai.pt/guia/responder-precos-pacientes-clinica), [8 perguntas antes de contratar](https://zyra-ai.pt/guia/perguntas-antes-de-contratar-rececionista-ia), [como arranca uma rececionista IA](https://zyra-ai.pt/guia/arranque-rececionista-ia) e o [glossário](https://zyra-ai.pt/glossario). Para fazer as contas ao seu negócio há a [calculadora de perdas](https://zyra-ai.pt/calculadora).
+[Quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica), [como atender chamadas automaticamente](https://zyra-ai.pt/guia/atender-chamadas-automaticamente), [como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas), [site para clínica dentária](https://zyra-ai.pt/guia/site-clinica-dentaria), [atendimento com IA para medicina estética](https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica), [WhatsApp com IA para clínicas](https://zyra-ai.pt/guia/whatsapp-ia-clinicas-portugal), [Instagram com IA para clínicas](https://zyra-ai.pt/guia/instagram-ia-clinicas), [reativar pacientes em estética](https://zyra-ai.pt/guia/reativar-pacientes-clinica-estetica), [urgências dentárias com dor](https://zyra-ai.pt/guia/urgencias-dentarias-clinica), [caso real de WhatsApp com IA](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica), [IA, RGPD e AI Act](https://zyra-ai.pt/guia/ia-rgpd-clinicas), [rececionista humana ou IA](https://zyra-ai.pt/guia/rececionista-humana-vs-ia), [pacientes mais velhos e IA](https://zyra-ai.pt/guia/pacientes-idosos-ia), [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica), [central telefónica ou rececionista IA](https://zyra-ai.pt/guia/central-telefonica-ou-rececionista-ia), [marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas), [responder a perguntas de preço](https://zyra-ai.pt/guia/responder-precos-pacientes-clinica), [8 perguntas antes de contratar](https://zyra-ai.pt/guia/perguntas-antes-de-contratar-rececionista-ia), [como arranca uma rececionista IA](https://zyra-ai.pt/guia/arranque-rececionista-ia) e o [glossário](https://zyra-ai.pt/glossario). Para fazer as contas ao seu negócio há a [calculadora de perdas](https://zyra-ai.pt/calculadora).
 
 ## Comparações
-[Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal), [alternativas a contratar rececionista](https://zyra-ai.pt/alternativas), [Zyra vs Loominary](https://zyra-ai.pt/zyra-vs-loominary), [Zyra vs Punctual](https://zyra-ai.pt/zyra-vs-punctual), [Zyra vs Marta Atende](https://zyra-ai.pt/zyra-vs-marta-atende), [Zyra vs Recepteca](https://zyra-ai.pt/zyra-vs-recepteca), [Zyra vs AInora](https://zyra-ai.pt/zyra-vs-ainora) e [IA do WhatsApp Business ou agente próprio](https://zyra-ai.pt/ia-whatsapp-business-meta-vs-agente).
+[Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal), [alternativas a contratar rececionista](https://zyra-ai.pt/alternativas), [Zyra vs Loominary](https://zyra-ai.pt/zyra-vs-loominary), [Zyra vs Punctual](https://zyra-ai.pt/zyra-vs-punctual), [Zyra vs Marta Atende](https://zyra-ai.pt/zyra-vs-marta-atende), [Zyra vs Recepteca](https://zyra-ai.pt/zyra-vs-recepteca), [Zyra vs AInora](https://zyra-ai.pt/zyra-vs-ainora), [Zyra vs Atendia](https://zyra-ai.pt/zyra-vs-atendia) e [IA do WhatsApp Business ou agente próprio](https://zyra-ai.pt/ia-whatsapp-business-meta-vs-agente).
 
 ## Empresa
 [Sobre a Zyra AI](https://zyra-ai.pt/sobre), [contacto](https://zyra-ai.pt/contacto), [privacidade](https://zyra-ai.pt/politica-privacidade) e [termos](https://zyra-ai.pt/termos-condicoes). Para agentes de IA há uma versão em texto de cada página, indicada em [llms.txt](https://zyra-ai.pt/llms.txt).
