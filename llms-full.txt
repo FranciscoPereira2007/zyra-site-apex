@@ -39,10 +39,10 @@ Zyra AI is an AI receptionist in European Portuguese, from 349 EUR/month, for ae
 
 ## Páginas
 
-- [Serviços](https://zyra-ai.pt/servicos): agente de voz, WhatsApp, CRM e integrações.
-- [Sobre a Zyra AI](https://zyra-ai.pt/sobre): quem somos e como trabalhamos.
-- [Contacto](https://zyra-ai.pt/contacto): telefone, email e WhatsApp.
-- [Segurança e RGPD](https://zyra-ai.pt/seguranca): dados, subcontratantes e aviso de IA.
+- [Serviços](https://zyra-ai.pt/servicos.md): agente de voz, WhatsApp, Instagram, CRM, integrações e para quem é.
+- [Sobre a Zyra AI](https://zyra-ai.pt/sobre.md): quem somos, onde estamos e como trabalhamos.
+- [Contacto](https://zyra-ai.pt/contacto.md): email, demonstração por telefone e marcação de demo.
+- [Segurança e RGPD](https://zyra-ai.pt/seguranca.md): dados, subcontratantes e aviso de IA.
 - [Perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes.md): 18 respostas diretas sobre preços, número de telefone, WhatsApp, integrações, RGPD e arranque.
 - [Integrações](https://zyra-ai.pt/integracoes.md): Cliniko, Google Calendar, Cal.com, InvoiceXpress e WhatsApp Business.
 - [Glossário](https://zyra-ai.pt/glossario.md): rececionista IA, agente de voz, voicebot, IVR, no-show, DPA e SAF-T, em definições curtas.
@@ -174,6 +174,111 @@ Como começar: marcar uma demonstração de 30 minutos em https://zyra-ai.pt/#de
 
 - Email: contact@zyra-ai.pt
 - [Sobre](https://zyra-ai.pt/sobre), [Serviços](https://zyra-ai.pt/servicos), [Contacto](https://zyra-ai.pt/contacto), [Privacidade](https://zyra-ai.pt/politica-privacidade), [Termos](https://zyra-ai.pt/termos-condicoes)
+
+
+---
+
+<!-- https://zyra-ai.pt/servicos -->
+# Serviços da Zyra AI
+
+A Zyra é uma receção com IA para clínicas de medicina estética, clínicas dentárias e agências imobiliárias em Portugal: atende o telefone, o WhatsApp e o Instagram 24 horas por dia, marca na agenda real e regista tudo no CRM. Custa desde 349 € por mês, sem IVA e sem custos de implementação.
+
+Ouvir a voz agora: +351 210 210 077 (a Inês, rececionista IA de uma clínica dentária de demonstração).
+
+- **Agente de voz**: atende no número que o negócio já tem, 24 horas, em português de Portugal ou inglês. Marca, remarca e cancela. Quando é preciso, passa à equipa ou deixa o recado.
+- **WhatsApp**: responde com vagas reais, confirma marcações e guarda a conversa na ficha.
+- **Instagram e follow-up**: responde às mensagens e volta a contactar quem pediu informações e não marcou. Incluído em todos os planos.
+- **Zyra AI CRM** (https://zyra-ai-crm.pt): agenda, ficha do paciente, lembretes por SMS e email, relatórios, faturação certificada via InvoiceXpress, exportação SAF-T, odontograma e planos de tratamento. Incluído em todos os planos.
+- **Agente dentro do CRM**: marca, cria fichas, prepara faturas em rascunho e resume consultas gravadas com consentimento.
+- **Integrações**: Cliniko, Google Calendar, Cal.com, InvoiceXpress e WhatsApp Business.
+
+## Para quem é
+
+- [Clínicas de medicina estética](https://zyra-ai.pt/clinicas-esteticas)
+- [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
+- [Agências imobiliárias](https://zyra-ai.pt/agencias-imobiliarias)
+- Também clínicas médicas, fisioterapia, veterinárias e escritórios de advogados
+
+Não faz triagem clínica nem diagnósticos, e não é indicada para hospitais com sistemas próprios de atendimento.
+
+## Preços
+
+Mensal, sem IVA, sem custos de implementação: Essencial 349 € (1 a 2 profissionais), Clínica 649 € (3 a 5 profissionais, recomendado) e Grupo 1 290 € (6 a 10 profissionais ou várias localizações).
+
+Arranque: cerca de 10 dias úteis depois da demonstração, sem mudar de número de telefone.
+
+Próximo passo: marcar uma demonstração em https://zyra-ai.pt/#demo
+
+
+---
+
+<!-- https://zyra-ai.pt/sobre -->
+# Sobre a Zyra AI
+
+A Zyra AI é uma empresa portuguesa, de Leiria, fundada por Francisco Pereira. Constrói a receção com IA que atende o telefone, o WhatsApp e o Instagram de clínicas de medicina estética, clínicas dentárias e agências imobiliárias em Portugal, e o CRM onde esse trabalho fica registado. A IA ajuda a equipa, não a substitui.
+
+Já atende pacientes a sério, por telefone e por WhatsApp. O primeiro caso com números medidos: [10 consultas marcadas por WhatsApp num mês](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica).
+
+## Em resumo
+
+- Sede: Leiria. Serve todo o país, à distância.
+- Clientes: clínicas de medicina estética, clínicas dentárias e agências imobiliárias em primeiro lugar; também clínicas médicas, fisioterapia, veterinárias e escritórios de advogados.
+- Preço: desde 349 € por mês, sem IVA e sem custos de implementação.
+- Dados: base de dados na União Europeia, em Frankfurt.
+- Experimentar: ligar para +351 210 210 077 (clínica dentária de demonstração).
+
+## Como trabalhamos
+
+- Português de Portugal, e inglês quando a pessoa fala inglês.
+- Não inventamos: quando a Zyra não sabe, passa à equipa ou deixa o recado.
+- Os preços estão no site e os dados são da clínica, que os exporta quando quiser.
+
+Contacto: contact@zyra-ai.pt. Marcar demonstração: https://zyra-ai.pt/#demo
+
+
+---
+
+<!-- https://zyra-ai.pt/contacto -->
+# Contacto da Zyra AI
+
+- Email: contact@zyra-ai.pt
+- Ouvir a rececionista IA: +351 210 210 077 (clínica dentária de demonstração)
+- Morada: Leiria, Portugal
+- Marcar demonstração de 30 minutos: https://zyra-ai.pt/#demo
+- Pedidos sobre dados pessoais: contact@zyra-ai.pt
+
+
+---
+
+<!-- https://zyra-ai.pt/seguranca -->
+# Segurança e RGPD na Zyra AI
+
+Uma clínica entrega-nos conversas com os seus pacientes. Isto é como tratamos esses dados.
+
+## O que garantimos
+- Dados isolados por clínica, ao nível da base de dados, na União Europeia (Frankfurt).
+- Ligações cifradas e cópias de segurança diárias cifradas.
+- Acordo de tratamento de dados (art. 28.º do RGPD): a clínica é responsável pelo tratamento e a Zyra AI é subcontratante.
+- Os dados da clínica não servem para treinar modelos de IA.
+- Exportação de todos os dados num clique.
+- Registo de consentimentos e direito ao esquecimento na ficha do paciente.
+- Notificação de incidentes de segurança à clínica em 24 horas.
+
+Os modelos de IA que processam as conversas são de fornecedores fora da União Europeia, com o mecanismo de transferência previsto no RGPD. A lista de subcontratantes está na página completa.
+
+## A pessoa sabe que fala com uma IA
+A Zyra identifica-se como assistente virtual logo no início da conversa, em linha com o artigo 50.º do Regulamento da IA. Se a chamada for gravada, avisa. Quem preferir pode pedir para falar com a equipa.
+
+## O que a Zyra não faz
+Não dá diagnósticos nem substitui um profissional de saúde ou um advogado. Em urgências indica o 112.
+
+## Quanto tempo guardamos
+O áudio das chamadas fica disponível durante um período curto e depois é apagado. As transcrições ficam 45 dias. O áudio de consultas gravadas no CRM não é guardado, fica só a nota escrita.
+
+## Contacto
+Pedidos sobre dados pessoais ou acordo de tratamento de dados: contact@zyra-ai.pt
+
+Página completa: https://zyra-ai.pt/seguranca
 
 
 ---

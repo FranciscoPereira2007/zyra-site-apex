@@ -39,10 +39,10 @@ Zyra AI is an AI receptionist in European Portuguese, from 349 EUR/month, for ae
 
 ## Páginas
 
-- [Serviços](https://zyra-ai.pt/servicos): agente de voz, WhatsApp, CRM e integrações.
-- [Sobre a Zyra AI](https://zyra-ai.pt/sobre): quem somos e como trabalhamos.
-- [Contacto](https://zyra-ai.pt/contacto): telefone, email e WhatsApp.
-- [Segurança e RGPD](https://zyra-ai.pt/seguranca): dados, subcontratantes e aviso de IA.
+- [Serviços](https://zyra-ai.pt/servicos.md): agente de voz, WhatsApp, Instagram, CRM, integrações e para quem é.
+- [Sobre a Zyra AI](https://zyra-ai.pt/sobre.md): quem somos, onde estamos e como trabalhamos.
+- [Contacto](https://zyra-ai.pt/contacto.md): email, demonstração por telefone e marcação de demo.
+- [Segurança e RGPD](https://zyra-ai.pt/seguranca.md): dados, subcontratantes e aviso de IA.
 - [Perguntas frequentes](https://zyra-ai.pt/perguntas-frequentes.md): 18 respostas diretas sobre preços, número de telefone, WhatsApp, integrações, RGPD e arranque.
 - [Integrações](https://zyra-ai.pt/integracoes.md): Cliniko, Google Calendar, Cal.com, InvoiceXpress e WhatsApp Business.
 - [Glossário](https://zyra-ai.pt/glossario.md): rececionista IA, agente de voz, voicebot, IVR, no-show, DPA e SAF-T, em definições curtas.
