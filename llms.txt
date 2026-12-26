@@ -85,16 +85,7 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md)
 - [CRM para clínicas onde a receção com IA regista tudo](https://zyra-ai.pt/crm-clinicas.md)
 - [IA para pequenas empresas: o seu telefone atendido 24 horas](https://zyra-ai.pt/pequenas-empresas.md)
-- [Rececionista com IA para clínicas em Lisboa](https://zyra-ai.pt/lisboa.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas no Porto](https://zyra-ai.pt/porto.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Coimbra](https://zyra-ai.pt/coimbra.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Braga](https://zyra-ai.pt/braga.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Aveiro](https://zyra-ai.pt/aveiro.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Faro](https://zyra-ai.pt/faro.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Setúbal](https://zyra-ai.pt/setubal.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Viseu](https://zyra-ai.pt/viseu.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas em Guimarães](https://zyra-ai.pt/guimaraes.md): empresa de Leiria, serve à distância, sem escritório local.
-- [Rececionista com IA para clínicas no Funchal](https://zyra-ai.pt/funchal.md): empresa de Leiria, serve à distância, sem escritório local.
+- [Rececionista com IA para clínicas em todo o país, por cidade](https://zyra-ai.pt/cidades.md): Lisboa, Porto, Coimbra, Braga, Guimarães, Aveiro, Viseu, Setúbal, Faro e Funchal. Empresa de Leiria, serve à distância.
 
 ## Guias e comparações
 - [Melhores rececionistas com IA em Portugal (2026)](https://zyra-ai.pt/melhores-rececionistas-ia-portugal.md): comparação com dados públicos de Loominary, Marta Atende, MariIA, Recepteca, Atenda, Atendia, Atende-me, MedGenius, MiviCall, AInora e Zyra, verificada a 25 de dezembro de 2026 (AInora a 23 de dezembro).
