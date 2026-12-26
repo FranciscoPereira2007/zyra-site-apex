@@ -1,8 +1,8 @@
-# Quanto custa uma rececionista virtual com IA em Portugal: preços do mercado, os da Zyra AI (349 €, 649 € e 1 290 € por mês) e o que está incluído.
+# Quanto custa uma rececionista virtual com IA em Portugal?
 
-Em Portugal, uma rececionista virtual com IA custa entre 89 € e mais de 1 200 € por mês (ou paga-se por minuto), segundo os preços publicados pelas empresas do setor. A Zyra AI tem três planos claros sem IVA: Essencial (349 €/mês), Clínica (649 €/mês, recomendado) e Grupo (1 290 €/mês). Uma rececionista a tempo inteiro custa entre 1 550 € e 2 000 € por mês.
+Em Portugal, uma rececionista virtual com IA custa entre 99 € e mais de 1 200 € por mês com telefone, 69 € só para mensagens, ou paga-se por minuto, segundo os preços publicados pelas empresas do setor. A Zyra AI tem três planos claros sem IVA: Essencial (349 €/mês), Clínica (649 €/mês, recomendado) e Grupo (1 290 €/mês). Uma rececionista a tempo inteiro custa entre 1 550 € e 2 000 € por mês.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 25 de dezembro de 2026.
 
 ## Preços da Zyra AI
 
@@ -20,7 +20,7 @@ Minutos de voz com teto em todos os planos, escrito na proposta: não há surpre
 Número de chamadas por dia, minutos incluídos, canais (só telefone ou também WhatsApp), duração do contrato e se a configuração é feita pelo fornecedor ou por si.
 
 ## Preços publicados no mercado
-A 3 de novembro de 2026 encontrámos publicados: Atendia 0,15 € por minuto mais 10 € por mês (preço de 9 de dezembro), Atenda 89 €, Recepteca desde 150 €, MariIA 169 € ou 349 € mais 499 € de adesão, Marta Atende 199 €, 299 € ou 999 € mais IVA. Veja a [comparação completa](https://zyra-ai.pt/melhores-rececionistas-ia-portugal).
+A 25 de dezembro de 2026 encontrámos publicados, por mês e sem IVA: Atendia 0,15 € por minuto mais 10 € da linha; Atenda 69 € só para mensagens e 99 €, 279 € ou 549 € com telefone; Atende-me desde 99 € (voz só no plano mais caro); Recepteca 150 €, 549 € ou 1 000 €; Marta Atende 199 €, 299 € ou 999 €. A MariIA indica 169 €, 349 € ou 699 € mais 499 € de configuração, sem dizer se inclui IVA. Veja a [comparação completa](https://zyra-ai.pt/melhores-rececionistas-ia-portugal).
 
 ## Porque a Zyra começa nos 349 €
 Cada plano junta voz 24/7 e [WhatsApp com IA](https://zyra-ai.pt/whatsapp-clinicas), número +351, caixa de entrada única e a configuração feita por nós. Não cobramos por profissional.
@@ -34,7 +34,7 @@ Uma rececionista a tempo inteiro custa entre 1 550 € e 2 000 € por mês e at
 ## Perguntas frequentes
 
 ### Quanto custa uma secretária virtual por mês em Portugal?
-Com IA, os preços publicados vão de 89 € a mais de 1 000 € por mês, ou por minuto. Na Zyra AI: 349 € (Essencial), 649 € (Clínica) ou 1 290 € (Grupo) por mês, sem IVA.
+Com IA, os preços publicados vão de 99 € a mais de 1 000 € por mês com telefone, há opções de 69 € só para mensagens, ou paga-se por minuto. Na Zyra AI: 349 € (Essencial), 649 € (Clínica) ou 1 290 € (Grupo) por mês, sem IVA.
 
 ### Quanto custa uma rececionista virtual com IA para uma clínica pequena?
 Na Zyra, o plano Essencial custa 349 € por mês para 1 a 2 profissionais, e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA.
@@ -43,7 +43,7 @@ Na Zyra, o plano Essencial custa 349 € por mês para 1 a 2 profissionais, e o 
 Minutos de voz com teto em todos os planos, escrito na proposta: não há surpresas na fatura. Se o teto ficar curto todos os meses, ajustamos o plano consigo.
 
 ### Há rececionista virtual barata para um consultório pequeno?
-Há opções desde 89 € por mês, ou pagas ao minuto, sobretudo só para telefone. A Zyra começa nos 349 € por mês (plano Essencial, com telefone, WhatsApp, Instagram, follow-up, marcação e CRM) e sobe para 649 € por mês no plano Clínica, para 3 a 5 profissionais.
+Há opções desde 99 € por mês com 200 minutos de chamadas, ou pagas ao minuto. Compare os minutos, os canais e quem faz a configuração. A Zyra começa nos 349 € por mês (plano Essencial, com telefone, WhatsApp, Instagram, follow-up, marcação e CRM) e sobe para 649 € por mês no plano Clínica, para 3 a 5 profissionais.
 
 ### O preço inclui IVA?
 Não. Os preços da Zyra são sem IVA.

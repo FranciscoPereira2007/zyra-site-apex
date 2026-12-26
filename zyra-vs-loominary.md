@@ -1,31 +1,32 @@
 # Zyra vs Loominary: qual escolher?
 
-A Loominary e a Zyra AI fazem rececionistas com IA para clínicas em Portugal. A Loominary foca-se no telefone de clínicas dentárias, de fisioterapia e de estética e tem integrações com o iMed e o Zappy; a Zyra AI junta telefone, WhatsApp e CRM e publica os preços, desde 349 € por mês. Esta página é da Zyra AI, por isso comparamos só o que cada empresa publica no próprio site, verificado a 3 de novembro de 2026.
+A Loominary e a Zyra AI fazem rececionistas com IA para clínicas em Portugal. As duas atendem o telefone e o WhatsApp. A Loominary marca dentro do iMed, do Zappy e da Tugsis e faz proposta à medida, sem tabela de preços; a Zyra AI junta Instagram e um CRM próprio e publica os preços, desde 349 € por mês. Esta página é da Zyra AI, por isso comparamos só o que cada empresa publica no próprio site, verificado a 25 de dezembro de 2026.
 
-Última verificação: 3 de novembro de 2026.
+Última verificação: 25 de dezembro de 2026.
 
 ## Zyra e Loominary lado a lado
 
-Segundo os sites públicos de cada empresa, verificado a 3 de novembro de 2026.
+Segundo os sites públicos de cada empresa, verificado a 25 de dezembro de 2026.
 
 |  | Zyra AI | Loominary |
 | --- | --- | --- |
-| Para quem | Clínicas, escritórios de advogados e pequenos negócios | Clínicas: dentárias, fisioterapia e estética |
-| Canais | Telefone, WhatsApp e CRM próprio | Telefone |
-| Preço publicado | 349 €, 649 € ou 1 290 € por mês, sem IVA | Não publicado |
+| Para quem | Clínicas de estética, dentárias e outras, agências imobiliárias e escritórios de advogados | Clínicas: dentárias, médicas, estética, fisioterapia, psicologia, nutrição e veterinárias |
+| Canais | Telefone, WhatsApp e Instagram, com CRM próprio | Telefone e WhatsApp, com painel à medida |
+| Preço publicado | 349 €, 649 € ou 1 290 € por mês, sem IVA | Sem tabela: implementação única mais mensalidade, por proposta |
 | Teste ou diagnóstico | Demo de 30 minutos | Diagnóstico grátis de 15 minutos |
-| Integrações indicadas | Cliniko, Google Calendar, Cal.com | iMed e Zappy |
-| Prova publicada | Sem caso de estudo publicado | Caso de estudo com nome (MLClinic) |
+| Integrações indicadas | Cliniko, Google Calendar, Cal.com e InvoiceXpress | iMed, Zappy, Tugsis, NewSoft DS, Novigest, doc.pt, Google Calendar e outras |
+| Prazo de arranque | Cerca de 10 dias úteis depois da demo | 1 a 2 semanas |
+| Prova publicada | Números de 30 dias de uma clínica, não identificada | Caso de estudo com nome (MLClinic) |
 
 Não testámos a qualidade da voz da Loominary. Os dados mudam: confirme sempre no site de cada empresa antes de decidir.
 
 ## Onde cada uma se destaca
 
 ### A Loominary faz mais sentido se
-A sua clínica já usa o iMed ou o Zappy e quer uma integração indicada pelo fornecedor, ou quer começar com um diagnóstico grátis antes de falar de preço.
+A sua clínica já usa o iMed, o Zappy ou a Tugsis e quer que as marcações entrem nesse programa, ou prefere ver um caso de cliente com nome antes de decidir.
 
 ### A Zyra faz mais sentido se
-Quer o telefone e o [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas) com o mesmo agente, marcação no Cliniko, Google Calendar ou Cal.com, e preços publicados antes da primeira conversa.
+Quer saber o preço antes da primeira conversa, usa o Cliniko, o Google Calendar ou o Cal.com, ou ainda não tem software e quer telefone, [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas), Instagram e [CRM](https://zyra-ai.pt/crm-clinicas) no mesmo plano. Veja também os [números medidos numa clínica durante 30 dias](https://zyra-ai.pt/guia/caso-real-whatsapp-ia-clinica).
 
 ### Português de Portugal nas duas
 As duas empresas são portuguesas e trabalham com clínicas em Portugal. Peça sempre para ouvir uma chamada real antes de decidir.
@@ -36,16 +37,16 @@ Há mais empresas a fazer o mesmo em Portugal. Veja a [comparação completa de 
 ## Perguntas frequentes
 
 ### Quais são as alternativas à Loominary para clínicas em Portugal?
-Zyra AI, Marta Atende, MariIA, Recepteca, Atenda, Atendia, Atende-me, MedGenius e MiviCall, entre outras. A Zyra junta telefone, WhatsApp e CRM e publica os preços.
+Zyra AI, Marta Atende, MariIA, Recepteca, Atenda, Atendia, Atende-me, MedGenius e MiviCall, entre outras. A Zyra junta telefone, WhatsApp, Instagram e CRM próprio e publica os preços.
 
 ### Quanto custa a Loominary?
-A 3 de novembro de 2026 a Loominary não publicava preços no site; oferecia um diagnóstico grátis de 15 minutos. A Zyra custa 349 €, 649 € ou 1 290 € por mês, sem IVA.
+A 25 de dezembro de 2026 a Loominary não tinha tabela de preços no site. Indicava uma implementação única mais uma mensalidade, com proposta depois de um diagnóstico grátis de 15 minutos. A Zyra custa 349 €, 649 € ou 1 290 € por mês, sem IVA.
 
 ### A Zyra integra com o iMed ou o Zappy?
 Hoje a Zyra liga-se ao Cliniko, Google Calendar, Cal.com e InvoiceXpress. Se usar outro programa, vemos consigo na demo o melhor caminho, ou passa a usar a agenda do Zyra AI CRM.
 
 ### Qual das duas atende o WhatsApp?
-Na Zyra o WhatsApp com IA está incluído em todos os planos. No site da Loominary, a 3 de novembro de 2026, o canal indicado era o telefone.
+As duas. Na Zyra o WhatsApp com IA está incluído em todos os planos. A Loominary, segundo o site a 25 de dezembro de 2026, também responde e marca pelo WhatsApp, e o preço depende dos canais escolhidos.
 
 ### Quem fez esta comparação?
 A Zyra AI. Por isso usamos só informação publicada no site de cada empresa, indicamos a data da verificação e dizemos onde a outra opção serve melhor.

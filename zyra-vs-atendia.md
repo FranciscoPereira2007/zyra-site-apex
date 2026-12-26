@@ -1,18 +1,18 @@
 # Zyra vs Atendia: qual escolher para atendimento com IA?
 
-A Atendia é um agente de voz com IA com preço por utilização: 0,15 € por minuto de chamadas recebidas mais 10 € por mês pela linha, sem IVA, com instalação inicial sem custo. A Zyra AI cobra desde 349 € por mês, sem IVA, e inclui voz, WhatsApp com IA, CRM e marcação na agenda real. Esta página é da Zyra AI: comparamos só o que cada empresa publica, verificado a 9 de dezembro de 2026.
+A Atendia é um agente de voz com IA com preço por utilização: 0,15 € por minuto de chamadas recebidas mais 10 € por mês pela linha, sem IVA, com instalação inicial sem custo. A Zyra AI cobra desde 349 € por mês, sem IVA, e inclui voz, WhatsApp com IA, CRM e marcação na agenda real. Esta página é da Zyra AI: comparamos só o que cada empresa publica, verificado a 25 de dezembro de 2026.
 
-Última verificação: 9 de dezembro de 2026.
+Última verificação: 25 de dezembro de 2026.
 
 ## Zyra e Atendia lado a lado
 
-Segundo os sites públicos de cada empresa, verificado a 9 de dezembro de 2026.
+Segundo os sites públicos de cada empresa, verificado a 25 de dezembro de 2026.
 
 |  | Zyra AI | Atendia |
 | --- | --- | --- |
-| Preço | 349 €, 649 € ou 1 290 € por mês, sem IVA | 0,15 € por minuto recebido (0,20 € de saída) mais 10 € por mês pela linha, sem IVA; sem planos nem fidelização |
+| Preço | 349 €, 649 € ou 1 290 € por mês, sem IVA | 0,15 € por minuto recebido (0,20 € de saída) mais 10 € por mês pela linha e 0,04 € por mensagem de WhatsApp, sem IVA; sem planos nem fidelização |
 | Instalação | Arranque em cerca de 10 dias úteis depois da demo | Agente inicial configurado sem custo; ligações a outros programas por orçamento |
-| Canais | Telefone e WhatsApp com IA, na mesma caixa de entrada | Telefone; confirmações e resumos por WhatsApp ou email |
+| Canais | Telefone, WhatsApp e Instagram com IA, na mesma caixa de entrada | Telefone e botão de voz no site; responde também por escrito no WhatsApp |
 | Agenda | Marcação direta no Cliniko, Google Calendar ou Cal.com | Zoho Bookings ou outra agenda com API |
 | CRM | CRM incluído, com ficha e histórico | Não identificámos CRM no site |
 | Experimentar | Por telefone, no 210 210 077, e demo de 30 minutos | 30 minutos grátis por mês para testar no browser |
@@ -23,7 +23,7 @@ Não testámos a voz da Atendia. Os preços e funcionalidades mudam: confirme se
 ## Onde cada uma se destaca
 
 ### A Atendia faz mais sentido se
-Recebe poucas chamadas, quer começar com um custo de entrada muito baixo, paga só o que usa e precisa sobretudo de voz. Não há planos nem fidelização, e o saldo não expira.
+Recebe poucas chamadas, quer começar com um custo de entrada muito baixo, paga só o que usa e quer configurar o agente sem contrato mensal. Não há planos nem fidelização, e o saldo não expira.
 
 ### A Zyra faz mais sentido se
 Quer o [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas) atendido pelo mesmo agente que o telefone, um [CRM](https://zyra-ai.pt/crm-clinicas) incluído e marcação direta na agenda real, com o custo mensal previsível. Veja também a [comparação de rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal).
@@ -34,13 +34,13 @@ O preço por minuto da Atendia favorece volumes baixos; um preço mensal fixo d�
 ## Perguntas frequentes
 
 ### Quanto custa a Atendia?
-A 9 de dezembro de 2026 o site indicava 0,15 € por minuto de chamadas recebidas e 0,20 € nas de saída, mais 10 € por mês pela linha, sem IVA e sem fidelização.
+A 25 de dezembro de 2026 o site indicava 0,15 € por minuto de chamadas recebidas e 0,20 € nas de saída, mais 10 € por mês pela linha e 0,04 € por mensagem de WhatsApp enviada, sem IVA e sem fidelização. No exemplo do site, 100 chamadas de 2 minutos ficam em 40 € por mês, mais IVA.
 
 ### A Atendia cobra instalação?
 O site indica que a equipa configura o agente inicial sem custo. Ligar outros programas é feito com orçamento sem compromisso.
 
 ### Qual é a diferença entre Zyra e Atendia?
-A Atendia cobra por minuto e foca-se na voz. A Zyra tem preço mensal fixo e junta voz, WhatsApp com IA, CRM e marcação na agenda real.
+A Atendia cobra por minuto e por mensagem, e as ligações a outros programas têm orçamento ou são feitas por si. A Zyra tem preço mensal fixo, com voz, WhatsApp, Instagram, CRM próprio e configuração feita por nós.
 
 ### Quem fez esta comparação?
 A Zyra AI. Usamos só informação publicada no site de cada empresa e indicamos a data da verificação.

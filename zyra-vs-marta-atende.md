@@ -1,18 +1,20 @@
 # Zyra vs Marta Atende: qual escolher para a clínica dentária?
 
-A Marta Atende é uma rececionista com IA só para clínicas dentárias, com preços de 199 €, 299 € ou 999 € por mês, mais IVA, e 15 dias grátis. A Zyra AI atende o telefone e o WhatsApp da clínica dentária, regista tudo num CRM com odontograma e custa 349 €, 649 € ou 1 290 € por mês, sem IVA. Esta página é da Zyra AI: comparamos só o que cada empresa publica, verificado a 3 de novembro de 2026.
+A Marta Atende é uma rececionista com IA só para clínicas dentárias, com preços de 199 €, 299 € ou 999 € por mês, mais IVA, e 15 dias grátis. A Zyra AI atende o telefone e o WhatsApp da clínica dentária, regista tudo num CRM com odontograma e custa 349 €, 649 € ou 1 290 € por mês, sem IVA. Esta página é da Zyra AI: comparamos só o que cada empresa publica, verificado a 25 de dezembro de 2026.
 
-Última verificação: 3 de novembro de 2026.
+Última verificação: 25 de dezembro de 2026.
 
 ## Zyra e Marta Atende lado a lado
 
-Segundo os sites públicos de cada empresa, verificado a 3 de novembro de 2026.
+Segundo os sites públicos de cada empresa, verificado a 25 de dezembro de 2026.
 
 |  | Zyra AI | Marta Atende |
 | --- | --- | --- |
 | Para quem | Clínicas dentárias e outras clínicas, escritórios e pequenos negócios | Só clínicas dentárias |
-| Canais | Telefone, WhatsApp e CRM próprio | Telefone |
+| Canais | Telefone, WhatsApp e Instagram, com CRM próprio | Telefone; atendimento por WhatsApp só no plano Grupo (999 €) |
 | Preço publicado | 349 €, 649 € ou 1 290 € por mês, sem IVA | 199 €, 299 € ou 999 € por mês, mais IVA |
+| Chamadas incluídas | Teto de minutos escrito na proposta | 200 por mês no Starter, 500 no Clínica, ilimitadas no Grupo |
+| Agenda | Cliniko, Google Calendar, Cal.com ou a do Zyra AI CRM | Google Calendar ou outra agenda na cloud; outros sistemas por API |
 | Teste grátis | Não. Demo de 30 minutos | 15 dias grátis, sem cartão |
 | Ficha do paciente | Zyra AI CRM com odontograma, planos de tratamento e orçamentos | Não indicado |
 
@@ -35,10 +37,10 @@ Veja a [comparação completa de rececionistas com IA em Portugal](https://zyra-
 ## Perguntas frequentes
 
 ### Quais são as alternativas à Marta Atende para clínicas dentárias?
-Em Portugal: Zyra AI, Loominary, MariIA, Recepteca, Atenda, Atendia e Atende-me, entre outras. A Zyra junta telefone, WhatsApp e um CRM com odontograma.
+Em Portugal: Zyra AI, Loominary, MariIA, Recepteca, Atenda, Atendia e Atende-me, entre outras. A Zyra junta telefone, WhatsApp, Instagram e um CRM com odontograma.
 
 ### Quanto custa a Marta Atende?
-A 3 de novembro de 2026 o site indicava 199 €, 299 € ou 999 € por mês, mais IVA, com 15 dias grátis sem cartão. Confirme no site deles.
+A 25 de dezembro de 2026 o site indicava 199 €, 299 € ou 999 € por mês, mais IVA, sem fidelização e com 15 dias grátis sem cartão. O plano de 199 € inclui até 200 chamadas por mês e o de 299 € até 500. Confirme no site deles.
 
 ### Porque é que a Zyra custa mais?
 Os planos da Zyra incluem voz 24/7, WhatsApp com IA, número +351 e caixa de entrada única, com a configuração feita por nós. Se a clínica só precisa de atender o telefone, uma opção mais simples pode chegar.
