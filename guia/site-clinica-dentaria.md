@@ -2,7 +2,7 @@
 
 Um site de clínica dentária serve para uma coisa: transformar quem procura um dentista no Google numa consulta marcada. Para isso precisa de cinco coisas: o telefone e o WhatsApp à vista, marcação online, horário e morada certos, os tratamentos explicados em linguagem simples e as avaliações do Google. E precisa de alguém que atenda quando o paciente liga depois de ver o site, porque a maior parte das marcações continua a chegar por telefone. Numa lista de 200 clínicas dentárias portuguesas que analisámos em dezembro de 2026, 93 não tinham site associado à ficha do Google.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 11 de dezembro de 2026.
 
 ## Porque é que um site bonito não chega
 O paciente vê o site e liga. Se ninguém atende, liga para a clínica seguinte da lista do Google. O site traz a procura, mas quem a converte em consulta é o atendimento. Veja [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica).

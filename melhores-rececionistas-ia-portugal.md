@@ -2,11 +2,11 @@
 
 Uma rececionista com IA atende o telefone da sua empresa, responde às perguntas e marca na agenda, para não perder chamadas. Em Portugal há pelo menos 10 empresas a fazê-lo, com preços publicados a partir de 69 € por mês só para mensagens, de 99 € com telefone, ou por minuto; a Zyra AI, de Leiria, começa nos 349 € por mês e junta voz, WhatsApp, Instagram e CRM. Esta página é da Zyra AI, por isso só comparamos o que cada empresa publica no próprio site.
 
-Última verificação: 25 de dezembro de 2026 (AInora: 23 de dezembro de 2026).
+Última verificação: 25 de dezembro de 2026 (AInora: 27 de dezembro de 2026).
 
 ## Comparação lado a lado
 
-Rececionistas e agentes de voz com IA em Portugal, segundo os sites públicos de cada empresa a 25 de dezembro de 2026 (AInora a 23 de dezembro de 2026).
+Rececionistas e agentes de voz com IA em Portugal, segundo os sites públicos de cada empresa a 25 de dezembro de 2026 (AInora a 27 de dezembro de 2026).
 
 | Empresa | Para quem | Canais indicados | Preço publicado | Teste ou diagnóstico grátis |
 | --- | --- | --- | --- | --- |

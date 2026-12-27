@@ -2,7 +2,7 @@
 
 Em Portugal, uma parte crescente dos pedidos de marcação chega pelo WhatsApp fora de horas, à hora de almoço ou enquanto a receção está ocupada ao balcão. Quando a clínica só responde no dia seguinte, muitos pacientes já marcaram noutro lado. Um assistente de WhatsApp com IA ligado à agenda real responde em segundos em português de Portugal, esclarece horários, acordos e preparação, marca e remarca consultas sozinho e envia lembretes automáticos que reduzem faltas.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 16 de dezembro de 2026.
 
 ## Porque falham os bots tradicionais de botões no WhatsApp
 A maioria dos chatbots antigos obriga o paciente a carregar em 1, 2 ou 3 e bloqueia à primeira pergunta fora do guião. Um assistente com IA compreende linguagem natural em português de Portugal, responde a perguntas mistas (por exemplo, preço de limpeza + disponibilidade à quinta-feira ao fim do dia) e conduz a conversa até à marcação confirmada.

@@ -2,7 +2,7 @@
 
 Nas clínicas de medicina estética em Portugal, a maior perda de faturação acontece entre o pedido de avaliação e a primeira resposta. Quem pede informações sobre toxina botulínica, preenchimento labial, bioestimuladores ou depilação laser à hora de almoço, à noite ou ao fim de semana decide por rapidez: se ninguém responde em minutos, manda mensagem à clínica seguinte. Um sistema de atendimento com IA responde em segundos por telefone, WhatsApp e Instagram em português de Portugal, esclarece dúvidas frequentes, faz follow-up automático e marca a avaliação direto na agenda.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 15 de dezembro de 2026.
 
 ## Porque é que o tempo de resposta decide em medicina estética
 Ao contrário de outras especialidades, a procura em medicina estética é fortemente impulsionada por redes sociais e anúncios fora do horário de expediente. Responder 14 horas depois faz cair drasticamente a taxa de marcação. Veja também [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica) e como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
