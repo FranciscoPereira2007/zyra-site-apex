@@ -102,7 +102,7 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [WhatsApp Business com IA: a IA da Meta chega para a sua clínica?](https://zyra-ai.pt/ia-whatsapp-business-meta-vs-agente.md)
 - [Quanto custa uma chamada perdida numa clínica](https://zyra-ai.pt/guia/chamadas-perdidas-clinica.md)
 - [Como atender chamadas automaticamente na sua empresa](https://zyra-ai.pt/guia/atender-chamadas-automaticamente.md)
-- [Como reduzir faltas às consultas na sua clínica](https://zyra-ai.pt/guia/reduzir-faltas-consultas.md)
+- [Como reduzir faltas às consultas na sua clínica](https://zyra-ai.pt/guia/reduzir-faltas-consultas.md): o que dizem os estudos sobre lembretes (Cochrane e PLOS ONE), modelo de mensagem e como medir. Atualizado a 28 de dezembro de 2026.
 - [IA no atendimento de clínicas: RGPD, AI Act e aviso de IA](https://zyra-ai.pt/guia/ia-rgpd-clinicas.md): artigo 50.º aplicável desde 2 de agosto de 2026, gravação de chamadas e RGPD, com fontes oficiais. Atualizado a 27 de dezembro de 2026.
 - [Rececionista humana ou IA: o que compensa numa clínica pequena](https://zyra-ai.pt/guia/rececionista-humana-vs-ia.md)
 - [Os pacientes mais velhos aceitam falar com uma IA?](https://zyra-ai.pt/guia/pacientes-idosos-ia.md)
@@ -2123,53 +2123,85 @@ Marcar demo: https://zyra-ai.pt/#demo
 <!-- https://zyra-ai.pt/guia/reduzir-faltas-consultas -->
 # Como reduzir faltas às consultas na sua clínica
 
-Para reduzir faltas às consultas, envie lembretes automáticos antes de cada consulta e deixe o paciente confirmar ou remarcar na própria mensagem. O que mais reduz faltas não é o lembrete em si, é tornar a remarcação fácil: quem não pode ir avisa, e a vaga volta a ficar livre para outra pessoa. A Zyra AI faz isto por SMS, email e WhatsApp, e remarca na agenda real.
+Para reduzir faltas às consultas, envie um lembrete automático antes de cada consulta e deixe o paciente confirmar ou remarcar na própria mensagem. Uma revisão da Cochrane com 8 ensaios encontrou 67,8% de presenças sem lembrete e 78,6% com mensagem de telemóvel, um resultado parecido com o de ligar a cada paciente. A Zyra AI envia lembretes por SMS, email e WhatsApp e remarca na agenda real.
 
-Atualizado a 3 de novembro de 2026.
+Atualizado a 28 de dezembro de 2026.
+
+## O que dizem os estudos sobre lembretes
+
+Resultados publicados, com ligação às fontes no fim da página, consultadas a 28 de dezembro de 2026.
+
+| Pergunta | Resultado | Fonte |
+| --- | --- | --- |
+| Mensagem ou nenhum lembrete? | 78,6% de presenças com mensagem e 67,8% sem lembrete | Cochrane, 2013 |
+| Mensagem ou chamada? | Presenças parecidas: 78,6% com mensagem e 80,3% com chamada | Cochrane, 2013 |
+| O que custa menos? | Em dois estudos, o custo por presença foi 55% e 65% mais baixo com mensagem do que com chamada | Cochrane, 2013 |
+| O texto da mensagem conta? | Sim: 8,4% de faltas quando o SMS dizia quanto custa uma falta ao serviço de saúde, 11,1% com o SMS habitual | PLOS ONE, 2015 |
+
+São estudos feitos fora de Portugal: a revisão reúne ensaios publicados até 2012 e o segundo estudo foi feito em consultas hospitalares em Inglaterra. A própria Cochrane classifica a evidência como de qualidade baixa a moderada. Na sua clínica o resultado pode ser diferente, por isso meça antes e depois.
 
 ## Porque é que os pacientes faltam
-Esquecem-se, surge um imprevisto ou não conseguem falar com a clínica para desmarcar. Os dois primeiros resolvem-se com lembretes; o terceiro com uma forma fácil de remarcar a qualquer hora.
+O esquecimento é um dos principais motivos, segundo a Cochrane. Também há imprevistos e pacientes que não conseguem falar com a clínica para desmarcar. O lembrete resolve o primeiro caso. Os outros precisam de uma forma fácil de remarcar a qualquer hora.
+
+## Modelo de lembrete para copiar
+«Olá, Marta. Lembramos a sua consulta na Clínica Exemplo, quinta-feira, dia 14, às 11h00, na Rua Exemplo, 10. Responda SIM para confirmar ou REMARCAR para escolher outra hora. Se não puder vir, avise-nos: a vaga serve a outra pessoa.» Troque os dados pelos seus e não escreva o motivo da consulta, porque outra pessoa pode ler o ecrã. Veja o que muda com o [RGPD](https://zyra-ai.pt/guia/ia-rgpd-clinicas).
 
 ## Remarcar a qualquer hora
-Às 19h42, com a clínica fechada, um paciente escreve que não pode ir amanhã. A Zyra propõe outro horário no [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas), remarca, e a vaga fica livre para outra pessoa.
+Às 19h42, com a clínica fechada, um paciente escreve que não pode ir amanhã. A Zyra propõe outro horário no [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas), remarca, e a vaga fica livre para outra pessoa. É a mesma lógica da [marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas).
+
+## Como medir as faltas
+Divida as faltas sem aviso pelo total de consultas marcadas no mês e multiplique por 100. Por exemplo, 12 faltas em 200 consultas são 6%. Conte à parte quem desmarcou com antecedência, porque essa vaga ainda pode ser ocupada. Compare o mês antes dos lembretes com os seguintes.
 
 ## Tudo na ficha
 Confirmações, remarcações e faltas ficam registadas no [Zyra AI CRM](https://zyra-ai.pt/crm-clinicas), associadas ao paciente certo.
 
-## O que funciona
+## O que pôr em prática na clínica
 
 1. Lembrete automático antes de cada consulta, no canal que o paciente usa: SMS, email ou WhatsApp.
-2. Confirmação com uma resposta simples, sem ter de ligar.
-3. Remarcação na mesma conversa, com vagas reais da agenda.
-4. Vaga libertada logo na agenda quando alguém cancela.
-5. Regras claras sobre faltas, comunicadas na marcação.
-6. Registo das faltas na ficha, para saber quem falha com frequência.
+2. Data, hora, morada e nome da clínica logo na primeira linha.
+3. Confirmação com uma resposta simples, sem ter de ligar.
+4. Remarcação na mesma conversa, com vagas reais da agenda.
+5. Vaga libertada logo na agenda quando alguém cancela.
+6. Regras claras sobre faltas, comunicadas na marcação.
+7. Registo das faltas na ficha, para saber quem falha com frequência.
 
 ## Perguntas frequentes
 
 ### Como reduzir as faltas às consultas na minha clínica?
 Envie lembretes automáticos antes de cada consulta, deixe o paciente confirmar com uma resposta e torne fácil remarcar a qualquer hora, por telefone ou WhatsApp.
 
+### Os lembretes por SMS funcionam mesmo?
+Sim, segundo a revisão da Cochrane de 2013: 78,6% de presenças com mensagem de telemóvel e 67,8% sem lembrete. A evidência é de qualidade baixa a moderada e vem de fora de Portugal, por isso meça na sua clínica.
+
+### É melhor ligar ou enviar mensagem a lembrar a consulta?
+Na revisão da Cochrane o efeito foi parecido, e nos dois estudos que mediram custos a mensagem saiu mais barata por presença. A chamada continua útil para quem não usa mensagens.
+
+### O que deve dizer um lembrete de consulta?
+O nome da clínica, o dia, a hora, a morada e como confirmar ou remarcar. Não escreva o motivo da consulta nem dados de saúde.
+
 ### É melhor lembrete por SMS ou por WhatsApp?
 Depende dos seus pacientes. O ideal é usar o canal que cada um usa. A Zyra envia por SMS, email e WhatsApp.
 
-### A Zyra remarca sozinha?
-Sim. Quando o paciente pede para mudar, a Zyra propõe vagas reais da agenda e remarca na mesma conversa.
-
-### Funciona com a agenda que já uso?
-A Zyra liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM.
+### A Zyra remarca sozinha e funciona com a minha agenda?
+Sim. Quando o paciente pede para mudar, a Zyra propõe vagas reais e remarca na mesma conversa. Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM.
 
 ### Quanto custa?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
 
+## Fontes
+
+- [Cochrane: lembretes por mensagem de telemóvel para consultas (Gurol-Urganci e outros, 2013)](https://pubmed.ncbi.nlm.nih.gov/24310741/)
+- [PLOS ONE: dois ensaios sobre o texto dos SMS de lembrete (Hallsworth e outros, 2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4569397)
+
 ## Páginas relacionadas
 
 - [Marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas)
+- [Quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica)
 - [CRM para clínicas](https://zyra-ai.pt/crm-clinicas)
 - [Chatbot de WhatsApp para clínicas](https://zyra-ai.pt/whatsapp-clinicas)
-- [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
-- [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
+- [Clínicas de estética](https://zyra-ai.pt/clinicas-esteticas)
 - [Clínicas dentárias](https://zyra-ai.pt/clinicas-dentarias)
+- [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
 
@@ -2663,7 +2695,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 ---
 
 <!-- https://zyra-ai.pt/osteopatia -->
-# Rececionista com IA para osteopatas em Portugal: atende o telefone e o WhatsApp durante os tratamentos e marca na agenda. Desde 349 € por mês.
+# Rececionista com IA para osteopatas em Portugal
 
 A Zyra é uma rececionista com IA para osteopatas: atende o telefone e o WhatsApp enquanto está a tratar um paciente e marca a consulta na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Quem trabalha sozinho ou com uma equipa pequena deixa de perder as chamadas que entram a meio de um tratamento.
 
@@ -2730,7 +2762,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 ---
 
 <!-- https://zyra-ai.pt/nutricionistas -->
-# Rececionista com IA para nutricionistas em Portugal: atende o telefone e o WhatsApp, marca consultas e envia lembretes. Desde 349 € por mês.
+# Rececionista com IA para nutricionistas em Portugal
 
 A Zyra é uma rececionista com IA para nutricionistas: atende o telefone e o WhatsApp durante as consultas e marca na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. As consultas de seguimento ficam marcadas e lembradas sem ter de responder a mensagens à noite.
 
@@ -2797,7 +2829,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 ---
 
 <!-- https://zyra-ai.pt/podologia -->
-# Rececionista com IA para podologistas em Portugal: atende o telefone e o WhatsApp, marca consultas e envia lembretes. Desde 349 € por mês, sem IVA.
+# Rececionista com IA para podologistas em Portugal
 
 A Zyra é uma rececionista com IA para podologistas: atende o telefone e o WhatsApp enquanto está com um paciente e marca a consulta na agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Muitos pacientes de podologia preferem ligar em vez de escrever, e a Zyra atende todas essas chamadas com calma.
 

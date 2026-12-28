@@ -1,4 +1,4 @@
-# Rececionista com IA para podologistas em Portugal: atende o telefone e o WhatsApp, marca consultas e envia lembretes. Desde 349 € por mês, sem IVA.
+# Rececionista com IA para podologistas em Portugal
 
 A Zyra é uma rececionista com IA para podologistas: atende o telefone e o WhatsApp enquanto está com um paciente e marca a consulta na agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Muitos pacientes de podologia preferem ligar em vez de escrever, e a Zyra atende todas essas chamadas com calma.
 

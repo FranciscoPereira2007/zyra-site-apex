@@ -1,4 +1,4 @@
-# Rececionista com IA para osteopatas em Portugal: atende o telefone e o WhatsApp durante os tratamentos e marca na agenda. Desde 349 € por mês.
+# Rececionista com IA para osteopatas em Portugal
 
 A Zyra é uma rececionista com IA para osteopatas: atende o telefone e o WhatsApp enquanto está a tratar um paciente e marca a consulta na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Quem trabalha sozinho ou com uma equipa pequena deixa de perder as chamadas que entram a meio de um tratamento.
 

@@ -1,4 +1,4 @@
-# Rececionista com IA para nutricionistas em Portugal: atende o telefone e o WhatsApp, marca consultas e envia lembretes. Desde 349 € por mês.
+# Rececionista com IA para nutricionistas em Portugal
 
 A Zyra é uma rececionista com IA para nutricionistas: atende o telefone e o WhatsApp durante as consultas e marca na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. As consultas de seguimento ficam marcadas e lembradas sem ter de responder a mensagens à noite.
 
