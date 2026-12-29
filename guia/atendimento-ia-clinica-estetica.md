@@ -1,11 +1,11 @@
 # Atendimento com IA para clínicas de medicina estética: guia completo
 
-Nas clínicas de medicina estética em Portugal, a maior perda de faturação acontece entre o pedido de avaliação e a primeira resposta. Quem pede informações sobre toxina botulínica, preenchimento labial, bioestimuladores ou depilação laser à hora de almoço, à noite ou ao fim de semana decide por rapidez: se ninguém responde em minutos, manda mensagem à clínica seguinte. Um sistema de atendimento com IA responde em segundos por telefone, WhatsApp e Instagram em português de Portugal, esclarece dúvidas frequentes, faz follow-up automático e marca a avaliação direto na agenda.
+Nas clínicas de medicina estética em Portugal, muitos pedidos de avaliação chegam quando a receção está ocupada ou já fechou. Quem pede informações sobre toxina botulínica, preenchimento labial, bioestimuladores ou depilação laser à hora de almoço, à noite ou ao fim de semana e fica sem resposta pode acabar por procurar outra clínica. Um sistema de atendimento com IA responde em segundos por telefone, WhatsApp e Instagram em português de Portugal, esclarece dúvidas frequentes, faz follow-up automático e marca a avaliação direto na agenda.
 
-Atualizado a 15 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
 
 ## Porque é que o tempo de resposta decide em medicina estética
-Ao contrário de outras especialidades, a procura em medicina estética é fortemente impulsionada por redes sociais e anúncios fora do horário de expediente. Responder 14 horas depois faz cair drasticamente a taxa de marcação. Veja também [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica) e como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
+Em medicina estética, muitos pedidos chegam das redes sociais e dos anúncios, fora do horário da receção. Se a resposta só sai no dia seguinte, a pessoa pode já não responder ou ter marcado noutro lado. Veja também [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica) e como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
 
 ## Telefone, WhatsApp e Instagram ligados à mesma agenda
 A Zyra AI junta, em todos os planos, rececionista de voz, WhatsApp e Instagram numa única camada ligada à agenda da clínica. A paciente pode perguntar por preenchimento ou laser às 22h no Instagram e sair com a avaliação marcada para quinta-feira às 16h, sem intervenção manual. Conheça a página dedicada a [clínicas de medicina estética](https://zyra-ai.pt/clinicas-esteticas).
@@ -31,7 +31,7 @@ Sim. Em todos os planos, desde 349 €/mês, a Zyra AI responde 24/7 por telefon
 Nunca. A Zyra AI explica procedimentos gerais, horários, localizações e marca a consulta de avaliação. Qualquer dúvida clínica, contraindicação ou pós-tratamento passa automaticamente para a equipa médica.
 
 ### Quanto tempo demora a colocar a funcionar numa clínica de estética?
-A configuração inicial pede cerca de 1 hora da equipa da clínica na primeira semana (horários, tratamentos, regras de agenda) e entra em produção em 10 a 15 dias úteis.
+A configuração inicial pede cerca de 1 hora da equipa da clínica na primeira semana (horários, tratamentos, regras de agenda) e entra em produção em cerca de 10 dias úteis depois da demonstração.
 
 ### Quanto custa a Zyra?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.

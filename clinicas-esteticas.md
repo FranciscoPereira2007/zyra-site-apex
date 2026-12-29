@@ -1,8 +1,22 @@
 # Rececionista com IA para clínicas de medicina estética
 
-A Zyra é uma rececionista com IA que atende o telefone e o WhatsApp da sua clínica de estética, responde a perguntas sobre tratamentos e marca a avaliação na agenda. Fala português de Portugal, trabalha 24 horas por dia e custa desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. Quem pergunta por um tratamento à noite e não recebe resposta marca noutra clínica de manhã.
+A Zyra é uma rececionista com IA que atende o telefone e o WhatsApp da sua clínica de estética, responde a perguntas sobre tratamentos e marca a avaliação na agenda. Fala português de Portugal, trabalha 24 horas por dia e custa desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. Quem pergunta por um tratamento à noite e não recebe resposta pode marcar noutra clínica de manhã.
 
-Atualizado a 23 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
+
+## O que a Zyra resolve numa clínica de estética e o que passa à equipa
+
+Pedidos comuns de clientes e quem trata de cada um.
+
+| Pedido | O que a Zyra faz | O que fica com a equipa |
+| --- | --- | --- |
+| Perguntar por um tratamento | Explica o que a clínica faz e quanto tempo demora, com a informação definida pela clínica | Indicar o tratamento na avaliação |
+| Perguntar o preço | Diz o que a clínica definir: preço fixo, intervalo ou que o valor é dado na avaliação | Plano de tratamento e valor final |
+| Marcar avaliação ou sessão | Propõe vagas reais por tratamento e profissional e marca | Definir durações, agendas e regras |
+| Voltar para a sessão seguinte | Pode lembrar a pessoa no intervalo definido e propor vagas | Decidir o intervalo de cada tratamento |
+| Falar com uma pessoa | Passa a chamada à equipa ou deixa o recado completo | Atender ou devolver o contacto |
+
+A Zyra não dá conselhos médicos nem promete resultados.
 
 ## A Zyra em resumo
 

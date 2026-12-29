@@ -369,7 +369,21 @@ Marcar demo: https://zyra-ai.pt/#demo
 
 A Zyra é uma rececionista IA para clínicas dentárias em Portugal: atende o telefone e o WhatsApp 24 horas em português de Portugal, marca, remarca e cancela consultas no médico dentista certo e regista tudo no CRM da clínica. Os planos começam nos 349 € por mês (Essencial), 649 € por mês (Clínica, recomendado para 3 a 5 profissionais) e 1 290 € por mês (Grupo), sem IVA e sem custos de implementação. Primeiras consultas, higienes, urgências com dor e pedidos de orçamento ficam todos atendidos, mesmo à hora de almoço e depois das 19h. Para experimentar antes de falar connosco, ligue para o +351 210 210 077: atende a Inês, a rececionista IA de uma clínica dentária de demonstração, e pode marcar uma consulta a sério na agenda dela.
 
-Atualizado a 23 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
+
+## O que a Zyra resolve numa clínica dentária e o que passa à equipa
+
+Pedidos comuns de pacientes e quem trata de cada um.
+
+| Pedido | O que a Zyra faz | O que fica com a equipa |
+| --- | --- | --- |
+| Primeira consulta ou higiene | Propõe vagas com a duração e o médico dentista certos e marca | Definir durações, agendas e regras |
+| Urgência com dor | Procura a primeira vaga de urgência ou passa a chamada, conforme as regras da clínica | Diagnóstico e qualquer conselho clínico |
+| Remarcar ou cancelar | Remarca ou cancela na agenda | Definir as regras de cancelamento |
+| Orçamento | Diz se existe um orçamento na ficha e marca a consulta para o discutir | Valores e decisões clínicas |
+| Falar com uma pessoa | Passa a chamada à equipa | Atender ou devolver o contacto |
+
+A Zyra não faz triagem clínica nem diagnóstico.
 
 ## A Zyra em resumo
 
@@ -839,9 +853,23 @@ Marcar demo: https://zyra-ai.pt/#demo
 <!-- https://zyra-ai.pt/clinicas-esteticas -->
 # Rececionista com IA para clínicas de medicina estética
 
-A Zyra é uma rececionista com IA que atende o telefone e o WhatsApp da sua clínica de estética, responde a perguntas sobre tratamentos e marca a avaliação na agenda. Fala português de Portugal, trabalha 24 horas por dia e custa desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. Quem pergunta por um tratamento à noite e não recebe resposta marca noutra clínica de manhã.
+A Zyra é uma rececionista com IA que atende o telefone e o WhatsApp da sua clínica de estética, responde a perguntas sobre tratamentos e marca a avaliação na agenda. Fala português de Portugal, trabalha 24 horas por dia e custa desde 349 € por mês, sem IVA. Para ouvir a voz, ligue para +351 210 210 077, a demonstração de uma clínica dentária. Quem pergunta por um tratamento à noite e não recebe resposta pode marcar noutra clínica de manhã.
 
-Atualizado a 23 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
+
+## O que a Zyra resolve numa clínica de estética e o que passa à equipa
+
+Pedidos comuns de clientes e quem trata de cada um.
+
+| Pedido | O que a Zyra faz | O que fica com a equipa |
+| --- | --- | --- |
+| Perguntar por um tratamento | Explica o que a clínica faz e quanto tempo demora, com a informação definida pela clínica | Indicar o tratamento na avaliação |
+| Perguntar o preço | Diz o que a clínica definir: preço fixo, intervalo ou que o valor é dado na avaliação | Plano de tratamento e valor final |
+| Marcar avaliação ou sessão | Propõe vagas reais por tratamento e profissional e marca | Definir durações, agendas e regras |
+| Voltar para a sessão seguinte | Pode lembrar a pessoa no intervalo definido e propor vagas | Decidir o intervalo de cada tratamento |
+| Falar com uma pessoa | Passa a chamada à equipa ou deixa o recado completo | Atender ou devolver o contacto |
+
+A Zyra não dá conselhos médicos nem promete resultados.
 
 ## A Zyra em resumo
 
@@ -3528,7 +3556,7 @@ Marcar demo: https://zyra-ai.pt/#demo
 
 Em Portugal, uma parte crescente dos pedidos de marcação chega pelo WhatsApp fora de horas, à hora de almoço ou enquanto a receção está ocupada ao balcão. Quando a clínica só responde no dia seguinte, muitos pacientes já marcaram noutro lado. Um assistente de WhatsApp com IA ligado à agenda real responde em segundos em português de Portugal, esclarece horários, acordos e preparação, marca e remarca consultas sozinho e envia lembretes automáticos que reduzem faltas.
 
-Atualizado a 16 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
 
 ## Porque falham os bots tradicionais de botões no WhatsApp
 A maioria dos chatbots antigos obriga o paciente a carregar em 1, 2 ou 3 e bloqueia à primeira pergunta fora do guião. Um assistente com IA compreende linguagem natural em português de Portugal, responde a perguntas mistas (por exemplo, preço de limpeza + disponibilidade à quinta-feira ao fim do dia) e conduz a conversa até à marcação confirmada.
@@ -3557,7 +3585,7 @@ Sim. Pode ligar-se ao número da clínica através da API oficial do WhatsApp Bu
 Marca diretamente na agenda real da clínica segundo as regras de duração, especialidade e médico definidas pela equipa, sem duplicações.
 
 ### Quanto tempo demora a ativar o WhatsApp com IA?
-A configuração inicial pede cerca de 1 hora da equipa para validar horários, serviços e regras, entrando em produção em 10 a 15 dias úteis.
+A configuração inicial pede cerca de 1 hora da equipa para validar horários, serviços e regras, entrando em produção em cerca de 10 dias úteis depois da demonstração.
 
 ### Quanto custa a Zyra?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
@@ -3833,12 +3861,12 @@ Marcar demo: https://zyra-ai.pt/#demo
 <!-- https://zyra-ai.pt/guia/atendimento-ia-clinica-estetica -->
 # Atendimento com IA para clínicas de medicina estética: guia completo
 
-Nas clínicas de medicina estética em Portugal, a maior perda de faturação acontece entre o pedido de avaliação e a primeira resposta. Quem pede informações sobre toxina botulínica, preenchimento labial, bioestimuladores ou depilação laser à hora de almoço, à noite ou ao fim de semana decide por rapidez: se ninguém responde em minutos, manda mensagem à clínica seguinte. Um sistema de atendimento com IA responde em segundos por telefone, WhatsApp e Instagram em português de Portugal, esclarece dúvidas frequentes, faz follow-up automático e marca a avaliação direto na agenda.
+Nas clínicas de medicina estética em Portugal, muitos pedidos de avaliação chegam quando a receção está ocupada ou já fechou. Quem pede informações sobre toxina botulínica, preenchimento labial, bioestimuladores ou depilação laser à hora de almoço, à noite ou ao fim de semana e fica sem resposta pode acabar por procurar outra clínica. Um sistema de atendimento com IA responde em segundos por telefone, WhatsApp e Instagram em português de Portugal, esclarece dúvidas frequentes, faz follow-up automático e marca a avaliação direto na agenda.
 
-Atualizado a 15 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
 
 ## Porque é que o tempo de resposta decide em medicina estética
-Ao contrário de outras especialidades, a procura em medicina estética é fortemente impulsionada por redes sociais e anúncios fora do horário de expediente. Responder 14 horas depois faz cair drasticamente a taxa de marcação. Veja também [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica) e como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
+Em medicina estética, muitos pedidos chegam das redes sociais e dos anúncios, fora do horário da receção. Se a resposta só sai no dia seguinte, a pessoa pode já não responder ou ter marcado noutro lado. Veja também [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica) e como funciona o [atendimento fora de horas](https://zyra-ai.pt/guia/atendimento-fora-de-horas-clinica).
 
 ## Telefone, WhatsApp e Instagram ligados à mesma agenda
 A Zyra AI junta, em todos os planos, rececionista de voz, WhatsApp e Instagram numa única camada ligada à agenda da clínica. A paciente pode perguntar por preenchimento ou laser às 22h no Instagram e sair com a avaliação marcada para quinta-feira às 16h, sem intervenção manual. Conheça a página dedicada a [clínicas de medicina estética](https://zyra-ai.pt/clinicas-esteticas).
@@ -3864,7 +3892,7 @@ Sim. Em todos os planos, desde 349 €/mês, a Zyra AI responde 24/7 por telefon
 Nunca. A Zyra AI explica procedimentos gerais, horários, localizações e marca a consulta de avaliação. Qualquer dúvida clínica, contraindicação ou pós-tratamento passa automaticamente para a equipa médica.
 
 ### Quanto tempo demora a colocar a funcionar numa clínica de estética?
-A configuração inicial pede cerca de 1 hora da equipa da clínica na primeira semana (horários, tratamentos, regras de agenda) e entra em produção em 10 a 15 dias úteis.
+A configuração inicial pede cerca de 1 hora da equipa da clínica na primeira semana (horários, tratamentos, regras de agenda) e entra em produção em cerca de 10 dias úteis depois da demonstração.
 
 ### Quanto custa a Zyra?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.

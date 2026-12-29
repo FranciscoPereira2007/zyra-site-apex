@@ -2,7 +2,21 @@
 
 A Zyra é uma rececionista IA para clínicas dentárias em Portugal: atende o telefone e o WhatsApp 24 horas em português de Portugal, marca, remarca e cancela consultas no médico dentista certo e regista tudo no CRM da clínica. Os planos começam nos 349 € por mês (Essencial), 649 € por mês (Clínica, recomendado para 3 a 5 profissionais) e 1 290 € por mês (Grupo), sem IVA e sem custos de implementação. Primeiras consultas, higienes, urgências com dor e pedidos de orçamento ficam todos atendidos, mesmo à hora de almoço e depois das 19h. Para experimentar antes de falar connosco, ligue para o +351 210 210 077: atende a Inês, a rececionista IA de uma clínica dentária de demonstração, e pode marcar uma consulta a sério na agenda dela.
 
-Atualizado a 23 de dezembro de 2026.
+Atualizado a 29 de dezembro de 2026.
+
+## O que a Zyra resolve numa clínica dentária e o que passa à equipa
+
+Pedidos comuns de pacientes e quem trata de cada um.
+
+| Pedido | O que a Zyra faz | O que fica com a equipa |
+| --- | --- | --- |
+| Primeira consulta ou higiene | Propõe vagas com a duração e o médico dentista certos e marca | Definir durações, agendas e regras |
+| Urgência com dor | Procura a primeira vaga de urgência ou passa a chamada, conforme as regras da clínica | Diagnóstico e qualquer conselho clínico |
+| Remarcar ou cancelar | Remarca ou cancela na agenda | Definir as regras de cancelamento |
+| Orçamento | Diz se existe um orçamento na ficha e marca a consulta para o discutir | Valores e decisões clínicas |
+| Falar com uma pessoa | Passa a chamada à equipa | Atender ou devolver o contacto |
+
+A Zyra não faz triagem clínica nem diagnóstico.
 
 ## A Zyra em resumo
 
