@@ -8,7 +8,7 @@ Atualizado a 3 de novembro de 2026.
 Para quem tem dificuldade em ligar várias vezes, ser atendido à primeira conta muito. A Zyra atende logo, mesmo em hora de ponta.
 
 ## Sempre há uma saída
-Se a pessoa diz "quero falar com alguém", a Zyra passa a chamada à equipa ou deixa o recado com o contexto, conforme as regras da clínica.
+Se a pessoa diz "quero falar com alguém", a Zyra passa a chamada à equipa ou deixa o recado com o contexto, conforme as regras da clínica. Veja como isso funciona numa [clínica de podologia](https://zyra-ai.pt/podologia).
 
 ## A equipa decide quando a IA atende
 Pode reencaminhar para a Zyra só quando ninguém atende ao fim de 2 ou 3 toques. Quem a equipa consegue atender continua a falar com a equipa.

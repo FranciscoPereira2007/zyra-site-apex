@@ -80,9 +80,9 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria.md): empresa de Leiria, serve todo Portugal.
 - [IA para clínicas médicas: atendimento e marcações automáticas](https://zyra-ai.pt/clinicas-medicas.md)
 - [Secretária virtual com IA para psicólogos](https://zyra-ai.pt/psicologia.md)
-- [Rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia.md)
+- [Rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia.md): primeira consulta e seguimento, cédula profissional, IVA e o que a IA não responde. Atualizado a 29 de dezembro de 2026.
 - [Rececionista com IA para nutricionistas](https://zyra-ai.pt/nutricionistas.md)
-- [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md)
+- [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md): que chamadas a IA resolve e quais passa ao podologista (feridas, dor, diabetes). Atualizado a 29 de dezembro de 2026.
 - [CRM para clínicas onde a receção com IA regista tudo](https://zyra-ai.pt/crm-clinicas.md)
 - [IA para pequenas empresas: o seu telefone atendido 24 horas](https://zyra-ai.pt/pequenas-empresas.md)
 - [Rececionista com IA para clínicas em todo o país, por cidade](https://zyra-ai.pt/cidades.md): Lisboa, Porto, Coimbra, Braga, Guimarães, Aveiro, Viseu, Setúbal, Faro e Funchal. Empresa de Leiria, serve à distância.
@@ -460,7 +460,7 @@ Atualizado a 23 de dezembro de 2026.
 A Zyra marca várias sessões de uma vez, no mesmo horário ou no que o paciente preferir, respeitando a agenda de cada terapeuta.
 
 ## O terapeuta não precisa de largar o paciente
-Muitas clínicas pequenas não têm receção a tempo inteiro. A Zyra atende enquanto a equipa trata, e tudo fica escrito no CRM para ver no intervalo.
+Muitas clínicas pequenas não têm receção a tempo inteiro. A Zyra atende enquanto a equipa trata, e tudo fica escrito no CRM para ver no intervalo. Se também faz osteopatia, veja a [rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia).
 
 ## Feita em Portugal
 A Zyra foi feita em Leiria, fala português de Portugal e atende o telefone e o WhatsApp da clínica 24 horas por dia.
@@ -2377,7 +2377,7 @@ Atualizado a 3 de novembro de 2026.
 Para quem tem dificuldade em ligar várias vezes, ser atendido à primeira conta muito. A Zyra atende logo, mesmo em hora de ponta.
 
 ## Sempre há uma saída
-Se a pessoa diz "quero falar com alguém", a Zyra passa a chamada à equipa ou deixa o recado com o contexto, conforme as regras da clínica.
+Se a pessoa diz "quero falar com alguém", a Zyra passa a chamada à equipa ou deixa o recado com o contexto, conforme as regras da clínica. Veja como isso funciona numa [clínica de podologia](https://zyra-ai.pt/podologia).
 
 ## A equipa decide quando a IA atende
 Pode reencaminhar para a Zyra só quando ninguém atende ao fim de 2 ou 3 toques. Quem a equipa consegue atender continua a falar com a equipa.
@@ -2697,9 +2697,9 @@ Marcar demo: https://zyra-ai.pt/#demo
 <!-- https://zyra-ai.pt/osteopatia -->
 # Rececionista com IA para osteopatas em Portugal
 
-A Zyra é uma rececionista com IA para osteopatas: atende o telefone e o WhatsApp enquanto está a tratar um paciente e marca a consulta na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Quem trabalha sozinho ou com uma equipa pequena deixa de perder as chamadas que entram a meio de um tratamento.
+A Zyra é uma rececionista com IA para osteopatas: atende o telefone e o WhatsApp durante as sessões, distingue a primeira consulta do seguimento e marca na sua agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Não promete resultados nem dá opinião sobre dores: essas perguntas passam para o osteopata.
 
-Atualizado a 10 de novembro de 2026.
+Atualizado a 29 de dezembro de 2026.
 
 ## A Zyra em resumo
 
@@ -2713,28 +2713,42 @@ Atualizado a 10 de novembro de 2026.
 - **Dados:** Base de dados na União Europeia (Frankfurt), com acordo de tratamento de dados do RGPD; a IA usa fornecedores fora da UE.
 - **Arranque:** Cerca de 10 dias úteis depois da demo.
 
-## As mãos ficam no paciente
-Num gabinete de osteopatia, quem trata é muitas vezes quem atende. A Zyra atende por si, marca ou deixa o recado escrito, e vê tudo quando o tratamento acaba.
+## Uma sessão inteira sem tocar no telefone
+Num gabinete de osteopatia, quem trata é muitas vezes quem atende. A Zyra atende enquanto tem as mãos no paciente, marca ou deixa o recado, e no intervalo vê tudo escrito.
 
-## Primeira consulta e seguimento
-Uma primeira consulta demora mais do que um seguimento. A Zyra conhece a duração de cada tipo de consulta e só propõe vagas onde ela cabe.
+## Primeira consulta e seguimento não ocupam o mesmo tempo
+Se a sua primeira consulta é mais longa, a Zyra só a propõe onde ela cabe. Pergunta se a pessoa já foi vista no gabinete e marca o tipo certo, com a duração que definir.
 
-## Remarcações sem telefonemas
-O paciente remarca por telefone ou por [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas) a qualquer hora, e a vaga que fica livre volta à agenda para outra pessoa.
+## Não promete que passa
+A Lei n.º 71/2013 proíbe os profissionais de alegar falsamente que os seus atos curam doenças. Ao telefone, a Zyra segue a mesma linha: explica como se marca, quanto tempo dura e quanto custa, e deixa a conversa sobre o tratamento para a consulta.
 
-## Não dá conselhos clínicos
-A Zyra trata do que é prático: marcar, horários, morada e preços que definir. Dúvidas sobre dores ou tratamentos passam para si. Em urgência indica o 112.
+## Tem cédula profissional?
+É uma pergunta legítima. A profissão de osteopata exige cédula emitida pela ACSS, e o registo dos profissionais é público. Dê-nos o número da cédula e a Zyra responde logo a quem perguntar.
 
-## Menos faltas
-Lembretes antes de cada consulta por SMS, email ou WhatsApp, com confirmação ou remarcação feita pelo próprio paciente. Veja [como reduzir faltas](https://zyra-ai.pt/guia/reduzir-faltas-consultas).
+## Desmarcações de última hora
+O paciente remarca por telefone ou por [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas) a qualquer hora, e a vaga volta à agenda para outra pessoa. Os lembretes antes da consulta pedem confirmação. Veja [como reduzir faltas](https://zyra-ai.pt/guia/reduzir-faltas-consultas).
+
+## Cinco respostas a dar à Zyra antes de arrancar
+
+1. Quanto dura a primeira consulta e quanto dura o seguimento.
+2. O preço de cada uma, tal como quer que seja dito ao telefone.
+3. O número da cédula profissional de cada osteopata.
+4. O que responder a quem pergunta por seguros ou recibos.
+5. Que pedidos quer receber em direto e quais podem ficar em recado.
 
 ## Perguntas frequentes
 
 ### Trabalho sozinho como osteopata. Compensa?
-O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA. Para saber se compensa, conte as chamadas que não atende numa semana e quantas eram de pacientes novos. Veja [quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica).
+Conte as chamadas que não atende numa semana e quantas eram de pacientes novos, e compare com 349 € por mês, sem IVA, do plano Essencial (1 a 2 profissionais). A [calculadora de chamadas perdidas](https://zyra-ai.pt/calculadora) faz a conta com os seus números.
 
-### A Zyra distingue primeira consulta de seguimento?
-Sim. Cada tipo de consulta tem a sua duração e as suas regras, e a Zyra pergunta o necessário para marcar a correta.
+### O que diz a Zyra a quem liga com dores nas costas?
+Propõe a primeira vaga e marca. Não opina sobre a causa nem diz se a osteopatia é indicada: isso passa para si. Em emergência indica o 112.
+
+### As consultas de osteopatia pagam IVA?
+Segundo o Ofício Circulado n.º 30189/2017 da Autoridade Tributária, a isenção aplica-se aos serviços de saúde com fim terapêutico prestados por osteopatas nos termos da Lei n.º 71/2013. Confirme o seu caso com o contabilista. A Zyra só diz ao telefone o que o gabinete definir.
+
+### Partilho o espaço com fisioterapeutas. Dá para ter agendas separadas?
+Sim. Várias agendas fazem parte do plano Clínica, a 649 € por mês sem IVA, para 3 a 5 profissionais. Veja também a página de [fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia).
 
 ### Funciona com a agenda que já uso?
 Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
@@ -2742,15 +2756,18 @@ Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. V
 ### Tenho de mudar de número?
 Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminhamento para quando ninguém atende, à hora de almoço ou fora de horas.
 
-### Quanto custa?
-Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
+## Fontes
+
+- [Diário da República: Lei n.º 71/2013, de 2 de setembro (terapêuticas não convencionais)](https://diariodarepublica.pt/dr/detalhe/lei/71-2013-499569)
+- [Autoridade Tributária: Ofício Circulado n.º 30189/2017 (IVA)](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_30189_2017.pdf)
 
 ## Páginas relacionadas
 
 - [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
 - [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
 - [Quanto custa uma chamada perdida](https://zyra-ai.pt/guia/chamadas-perdidas-clinica)
-- [Como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas)
+- [Responder a perguntas de preço](https://zyra-ai.pt/guia/responder-precos-pacientes-clinica)
+- [Diagnóstico: quanto perde com chamadas sem resposta](https://zyra-ai.pt/calculadora)
 - [Integrações](https://zyra-ai.pt/integracoes)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)
@@ -2831,9 +2848,21 @@ Marcar demo: https://zyra-ai.pt/#demo
 <!-- https://zyra-ai.pt/podologia -->
 # Rececionista com IA para podologistas em Portugal
 
-A Zyra é uma rececionista com IA para podologistas: atende o telefone e o WhatsApp enquanto está com um paciente e marca a consulta na agenda, em português de Portugal, 24 horas por dia. Custa desde 349 € por mês, sem IVA. Muitos pacientes de podologia preferem ligar em vez de escrever, e a Zyra atende todas essas chamadas com calma.
+A Zyra é uma rececionista com IA para podologistas: atende o telefone e o WhatsApp 24 horas por dia, em português de Portugal, e marca a consulta na agenda enquanto está a tratar. Custa desde 349 € por mês, sem IVA. Pedidos sobre feridas, dor ou diabetes não são avaliados pela IA: seguem para o podologista, com a regra que o gabinete definir.
 
-Atualizado a 10 de novembro de 2026.
+Atualizado a 29 de dezembro de 2026.
+
+## O que a Zyra faz em cada chamada de podologia
+
+Exemplos de pedidos num gabinete de podologia. As regras são definidas consigo antes de arrancar.
+
+| O que a pessoa pede | O que a Zyra faz | O que fica para o podologista |
+| --- | --- | --- |
+| Marcar a primeira consulta | Pergunta o motivo em poucas palavras, propõe vagas e marca | Avaliar o pé na consulta |
+| Marcar o seguimento | Marca no intervalo que o podologista indicou | Decidir o intervalo |
+| Consulta ao domicílio | Se o gabinete fizer domicílios, recolhe a morada e deixa o pedido escrito | Confirmar o dia e a deslocação |
+| Saber de palmilhas já pedidas | Toma nota do nome e do contacto e deixa o recado | Dizer se estão prontas |
+| Ferida, dor forte ou pessoa com diabetes | Não avalia nem aconselha: passa a chamada ou deixa recado com o motivo e o contacto | Decidir quando e onde a pessoa deve ser vista |
 
 ## A Zyra em resumo
 
@@ -2847,28 +2876,39 @@ Atualizado a 10 de novembro de 2026.
 - **Dados:** Base de dados na União Europeia (Frankfurt), com acordo de tratamento de dados do RGPD; a IA usa fornecedores fora da UE.
 - **Arranque:** Cerca de 10 dias úteis depois da demo.
 
-## Atende enquanto trata
-Com as mãos ocupadas e sem receção, o telefone fica por atender. A Zyra atende, marca ou deixa o recado escrito.
+## Ferida no pé ou diabetes: a IA não decide
+Esta é a regra mais importante num gabinete de podologia. A Zyra não diz se uma ferida pode esperar. Passa a chamada a quem indicar ou deixa o recado com o motivo e o contacto, e em emergência indica o 112. Defina na demonstração quem recebe estas chamadas e o que acontece fora de horas.
 
-## Fala com calma com quem prefere ligar
-A Zyra confirma o dia e a hora antes de marcar e passa a chamada à equipa sempre que a pessoa pedir. Veja [os pacientes mais velhos aceitam falar com uma IA?](https://zyra-ai.pt/guia/pacientes-idosos-ia).
+## Filhos e cuidadores que marcam por outra pessoa
+Quem liga nem sempre é o paciente. A Zyra pergunta para quem é a consulta e fica com o nome e o contacto certos para a marcação.
 
-## Consultas regulares
-Quem vem de seis em seis semanas marca a consulta seguinte por telefone ou por [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas), sem esperar que alguém atenda.
+## Quem prefere falar com uma pessoa, fala
+A Zyra diz que é uma assistente de IA, repete o dia e a hora antes de marcar e passa a chamada à equipa quando a pessoa pede. Veja o guia [os pacientes mais velhos aceitam falar com uma IA?](https://zyra-ai.pt/guia/pacientes-idosos-ia).
 
-## Não dá conselhos clínicos
-A Zyra trata da agenda, dos horários e da morada. Dúvidas sobre tratamentos passam para si. Em urgência indica o 112.
+## O seguimento não fica esquecido
+O paciente marca a consulta seguinte por telefone ou por [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas) e recebe um lembrete antes. Se não puder vir, remarca na mesma conversa e a vaga volta à agenda. Veja [como reduzir faltas](https://zyra-ai.pt/guia/reduzir-faltas-consultas).
 
-## Menos faltas
-Lembretes antes de cada consulta por SMS, email ou WhatsApp, com confirmação ou remarcação feita pelo próprio paciente.
+## Perguntas sobre o título profissional
+Em Portugal, exercer podologia depende de inscrição no registo profissional e de título emitido pela ACSS (Lei n.º 65/2014). Se um paciente perguntar, a Zyra responde com os dados que o gabinete lhe der, sem inventar.
+
+## O que preparar antes da demonstração
+
+1. Lista de consultas com a duração de cada uma, incluindo a primeira.
+2. Quem recebe as chamadas sobre feridas, dor ou diabetes, e a que horas.
+3. Se faz domicílios, em que zonas e em que dias.
+4. Os preços que a Zyra pode dizer ao telefone.
+5. A agenda que usa hoje.
 
 ## Perguntas frequentes
 
-### Os meus pacientes são mais velhos. Vão aceitar falar com uma IA?
-A Zyra identifica-se no início, fala português de Portugal e passa a chamada à equipa sempre que a pessoa pedir. Quem prefere falar com uma pessoa continua a poder fazê-lo.
+### A Zyra sabe se uma ferida no pé é urgente?
+Não, e não tenta saber. Não faz triagem clínica nem dá conselhos. Passa a chamada ao podologista ou deixa o recado com o motivo e o contacto, conforme a regra do gabinete. Em emergência indica o 112.
+
+### Consegue tratar pedidos de consulta ao domicílio?
+Se o gabinete fizer domicílios, recolhe o nome, o contacto e a morada e deixa o pedido escrito para confirmar. Se não fizer, diz isso à pessoa e propõe uma consulta no gabinete.
 
 ### Serve para um gabinete com um só podologista?
-Sim. O plano Essencial custa 349 € por mês para 1 a 2 profissionais e o plano Clínica custa 649 € por mês para 3 a 5 profissionais, sem IVA.
+Sim. O plano Essencial, a 349 € por mês sem IVA, é para 1 a 2 profissionais. Para perceber se compensa, use a [calculadora de chamadas perdidas](https://zyra-ai.pt/calculadora) com os seus números.
 
 ### Funciona com a agenda que já uso?
 Liga-se ao Cliniko, Google Calendar e Cal.com, ou usa a agenda do Zyra AI CRM. Veja as [integrações](https://zyra-ai.pt/integracoes).
@@ -2879,12 +2919,17 @@ Não. Mantém o número que os clientes já conhecem. Configuramos o reencaminha
 ### Quanto custa?
 Três planos sem IVA e sem custos de implementação: Essencial 349 €/mês para 1 a 2 profissionais; Clínica 649 €/mês (recomendado) para 3 a 5 profissionais; Grupo 1 290 €/mês para 6 a 10 profissionais ou várias localizações.
 
+## Fontes
+
+- [Diário da República: Lei n.º 65/2014, de 28 de agosto (profissão de podologista)](https://diariodarepublica.pt/dr/detalhe/lei/65-2014-56376285)
+
 ## Páginas relacionadas
 
 - [Clínicas médicas](https://zyra-ai.pt/clinicas-medicas)
 - [Fisioterapia e quiropraxia](https://zyra-ai.pt/fisioterapia-quiropraxia)
 - [Pacientes mais velhos e IA](https://zyra-ai.pt/guia/pacientes-idosos-ia)
 - [Como reduzir faltas às consultas](https://zyra-ai.pt/guia/reduzir-faltas-consultas)
+- [Diagnóstico: quanto perde com chamadas sem resposta](https://zyra-ai.pt/calculadora)
 - [Integrações](https://zyra-ai.pt/integracoes)
 - [Melhores rececionistas com IA em Portugal](https://zyra-ai.pt/melhores-rececionistas-ia-portugal)
 - [Preços](https://zyra-ai.pt/#precos)

@@ -20,7 +20,7 @@ Atualizado a 23 de dezembro de 2026.
 A Zyra marca várias sessões de uma vez, no mesmo horário ou no que o paciente preferir, respeitando a agenda de cada terapeuta.
 
 ## O terapeuta não precisa de largar o paciente
-Muitas clínicas pequenas não têm receção a tempo inteiro. A Zyra atende enquanto a equipa trata, e tudo fica escrito no CRM para ver no intervalo.
+Muitas clínicas pequenas não têm receção a tempo inteiro. A Zyra atende enquanto a equipa trata, e tudo fica escrito no CRM para ver no intervalo. Se também faz osteopatia, veja a [rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia).
 
 ## Feita em Portugal
 A Zyra foi feita em Leiria, fala português de Portugal e atende o telefone e o WhatsApp da clínica 24 horas por dia.

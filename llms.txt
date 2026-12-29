@@ -80,9 +80,9 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria.md): empresa de Leiria, serve todo Portugal.
 - [IA para clínicas médicas: atendimento e marcações automáticas](https://zyra-ai.pt/clinicas-medicas.md)
 - [Secretária virtual com IA para psicólogos](https://zyra-ai.pt/psicologia.md)
-- [Rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia.md)
+- [Rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia.md): primeira consulta e seguimento, cédula profissional, IVA e o que a IA não responde. Atualizado a 29 de dezembro de 2026.
 - [Rececionista com IA para nutricionistas](https://zyra-ai.pt/nutricionistas.md)
-- [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md)
+- [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md): que chamadas a IA resolve e quais passa ao podologista (feridas, dor, diabetes). Atualizado a 29 de dezembro de 2026.
 - [CRM para clínicas onde a receção com IA regista tudo](https://zyra-ai.pt/crm-clinicas.md)
 - [IA para pequenas empresas: o seu telefone atendido 24 horas](https://zyra-ai.pt/pequenas-empresas.md)
 - [Rececionista com IA para clínicas em todo o país, por cidade](https://zyra-ai.pt/cidades.md): Lisboa, Porto, Coimbra, Braga, Guimarães, Aveiro, Viseu, Setúbal, Faro e Funchal. Empresa de Leiria, serve à distância.
