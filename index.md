@@ -23,8 +23,7 @@ Como começar: marcar uma demonstração de 30 minutos em https://zyra-ai.pt/#de
 
 - Minutos de voz com teto em todos os planos; o teto fica escrito na proposta.
 - Valores sem IVA, sem fidelização e sem custos de implementação. Demonstração grátis.
-- Uma rececionista custa entre 1 550 € e 2 000 € por mês. A Zyra custa uma fração disso e atende 168 horas por semana.
-- 10 Fundadores: os primeiros 10 clientes têm a mensalidade congelada para sempre e condições de arranque especiais, em troca de um caso de estudo e de testemunhos.
+- A Zyra atende 24 horas por dia, também quando a equipa está ocupada, à hora de almoço e fora de horas. A equipa continua a receber quem está ao balcão.
 
 ## Perguntas frequentes
 
