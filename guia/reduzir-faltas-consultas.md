@@ -2,7 +2,7 @@
 
 Para reduzir faltas às consultas, envie um lembrete automático antes de cada consulta e deixe o paciente confirmar ou remarcar na própria mensagem. Uma revisão da Cochrane com 8 ensaios encontrou 67,8% de presenças sem lembrete e 78,6% com mensagem de telemóvel, um resultado parecido com o de ligar a cada paciente. A Zyra AI envia lembretes por SMS, email e WhatsApp e remarca na agenda real.
 
-Atualizado a 28 de dezembro de 2026.
+Atualizado a 30 de dezembro de 2026.
 
 ## O que dizem os estudos sobre lembretes
 
@@ -22,6 +22,15 @@ O esquecimento é um dos principais motivos, segundo a Cochrane. Também há imp
 
 ## Modelo de lembrete para copiar
 «Olá, Marta. Lembramos a sua consulta na Clínica Exemplo, quinta-feira, dia 14, às 11h00, na Rua Exemplo, 10. Responda SIM para confirmar ou REMARCAR para escolher outra hora. Se não puder vir, avise-nos: a vaga serve a outra pessoa.» Troque os dados pelos seus e não escreva o motivo da consulta, porque outra pessoa pode ler o ecrã. Veja o que muda com o [RGPD](https://zyra-ai.pt/guia/ia-rgpd-clinicas).
+
+## Mensagem de confirmação de consulta
+«Olá, Marta. A sua consulta na Clínica Exemplo ficou marcada para quinta-feira, dia 14, às 11h00. Responda SIM para confirmar ou REMARCAR para escolher outra hora.» Envie-a logo depois da marcação.
+
+## Mensagem para quem faltou à consulta
+«Olá, Marta. Hoje não conseguimos vê-la na consulta das 11h00. Está tudo bem? Se quiser remarcar, responda REMARCAR e enviamos os horários livres.» Escreva no próprio dia e sem tom de cobrança.
+
+## Mensagem quando é a clínica a remarcar
+«Olá, Marta. Temos de mudar a sua consulta de quinta-feira, dia 14, às 11h00, e pedimos desculpa. Pode ser sexta-feira, dia 15, às 10h00? Responda SIM ou diga a hora que lhe dá jeito.» Proponha logo uma vaga concreta.
 
 ## Remarcar a qualquer hora
 Às 19h42, com a clínica fechada, um paciente escreve que não pode ir amanhã. A Zyra propõe outro horário no [WhatsApp](https://zyra-ai.pt/whatsapp-clinicas), remarca, e a vaga fica livre para outra pessoa. É a mesma lógica da [marcação automática de consultas](https://zyra-ai.pt/guia/marcacao-automatica-consultas).

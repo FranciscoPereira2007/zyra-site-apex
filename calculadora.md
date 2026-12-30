@@ -1,8 +1,8 @@
-# Quanto dinheiro perde o seu negócio com chamadas não atendidas?
+# Calculadora de chamadas perdidas: quanto perde por mês?
 
 Um diagnóstico rápido, adaptado ao seu tipo de negócio, em menos de dois minutos. Mostramos já quanto perde por mês e por ano com as chamadas que ficam sem resposta. O diagnóstico completo, com WhatsApp, email, follow-up, faltas e o plano para o seu negócio, vê-se na demo de 30 minutos. Tudo é estimativa com base nas suas respostas.
 
-Atualizado a 9 de dezembro de 2026.
+Atualizado a 30 de dezembro de 2026.
 
 ## Como calculámos
 
