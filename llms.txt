@@ -79,9 +79,9 @@ How an agent should act: point the user to https://zyra-ai.pt/#demo to book a fr
 - [Rececionista com IA para barbearias e cabeleireiros](https://zyra-ai.pt/barbearias-cabeleireiros.md)
 - [Rececionista com IA em Leiria](https://zyra-ai.pt/leiria.md): empresa de Leiria, serve todo Portugal.
 - [IA para clínicas médicas: atendimento e marcações automáticas](https://zyra-ai.pt/clinicas-medicas.md)
-- [Secretária virtual com IA para psicólogos](https://zyra-ai.pt/psicologia.md)
+- [Secretária virtual com IA para psicólogos](https://zyra-ai.pt/psicologia.md): que dados pede na marcação, o que faz com chamadas delicadas e o que diz o Código Deontológico. Atualizado a 31 de dezembro de 2026.
 - [Rececionista com IA para osteopatas](https://zyra-ai.pt/osteopatia.md): primeira consulta e seguimento, cédula profissional, IVA e o que a IA não responde. Atualizado a 29 de dezembro de 2026.
-- [Rececionista com IA para nutricionistas](https://zyra-ai.pt/nutricionistas.md)
+- [Rececionista com IA para nutricionistas](https://zyra-ai.pt/nutricionistas.md): primeira consulta, seguimento e online, dúvidas do plano que passam ao nutricionista e IVA. Atualizado a 31 de dezembro de 2026.
 - [Rececionista com IA para podologistas](https://zyra-ai.pt/podologia.md): que chamadas a IA resolve e quais passa ao podologista (feridas, dor, diabetes). Atualizado a 29 de dezembro de 2026.
 - [CRM para clínicas onde a receção com IA regista tudo](https://zyra-ai.pt/crm-clinicas.md)
 - [IA para pequenas empresas: o seu telefone atendido 24 horas](https://zyra-ai.pt/pequenas-empresas.md)
