@@ -24,7 +24,7 @@ O esquecimento é um dos principais motivos, segundo a Cochrane. Também há imp
 «Olá, Marta. Lembramos a sua consulta na Clínica Exemplo, quinta-feira, dia 14, às 11h00, na Rua Exemplo, 10. Responda SIM para confirmar ou REMARCAR para escolher outra hora. Se não puder vir, avise-nos: a vaga serve a outra pessoa.» Troque os dados pelos seus e não escreva o motivo da consulta, porque outra pessoa pode ler o ecrã. Veja o que muda com o [RGPD](https://zyra-ai.pt/guia/ia-rgpd-clinicas).
 
 ## Mensagem de confirmação de consulta
-«Olá, Marta. A sua consulta na Clínica Exemplo ficou marcada para quinta-feira, dia 14, às 11h00. Responda SIM para confirmar ou REMARCAR para escolher outra hora.» Envie-a logo depois da marcação.
+«Olá, Marta. A sua consulta na Clínica Exemplo ficou marcada para quinta-feira, dia 14, às 11h00. Responda SIM para confirmar ou REMARCAR para escolher outra hora.» Envie-a logo depois da marcação. Para a preencher com os seus dados, use o [gerador de mensagens de consulta](https://zyra-ai.pt/guia/gerador-mensagens-consulta).
 
 ## Mensagem para quem faltou à consulta
 «Olá, Marta. Hoje não conseguimos vê-la na consulta das 11h00. Está tudo bem? Se quiser remarcar, responda REMARCAR e enviamos os horários livres.» Escreva no próprio dia e sem tom de cobrança.
